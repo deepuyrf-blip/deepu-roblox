@@ -1,0 +1,4750 @@
+{
+  "skill": "deepu-roblox",
+  "version": "6.3.0-blender",
+  "files": {
+    "LICENSE": {
+      "bytes": 1415,
+      "sha256": "ffb53ffeb3ed4455dd47bd58793414c094a0a5a76ccd6ac8b799f4e7a6358833"
+    },
+    "README.md": {
+      "bytes": 12006,
+      "sha256": "34063f82b5a17936bc2c515db7e5a994e6694c3c2d3fa87a3c22de192e3b7a7b"
+    },
+    "SKILL.md": {
+      "bytes": 15755,
+      "sha256": "696ea9be2e13e01f6fea733de259f814572856098872ba5c31c29f11a3712c36"
+    },
+    "api.md": {
+      "bytes": 22100,
+      "sha256": "8c7aac7899cb518581c98c2104d17dd10f3ff70aad45ad1d4607658bf68fa703"
+    },
+    "assets/Deepu/Blender/deepu-racer.blend": {
+      "bytes": 7075194,
+      "sha256": "d8e659c1574d88af0b0ecacbf8c992e5227ed7b779902f46d6c96456c09ba9c2"
+    },
+    "assets/Deepu/Blender/deepu-royal.blend": {
+      "bytes": 7037635,
+      "sha256": "948448791c414c3161d80caf6574d8aed564431cddfd71f28ada6f74c6935a13"
+    },
+    "assets/Deepu/Blender/deepu-street.blend": {
+      "bytes": 6625278,
+      "sha256": "3d217ee59497c9fc3499475614e1434040e7df330bf8eeb47486c889f5b26fd3"
+    },
+    "assets/Deepu/Blender/deepu-teal.blend": {
+      "bytes": 7014487,
+      "sha256": "ff5c7abce365104de1c10c2b0483ab2de889c46edd39177753ac23f06c0089f9"
+    },
+    "assets/Deepu/Blender/deepu-varsity.blend": {
+      "bytes": 6637302,
+      "sha256": "a603baa94c7f2ad7504ac7c2c4085b0a0f7c5f1625cc5e0bd3bb551abf30a996"
+    },
+    "assets/Deepu/Deepu-5-Looks.jpg": {
+      "bytes": 2487491,
+      "sha256": "70f61e4aa0e91b9d4f77711709c8786c61b41c7f2d861ae7793de1987b973129"
+    },
+    "assets/Deepu/Deepu-D-Lineup.blend": {
+      "bytes": 31831396,
+      "sha256": "36050500951520be8225163b9b76959a1a06aafff59321a3adac8364254b3c88"
+    },
+    "assets/Deepu/Mobile/deepu-racer.glb": {
+      "bytes": 13554772,
+      "sha256": "ddf35a6610c4b1a3e5208f1beee0dfbee40be6edf964b55435dbee9ff5a65939"
+    },
+    "assets/Deepu/Mobile/deepu-royal.glb": {
+      "bytes": 13549644,
+      "sha256": "402944280f69f249af31f5881f02fb9071aaddfddb810fe05abe3cc86d382983"
+    },
+    "assets/Deepu/Mobile/deepu-street.glb": {
+      "bytes": 13022520,
+      "sha256": "1da494b56b6ee7a0ab717cbbf8809092592499ae177b63d98392111657046b3a"
+    },
+    "assets/Deepu/Mobile/deepu-teal.glb": {
+      "bytes": 13471164,
+      "sha256": "1914501d8783d7c25c959e15ebb9ae24357e840b2419410ed0a89035bc3b5f67"
+    },
+    "assets/Deepu/Mobile/deepu-varsity.glb": {
+      "bytes": 12964556,
+      "sha256": "7f6d45ce6fc99564e6d398ce56ba169f2d41c588bd7f1da241ac67a616cf0488"
+    },
+    "assets/Deepu/PNG/detail.png": {
+      "bytes": 2305451,
+      "sha256": "2a3fc7e5dc958a9e3d07f383446575006d21e65465792e3886573cb770f7c3c6"
+    },
+    "assets/Deepu/PNG/racer.png": {
+      "bytes": 2151137,
+      "sha256": "3a89246614c7a3c24a01ca7aea7499a9acd89b715718dcde7096b1af82b2cfb3"
+    },
+    "assets/Deepu/PNG/royal.png": {
+      "bytes": 2123925,
+      "sha256": "25aa13d1d4aa8ae71eb4c6c761156cf8b75d82d121ffdb595a12108881f6a35f"
+    },
+    "assets/Deepu/PNG/street.png": {
+      "bytes": 2140377,
+      "sha256": "b59059489c47d059dd8a0b2397c8c121ec68ec3c40fa1794578de8ec77aae618"
+    },
+    "assets/Deepu/PNG/teal.png": {
+      "bytes": 2141805,
+      "sha256": "f7043fc7feb2a8eb40022684f4e3666500695391a56b26faa767d98d8b1f90b8"
+    },
+    "assets/Deepu/PNG/varsity.png": {
+      "bytes": 2120664,
+      "sha256": "a98fb868491d38a4970b61df9a417e95c229536e82c598b6cefaea45c63e16e3"
+    },
+    "assets/Deepu/README.md": {
+      "bytes": 3272,
+      "sha256": "76accac5220508bca08b28a4d30fb44835521e3f7dcc63227411147eeeb810b1"
+    },
+    "assets/Deepu/checks.json": {
+      "bytes": 4597,
+      "sha256": "e13bf1c43a5c3aa1e8d86f419e03c842ad4bfe7be385707ee43cbe3c85599450"
+    },
+    "assets/Deepu/index.json": {
+      "bytes": 4034,
+      "sha256": "3b5c396dd6c52b0c4e5789b39dc19f9f8fb7d6152e43f23e52aaaf12b4ae701e"
+    },
+    "assets/Deepu/pose-checks.json": {
+      "bytes": 511,
+      "sha256": "09b46fd58b36e207c4dde0acabdccae26ab0df1c37a06eba57382be63d3848bf"
+    },
+    "assets/Deepu/source/build.py": {
+      "bytes": 6432,
+      "sha256": "a7de30f1c537646c8805bb88395f057e5e5e3504597f3eba48a489f38dfe3846"
+    },
+    "assets/Deepu/source/check.py": {
+      "bytes": 4365,
+      "sha256": "62186e88ac92cc45a661bb3bb4a93127cdbdf56f416aa295b76633a9fab162de"
+    },
+    "assets/Deepu/source/finish_fit.py": {
+      "bytes": 1422,
+      "sha256": "59e5b6ab799227e74ca68ea8a8297c5330e4ffbe558f6aeee70078e3266516e1"
+    },
+    "assets/Deepu/source/fit.py": {
+      "bytes": 1378,
+      "sha256": "9f9f9cd64108d0af28571d79622e75468d742be5a6657d917028458cf7f0e94c"
+    },
+    "assets/Deepu/source/forms.py": {
+      "bytes": 10161,
+      "sha256": "9663e49fdd0e5bba14a9a93e7c93c08902872e731f513ed01bd6e2ac95dfdff8"
+    },
+    "assets/Deepu/source/identity.py": {
+      "bytes": 11413,
+      "sha256": "508b89f572608f7d0a7f8382828217d468249338af18e1aaec8b73b65d167153"
+    },
+    "assets/Deepu/source/lineup.py": {
+      "bytes": 3598,
+      "sha256": "a45aeb6970dc25475a6cb297b3e8b23c26cdb1d6c0b030e153d566c84852904a"
+    },
+    "assets/Deepu/source/verify_skill.py": {
+      "bytes": 2588,
+      "sha256": "2acc50e988fd507a169d93b84bb09d939c14d4a83a836c617316fc22d1ac4be4"
+    },
+    "assets/Deepu/source/wardrobe_d.py": {
+      "bytes": 21452,
+      "sha256": "78988c616b5eecd8bf53272251178c0ca03e17eec73fc2f542d456bd11c4d890"
+    },
+    "assets/Deepu-6.3-Phone.html": {
+      "bytes": 3503810,
+      "sha256": "af3e6dd7eff6ac854c727023af90a82e1e4e285f6ddfafbb9660fe64832b9a9c"
+    },
+    "assets/Motion-6.3.blend": {
+      "bytes": 23154383,
+      "sha256": "c17c1cd22b4a95c84f757e781c5235e8080ae0a356f69fafab13a70bc76bf6c0"
+    },
+    "assets/NPC/Characters/NPC-01.blend": {
+      "bytes": 4930714,
+      "sha256": "faa773e15053a469b42d187dfa073a08571fe466988afc6d9b605c2eb94d0e6b"
+    },
+    "assets/NPC/Characters/NPC-02.blend": {
+      "bytes": 4858968,
+      "sha256": "27efc3ce66b39aa71af6b1958ef15dde8adac2d7306148ef6a6c9ebdbf9626f9"
+    },
+    "assets/NPC/Characters/NPC-03.blend": {
+      "bytes": 5322086,
+      "sha256": "ea2d637271fc07d2674435caf8f8f1203598a753cf96a9b530bd608e85a0120f"
+    },
+    "assets/NPC/Characters/NPC-04.blend": {
+      "bytes": 4996784,
+      "sha256": "4fdd36bdae3057d49dc940045ad59a8e58478f30b1e99fa26f57622920d59ddb"
+    },
+    "assets/NPC/Characters/NPC-05.blend": {
+      "bytes": 4981098,
+      "sha256": "c2eadbc9d89772fc792659160d9270326568b6f6a561b25b48ff5108a77c33eb"
+    },
+    "assets/NPC/Characters/NPC-06.blend": {
+      "bytes": 5266896,
+      "sha256": "f2eae5a69c3c75815cce6731bba40e6d914b3a7337e6c6f1ba9f3c629588f6a9"
+    },
+    "assets/NPC/Characters/NPC-07.blend": {
+      "bytes": 5346125,
+      "sha256": "dde0e4c212d9d516ad378f7f00b3afa13a5e8c34ef4e32f01e11e8b1df4feece"
+    },
+    "assets/NPC/Characters/NPC-08.blend": {
+      "bytes": 5697803,
+      "sha256": "c18dfa6d1c361d982ba104772425c68feda877f2b46cc363d66e7538a98338e5"
+    },
+    "assets/NPC/Characters/NPC-09.blend": {
+      "bytes": 5437598,
+      "sha256": "c0fa74b09d9cb3de69cfeca4804675fe773b74c299a594edbcb7ff63f494b641"
+    },
+    "assets/NPC/Characters/NPC-10.blend": {
+      "bytes": 5035997,
+      "sha256": "c2bece34a4b306e2ef461b6aa2c29c07452621175195106d9e4ead61d2713863"
+    },
+    "assets/NPC/Mobile/NPC-01.glb": {
+      "bytes": 6122800,
+      "sha256": "b7d1d896c798c871d25899239b096eb8646b2f352a042788f7223a93574f5bd4"
+    },
+    "assets/NPC/Mobile/NPC-02.glb": {
+      "bytes": 5961868,
+      "sha256": "6e8d912b8e60314483e1215bbca629aaf2a3c3e23adf7998ecf7d5b812478c62"
+    },
+    "assets/NPC/Mobile/NPC-03.glb": {
+      "bytes": 6876496,
+      "sha256": "4e7cb9a8329fb8c3a932542bbe81d49c12cf12012179888e8940f1919cff29c2"
+    },
+    "assets/NPC/Mobile/NPC-04.glb": {
+      "bytes": 6234968,
+      "sha256": "8b566ecd5a0f1f951eeac45ecdd8e6df3d7119def2798e6cdaa6d0d337a1184c"
+    },
+    "assets/NPC/Mobile/NPC-05.glb": {
+      "bytes": 6222740,
+      "sha256": "7b60e4c2fdd25a6b06161542823c9b87d6faca015aac9756a9b0eb80419cabe1"
+    },
+    "assets/NPC/Mobile/NPC-06.glb": {
+      "bytes": 6809224,
+      "sha256": "32af0287ed3a45d543a18ff20c7fdf58cc51b3dddadf034ca8b70df7fc3c4f20"
+    },
+    "assets/NPC/Mobile/NPC-07.glb": {
+      "bytes": 6963960,
+      "sha256": "143a8e0c017f2c359394051cecb3ad07877fafd17b850a7f921bfa969be30d3d"
+    },
+    "assets/NPC/Mobile/NPC-08.glb": {
+      "bytes": 7634176,
+      "sha256": "14c144d7a673efa304109c1db7ce03db1a573064f580392a8554264fb84851e4"
+    },
+    "assets/NPC/Mobile/NPC-09.glb": {
+      "bytes": 7144916,
+      "sha256": "a8e7913ba6126ecf958c83362c5a46adb8f55d08479456278ad7b32b2ea140a6"
+    },
+    "assets/NPC/Mobile/NPC-10.glb": {
+      "bytes": 6295336,
+      "sha256": "8fa84f3b46e10f8a8fe00c9aed01779b526542706c7f36b9a83b55c20062e834"
+    },
+    "assets/NPC/NPC-10-Mobile.glb": {
+      "bytes": 6210080,
+      "sha256": "603ffb690ca18e386ac73328d1994c6ed816488722284adc61bd2f80b9ef2430"
+    },
+    "assets/NPC/NPC-10.jpg": {
+      "bytes": 248979,
+      "sha256": "eccf65c1270b1e6169d483afa1f8e78f96144882fd72514be84317cca5ef4338"
+    },
+    "assets/NPC/NPC-Faces.jpg": {
+      "bytes": 1767489,
+      "sha256": "7e1051aff6776bfc6cc1b1f8bd0e8ffd0d08b0f2a24e49d515727df7e709c80d"
+    },
+    "assets/NPC/NPC-Full-Body.jpg": {
+      "bytes": 2107627,
+      "sha256": "caef4af205d07f3ab0fddbe4b5fcbd2d99c8dffe5277af56a9bd4cd2e90f9cde"
+    },
+    "assets/NPC/NPC-Hands.jpg": {
+      "bytes": 226869,
+      "sha256": "27c9f16ccbe76fa72b8dddb1b0fbbfdb308284b3df9a06ee6712c72acda46f6c"
+    },
+    "assets/NPC/NPC-Lineup.blend": {
+      "bytes": 40600937,
+      "sha256": "8072c502fdab292fe084a1b9a51ed84629442e0a0495d32d22e6cd434c5a33a3"
+    },
+    "assets/NPC/NPC-Parts.blend": {
+      "bytes": 14727053,
+      "sha256": "1a427d647580742555aa84bae94778e0d3123e27534e9d88899a911c5ba0b5b6"
+    },
+    "assets/NPC/PNG/F01.png": {
+      "bytes": 362040,
+      "sha256": "cb2d49c84726f326469c660e2432e58bd80199cc03fdb490e56f70285c02ae66"
+    },
+    "assets/NPC/PNG/F02.png": {
+      "bytes": 352627,
+      "sha256": "a8f3858b2c68229c517ec64e965232acafbd696bc9b1f946a907e3e7a5f1f200"
+    },
+    "assets/NPC/PNG/F03.png": {
+      "bytes": 391380,
+      "sha256": "8964e16f978dba29eedcdc63c88b5cb73880000152b04e129f70b1ef8a053447"
+    },
+    "assets/NPC/PNG/F04.png": {
+      "bytes": 366019,
+      "sha256": "b969d07ad0dc09c3b24b583728b8148241b086a80e0a2cc9ff55f9fbe5f15eea"
+    },
+    "assets/NPC/PNG/F05.png": {
+      "bytes": 356021,
+      "sha256": "4295f31d30dc45c46c889f955952656e985ed7216681d783d2abce589df91fce"
+    },
+    "assets/NPC/PNG/F06.png": {
+      "bytes": 380933,
+      "sha256": "4e7cb5280e2f389df848f632ff2ea75370bac6f87ea878c1aebb0df7a802a299"
+    },
+    "assets/NPC/PNG/F07.png": {
+      "bytes": 366045,
+      "sha256": "de95091254f697fa1a5dcc4525c4f36f9af0877244eb023fad972f00c504ba5d"
+    },
+    "assets/NPC/PNG/F08.png": {
+      "bytes": 370793,
+      "sha256": "5980e5d9408d103f220a8f86347193eeb209a6e0cc923c548d762775f78be858"
+    },
+    "assets/NPC/PNG/F09.png": {
+      "bytes": 387904,
+      "sha256": "697ca06c98b35fa43964ff0616770cdd53b77c6ec5be4d84b1a71832db637eb0"
+    },
+    "assets/NPC/PNG/F10.png": {
+      "bytes": 364263,
+      "sha256": "646c1e9b0e05509631487138b3f952d90eed2238fe0c1ff152c59d80c9014011"
+    },
+    "assets/NPC/PNG/N01.png": {
+      "bytes": 496643,
+      "sha256": "2affea5c73b0f920cccddbbdd833ed55ae6fa422f394866d1dc643f2ac3151f2"
+    },
+    "assets/NPC/PNG/N02.png": {
+      "bytes": 491580,
+      "sha256": "b260362060f462fe46ef9fc4ae0bf6e664d812303aeda6aafbbd7ad98dd20f9e"
+    },
+    "assets/NPC/PNG/N03.png": {
+      "bytes": 512093,
+      "sha256": "f416dede50109dc855f8498520f5b185684240a116272d27fc5db39cdd197235"
+    },
+    "assets/NPC/PNG/N04.png": {
+      "bytes": 497354,
+      "sha256": "c2276575f1d6ed68be1b011dc421c5b784f7db36ee1c4066122f6fb8cb6b2762"
+    },
+    "assets/NPC/PNG/N05.png": {
+      "bytes": 491470,
+      "sha256": "5cedc0ff6367091e048e2b631edb333f9036ff165662522d82563e32cd110631"
+    },
+    "assets/NPC/PNG/N06.png": {
+      "bytes": 513725,
+      "sha256": "ecaafcaae1486b6f0057a444cd1587b1be770ff4aaeb9a83fcbb30d5a7effb2d"
+    },
+    "assets/NPC/PNG/N07.png": {
+      "bytes": 496192,
+      "sha256": "ca1d2559ba60bd37095e0801dcca2e1093b728b0251956d966f7dbf4957ee2af"
+    },
+    "assets/NPC/PNG/N08.png": {
+      "bytes": 499193,
+      "sha256": "0ec512de740223c2b303c59ff551e1bff9e49cf1a9fcbef6a094163bc98f6299"
+    },
+    "assets/NPC/PNG/N09.png": {
+      "bytes": 512495,
+      "sha256": "2ec3134f6fd2f5f97cadfab0f40c34531dcab09de8a726cf399ef68d32285694"
+    },
+    "assets/NPC/PNG/N10.png": {
+      "bytes": 501379,
+      "sha256": "ce06000f7f90877fa629dbf4be140874967c3820b5267981731eba281a5fe485"
+    },
+    "assets/NPC/PNG/palms.png": {
+      "bytes": 485692,
+      "sha256": "740be2de34ad185ef8fd93054562ce4541210a461884d24862f53a5c57dfda61"
+    },
+    "assets/NPC/Parts/Ear.L.blend": {
+      "bytes": 145236,
+      "sha256": "7196173de1d255096feeda95cfd49f1579158fffdafc16956d3b12b640ad9b5b"
+    },
+    "assets/NPC/Parts/Ear.L.png": {
+      "bytes": 6800,
+      "sha256": "c07312eb78358ff20a4cfc73e582fbdbde428fd68eaf76811680cb2bd5aa1f4d"
+    },
+    "assets/NPC/Parts/Ear.R.blend": {
+      "bytes": 145210,
+      "sha256": "7bb22c8854fa1ba4a0c7057b89fd4a1621f377a79563e02815165d6b633254d9"
+    },
+    "assets/NPC/Parts/Ear.R.png": {
+      "bytes": 6235,
+      "sha256": "30dfd039c64f0e9b432c4359d4daac407b985802c389de9e51c801a87748e1b0"
+    },
+    "assets/NPC/Parts/Elbow.blend": {
+      "bytes": 98757,
+      "sha256": "14dd407d6cd2a16c987484491c38be3e1b5d1d2229d718f84e9517d723093653"
+    },
+    "assets/NPC/Parts/Elbow.png": {
+      "bytes": 11916,
+      "sha256": "dd45ea430e239b3d644dc04c66a7d962a73f4943afee40036c1ae36be33d51e6"
+    },
+    "assets/NPC/Parts/Eyes.01.blend": {
+      "bytes": 339885,
+      "sha256": "02a1350dea6b4de71b9c012283902b6ab3a9653de90bdd0f2d413c36aa50e723"
+    },
+    "assets/NPC/Parts/Eyes.01.png": {
+      "bytes": 49296,
+      "sha256": "156f8ab4a3616b50249fdcac181704c876183a0407e5f0bfcbf1030d68010c6d"
+    },
+    "assets/NPC/Parts/Eyes.02.blend": {
+      "bytes": 340321,
+      "sha256": "c55bba9f004a1a808d27c96a39d043b7d0cc368712b2aa5e0b22acc9b2fa48d8"
+    },
+    "assets/NPC/Parts/Eyes.02.png": {
+      "bytes": 45186,
+      "sha256": "23c722dd0e580f126c6ff8ade352ca8303ab203ea9b8c18d9cf846413132df74"
+    },
+    "assets/NPC/Parts/Eyes.03.blend": {
+      "bytes": 352386,
+      "sha256": "8c0714043839e4933a2b7aa6694afd63f62cbb963f0691ea87ec0810083b9ebf"
+    },
+    "assets/NPC/Parts/Eyes.03.png": {
+      "bytes": 51233,
+      "sha256": "8102c82253437ed000042279556a61b7e23b152231972287a18eb989c3bd2f9c"
+    },
+    "assets/NPC/Parts/Eyes.04.blend": {
+      "bytes": 340687,
+      "sha256": "35f02755e75fad7686aee5afa1ef978bbadd3ab44f562041ccf322848dbc91ce"
+    },
+    "assets/NPC/Parts/Eyes.04.png": {
+      "bytes": 50677,
+      "sha256": "87f918e10b706e1569c934da077115a556d0214e0a93088145f580a7754ad159"
+    },
+    "assets/NPC/Parts/Eyes.05.blend": {
+      "bytes": 337473,
+      "sha256": "24798ecd61d1b7c491cfcb24e3ca1fded646b3a7c0f2bb21987c70cd3495d888"
+    },
+    "assets/NPC/Parts/Eyes.05.png": {
+      "bytes": 45508,
+      "sha256": "a17979d16700441f319ac68f657b9655f07f8c1da082a842d21ccdd59730bcf7"
+    },
+    "assets/NPC/Parts/Eyes.06.blend": {
+      "bytes": 357313,
+      "sha256": "cdc22ebf49ad928221220309e7f0e28f408d7781879daac50d9be9fdccfe8fe7"
+    },
+    "assets/NPC/Parts/Eyes.06.png": {
+      "bytes": 51642,
+      "sha256": "150efdbf5cc334c71b44e22f1bcc77d7dcdee4a6b4783c1acdfe3d54da9a475c"
+    },
+    "assets/NPC/Parts/Eyes.07.blend": {
+      "bytes": 176286,
+      "sha256": "843e3a45367bca55f837470b21aa2c39966c55fee7ffef296ef1bfa7f2ff94ee"
+    },
+    "assets/NPC/Parts/Eyes.07.png": {
+      "bytes": 44894,
+      "sha256": "aa7761040b30fe8476bf1bf9d46b2c200613568a8c92ea081a83b84e3ceaff12"
+    },
+    "assets/NPC/Parts/Eyes.08.blend": {
+      "bytes": 353814,
+      "sha256": "ebb45f6bf124a0f047a36170ef7ff3d6db02288164e95c4c42fc75dc9b413ba4"
+    },
+    "assets/NPC/Parts/Eyes.08.png": {
+      "bytes": 48932,
+      "sha256": "334df435a156643d55a2a9d55191adf277c433dd3e157d7bf882424d16925d03"
+    },
+    "assets/NPC/Parts/Eyes.09.blend": {
+      "bytes": 347523,
+      "sha256": "7930211fd00079452359f99dee2fd08a3ef23a3ceda662c01751b2894e4c997c"
+    },
+    "assets/NPC/Parts/Eyes.09.png": {
+      "bytes": 53047,
+      "sha256": "7bf1b0f403463267f3cc2afec58dcba099580d2ce0c0e20ac8222c6ecaac4474"
+    },
+    "assets/NPC/Parts/Eyes.10.blend": {
+      "bytes": 340487,
+      "sha256": "2cdb2c1f192f470f7a2cdf5cc44a168a3ae25b9f7730174e55d539b3c264db14"
+    },
+    "assets/NPC/Parts/Eyes.10.png": {
+      "bytes": 48709,
+      "sha256": "223e1b615f949f702ae7ae598ae0492f44c6924d140ea7a46f79e2e3e8fb9a70"
+    },
+    "assets/NPC/Parts/Foot.L.blend": {
+      "bytes": 162630,
+      "sha256": "85e5d7d250fcd555eb4713765ab326ddf1f36314131d4e9d32cfb808b700702f"
+    },
+    "assets/NPC/Parts/Foot.L.png": {
+      "bytes": 24822,
+      "sha256": "21f40005014eaffa3cf5eeeff772c87ff1c4343545f27f9b7b02156020a40559"
+    },
+    "assets/NPC/Parts/Foot.R.blend": {
+      "bytes": 162562,
+      "sha256": "5a72ea348c68cfb43e9ed811dba419330b521151a34c7e8a720416a341126844"
+    },
+    "assets/NPC/Parts/Foot.R.png": {
+      "bytes": 24869,
+      "sha256": "42489cf52588f7177de6953a43793b2ddee3fcb3c9c213a3785c401224022813"
+    },
+    "assets/NPC/Parts/Forearm.blend": {
+      "bytes": 104161,
+      "sha256": "96908fe32a18d2ae65566202b8391e1d68057518a3fbadb5d1587de1cf1f9c26"
+    },
+    "assets/NPC/Parts/Forearm.png": {
+      "bytes": 13915,
+      "sha256": "9360f30a4bfc8bd83b3aef562d7e18e1e39ea165ceb3ea9e72df251adc1541f8"
+    },
+    "assets/NPC/Parts/Hair.01.blend": {
+      "bytes": 750755,
+      "sha256": "3033837377904169e1f82f725182b93b8c2b81145c92d7f0512503cf2ede5d9a"
+    },
+    "assets/NPC/Parts/Hair.01.png": {
+      "bytes": 163174,
+      "sha256": "2408303c06fcea1c2dbae300a2d7eeaae026e37f1d41a79890c8bf5f6739e70f"
+    },
+    "assets/NPC/Parts/Hair.02.blend": {
+      "bytes": 676412,
+      "sha256": "debcac853b7ee52651df26cc4252381aece657d9fc6355d1cbb6f09a53650503"
+    },
+    "assets/NPC/Parts/Hair.02.png": {
+      "bytes": 158175,
+      "sha256": "d68249580bb081bd83b6b4a28c213dde28214e7524f008ab07d243b257fca722"
+    },
+    "assets/NPC/Parts/Hair.03.blend": {
+      "bytes": 1085396,
+      "sha256": "4170cc79d8033bed676517a7a1dbce02dd4bc40480023fcf2a5474ea852dec46"
+    },
+    "assets/NPC/Parts/Hair.03.png": {
+      "bytes": 179272,
+      "sha256": "e6e1d7e50c4a967a5c13c8651399c6aa4ea7bc45ad1f5233920ad66600dedbf8"
+    },
+    "assets/NPC/Parts/Hair.04.blend": {
+      "bytes": 784989,
+      "sha256": "a517ed943a529cb6bfa0f438e32a16d561eff4edfc3d2003e98b2643008d018e"
+    },
+    "assets/NPC/Parts/Hair.04.png": {
+      "bytes": 166062,
+      "sha256": "9789a87fcbd1b6865c7c2869ea3a768098a33c34eee12002124ef76ba62c6db0"
+    },
+    "assets/NPC/Parts/Hair.05.blend": {
+      "bytes": 782831,
+      "sha256": "a7bc9409a97448be608ee05d0a62138070425d1b9dea48306726645679232745"
+    },
+    "assets/NPC/Parts/Hair.05.png": {
+      "bytes": 159820,
+      "sha256": "62331a297861bce43b9e47f3b02c1b69ab715acd77f8b94523e02a05662a9832"
+    },
+    "assets/NPC/Parts/Hair.06.blend": {
+      "bytes": 962674,
+      "sha256": "ee3b943627418065ec0a0c19b6cfba7ece4752e4c889ae9438125e4b188b03b5"
+    },
+    "assets/NPC/Parts/Hair.06.png": {
+      "bytes": 172350,
+      "sha256": "b32203a40587e201fda0006ba5c30a2ed7246638f3c510f6bbc706d98e0e3401"
+    },
+    "assets/NPC/Parts/Hair.07.blend": {
+      "bytes": 1311283,
+      "sha256": "b2e580e7bb1926748342f1c4f117a68b2fa0139f49f1af25d3fe7df888a762ce"
+    },
+    "assets/NPC/Parts/Hair.07.png": {
+      "bytes": 164243,
+      "sha256": "080fda639cf599cafb178f8dd097f946bc9569475311948df67ef54d751cdd08"
+    },
+    "assets/NPC/Parts/Hair.08.blend": {
+      "bytes": 1451661,
+      "sha256": "5b4e23a19f110e13f43cbb5245c3431049480efb6ee5fdb926b3a62d0f2a6232"
+    },
+    "assets/NPC/Parts/Hair.08.png": {
+      "bytes": 167442,
+      "sha256": "f63e15f8f0ccb3343bbe58d974aa02c5780e2373d819d260b0e8f9565068050c"
+    },
+    "assets/NPC/Parts/Hair.09.blend": {
+      "bytes": 1191355,
+      "sha256": "80977b4107aaa423a657cd73c6fd12d51d71d31a4ccfb5f921b8ae9d6222f7af"
+    },
+    "assets/NPC/Parts/Hair.09.png": {
+      "bytes": 177117,
+      "sha256": "169a222b65f1885ec466c40e7cf67060b6d1ffc803a58cf0b8e57e6573914684"
+    },
+    "assets/NPC/Parts/Hair.10.blend": {
+      "bytes": 790098,
+      "sha256": "13869cef97e45c47982dd44242a66a5dfd632f279ef50f19dfa88db1ec379762"
+    },
+    "assets/NPC/Parts/Hair.10.png": {
+      "bytes": 164797,
+      "sha256": "305cb394bbd7391dd7a9b24b00e45141908701576b7aa27d47ddb8c3151cfa15"
+    },
+    "assets/NPC/Parts/Hand.Fist.L.blend": {
+      "bytes": 540409,
+      "sha256": "4ee61346e8e05970f3615bdbe92da29f611c996fe1aeb40465abac8507b87f88"
+    },
+    "assets/NPC/Parts/Hand.Fist.L.png": {
+      "bytes": 126531,
+      "sha256": "c170313aa9f01542633b289a7b90186879ca885514c0ce069d5927574fc8bccb"
+    },
+    "assets/NPC/Parts/Hand.Fist.R.blend": {
+      "bytes": 540324,
+      "sha256": "387315e4eeee9dd4fc0127c396c2ca4e9664da8bfb098a4455ef26bebf9b9728"
+    },
+    "assets/NPC/Parts/Hand.Fist.R.png": {
+      "bytes": 127061,
+      "sha256": "85c021b80088adc17644792c3fe5669e99b52a2bb71dcc1cd2ee6ded84f6a41f"
+    },
+    "assets/NPC/Parts/Hand.Open.L.blend": {
+      "bytes": 539987,
+      "sha256": "721fa4f61607bfe94705957cf299f453aa8979c1426a694e595a47e2f6a120de"
+    },
+    "assets/NPC/Parts/Hand.Open.L.png": {
+      "bytes": 128024,
+      "sha256": "da8bc92a1bda04b2effe170a6fee8f96bcda2c5d42d48a592c8ebab163430409"
+    },
+    "assets/NPC/Parts/Hand.Open.R.blend": {
+      "bytes": 539074,
+      "sha256": "810f62cfbb551a3860aff3bb9818f3d1707d37fcea8f44a5ab70fdd08dea4fc3"
+    },
+    "assets/NPC/Parts/Hand.Open.R.png": {
+      "bytes": 128196,
+      "sha256": "a5ca3c492620819f4e5ed566aef0376078644dfd5640858fb5ceb50a6ff977f4"
+    },
+    "assets/NPC/Parts/Hand.Point.L.blend": {
+      "bytes": 569373,
+      "sha256": "ec9b6f52173da300eb33ea6abbe6e4120f1f8171edce6ee36940d3eddf67ee89"
+    },
+    "assets/NPC/Parts/Hand.Point.L.png": {
+      "bytes": 126944,
+      "sha256": "c45d1ff27000157d10083739fa3df598b2460aeb14e6f5ea6fcee3b5f52ed555"
+    },
+    "assets/NPC/Parts/Hand.Point.R.blend": {
+      "bytes": 568901,
+      "sha256": "b8f77c60a4c205d0f534553092b2f7797a2e625ec072cfaf20288794b92fb0bb"
+    },
+    "assets/NPC/Parts/Hand.Point.R.png": {
+      "bytes": 127168,
+      "sha256": "8d299f384681cfaa4feaa200e71fb2ebdbe27b9d46852e7fe0a09aba6d937f35"
+    },
+    "assets/NPC/Parts/Head.blend": {
+      "bytes": 189389,
+      "sha256": "fa4f5a45290a2b9ddda2d8b4b4abce24313594dcb2b165aa48eb2deb814278f1"
+    },
+    "assets/NPC/Parts/Head.png": {
+      "bytes": 96756,
+      "sha256": "847636ab1a167c8d5c0334cd2a80696e09b01cfc71af50ac12c1152ba26b18ee"
+    },
+    "assets/NPC/Parts/Knee.blend": {
+      "bytes": 98832,
+      "sha256": "678bc8b5600b33c17a5219ed76e1e2143dbd78017f5eeac46c048e30d53738af"
+    },
+    "assets/NPC/Parts/Knee.png": {
+      "bytes": 17441,
+      "sha256": "1834719e08d4da8db26dcc8c5dd35d6910ef3be0a18a9b39ccb34dedfb010451"
+    },
+    "assets/NPC/Parts/Mouth.01.blend": {
+      "bytes": 161407,
+      "sha256": "a99944e5786bcd173560f34cdcbcb53b8d59a99baed4cc3c5be93516ca19bef9"
+    },
+    "assets/NPC/Parts/Mouth.01.png": {
+      "bytes": 17601,
+      "sha256": "668ecfb12ab579196b85de2217db1128d7da739aef855bb7d5e05b96c9aeef9d"
+    },
+    "assets/NPC/Parts/Mouth.02.blend": {
+      "bytes": 161283,
+      "sha256": "785764f078bc06ed81e21c64460d76db97bac6be94da4448013fc6f501eb88ca"
+    },
+    "assets/NPC/Parts/Mouth.02.png": {
+      "bytes": 17836,
+      "sha256": "78cbb75a2caeb0f3c61284b8f7cf0d16fda1b4d68b1db951c6c0a62245a0da86"
+    },
+    "assets/NPC/Parts/Mouth.03.blend": {
+      "bytes": 166879,
+      "sha256": "e61ea30436a240544bc29f9f6456bb07d5dfaacfad5b0016529e1a1cef683928"
+    },
+    "assets/NPC/Parts/Mouth.03.png": {
+      "bytes": 17524,
+      "sha256": "a498e9d32755951ba40091522eb8cf6a478f2f4ede9898d914817952ef465fb8"
+    },
+    "assets/NPC/Parts/Mouth.04.blend": {
+      "bytes": 163553,
+      "sha256": "c035f9503de7bb52cb05d83790a7a2af5953bc178066efe0368d8b1739f553ed"
+    },
+    "assets/NPC/Parts/Mouth.04.png": {
+      "bytes": 17175,
+      "sha256": "1ca1113c7d80c5b559c821afdc0c97593c7bfce92a2a98e23f9d0a2bae047446"
+    },
+    "assets/NPC/Parts/Mouth.05.blend": {
+      "bytes": 166720,
+      "sha256": "763d1d0cabee0cac7eb32cf06a4e4e4419f2ebda31030dfec8e1dde6157e1341"
+    },
+    "assets/NPC/Parts/Mouth.05.png": {
+      "bytes": 17751,
+      "sha256": "f7c0d68624ed684196574a86a870490ced49a7ec9ce605793b523e7961aa1684"
+    },
+    "assets/NPC/Parts/Mouth.06.blend": {
+      "bytes": 251506,
+      "sha256": "33a3278bb093c9f5c4e8f845a1afe855634b2ade9e6b3530b18e486126fa4e15"
+    },
+    "assets/NPC/Parts/Mouth.06.png": {
+      "bytes": 18778,
+      "sha256": "617b272744ad353873cc3228f1fb1ba31c9dc351194d95f27ad146bfe312b780"
+    },
+    "assets/NPC/Parts/Mouth.07.blend": {
+      "bytes": 166140,
+      "sha256": "fdafb5f76938e5ce49cf7187599751392d2e3b5b278924f40e1bcb25f3e9cb62"
+    },
+    "assets/NPC/Parts/Mouth.07.png": {
+      "bytes": 17967,
+      "sha256": "f78286eba4696421ff392f14991604294a26fd22d99470f17c60082eee368f6e"
+    },
+    "assets/NPC/Parts/Mouth.08.blend": {
+      "bytes": 166838,
+      "sha256": "ef9910e5bef50c7fd9f2196dc32b7dc73e93f1bf06cac7bfcfa6e94c18c0bf67"
+    },
+    "assets/NPC/Parts/Mouth.08.png": {
+      "bytes": 17704,
+      "sha256": "53af9f3faa3b3fdac69559462992cbbc93bccad07fc0c6503772bc2cffad962a"
+    },
+    "assets/NPC/Parts/Mouth.09.blend": {
+      "bytes": 163649,
+      "sha256": "482d1ebe1fba4983201abe027fc31ab4de0a6ef153427ee642c24efd01f688ff"
+    },
+    "assets/NPC/Parts/Mouth.09.png": {
+      "bytes": 16827,
+      "sha256": "5b8c5ff7873e22beee12285cbdc2233c0b53b61124c189946f9f3904a2c2a46c"
+    },
+    "assets/NPC/Parts/Mouth.10.blend": {
+      "bytes": 169003,
+      "sha256": "87117272889e5cf332aa29766acf8d4e00689556649ead82a0ee10cfb0943817"
+    },
+    "assets/NPC/Parts/Mouth.10.png": {
+      "bytes": 17828,
+      "sha256": "b7b8102acbb65b736226b27460c1d4058fea536372876529cecef3f802ed4b71"
+    },
+    "assets/NPC/Parts/Neck.blend": {
+      "bytes": 104119,
+      "sha256": "87eed1d8cf59139b241125e8ab246a8dace619cc03810d76e5c179b17508d419"
+    },
+    "assets/NPC/Parts/Neck.png": {
+      "bytes": 16644,
+      "sha256": "a23c5810f412e6c4b5e982e25a4a1f322d7cbe87d9ff8349d5aa79fb4cb81f8f"
+    },
+    "assets/NPC/Parts/Nose.01.blend": {
+      "bytes": 111093,
+      "sha256": "fa7b761e88eb1067e4353b58af6c274563678e236f26932b53f1ea5c98b7f954"
+    },
+    "assets/NPC/Parts/Nose.01.png": {
+      "bytes": 10494,
+      "sha256": "c70041072da59a1aae1a5e73e79cafa414435ae93363a2dc2b10a0137c6ff61e"
+    },
+    "assets/NPC/Parts/Nose.02.blend": {
+      "bytes": 110550,
+      "sha256": "70f2e03183350cd8cdd0ffd0c3c916ed0fbd56ec88feb6d7c97f97adfe835794"
+    },
+    "assets/NPC/Parts/Nose.02.png": {
+      "bytes": 9324,
+      "sha256": "3e6b02d4bc05aba62cdfc7938e20561c5565ab79009cbba0be843d5300531ccb"
+    },
+    "assets/NPC/Parts/Nose.03.blend": {
+      "bytes": 129296,
+      "sha256": "62611a9604eb6be3809704fe795129af84623921413eef7e4a9636ed1717dab6"
+    },
+    "assets/NPC/Parts/Nose.03.png": {
+      "bytes": 10473,
+      "sha256": "11b8b3db8d691ecf9c305ef7be20771508df1c8b154ee6f0ffc43ea363437439"
+    },
+    "assets/NPC/Parts/Nose.04.blend": {
+      "bytes": 128427,
+      "sha256": "b645c837b70319614eb953ddd57b4989dc554d62ef3f24431000cec5761b4774"
+    },
+    "assets/NPC/Parts/Nose.04.png": {
+      "bytes": 9875,
+      "sha256": "fd38a740f9bc0b22acc4a2850ee88d7126c288e6a06d13a6e38bcecc56da0783"
+    },
+    "assets/NPC/Parts/Nose.05.blend": {
+      "bytes": 128578,
+      "sha256": "85b318e5783697979299bb20e14521e87a556332724c609204580509b1d30989"
+    },
+    "assets/NPC/Parts/Nose.05.png": {
+      "bytes": 9613,
+      "sha256": "04b053bd72cb95b94ade00a72dfb2cd7848d9d732fbf61f761cab7f4538223bd"
+    },
+    "assets/NPC/Parts/Nose.06.blend": {
+      "bytes": 129285,
+      "sha256": "b18df94de8f8793b18232aeab11351d0231e702cddee7c4ad6b0fc5d6f994224"
+    },
+    "assets/NPC/Parts/Nose.06.png": {
+      "bytes": 12045,
+      "sha256": "d14aa0b8f47ff8d6d9eac0379f4d07f6ed1f165ec156b5141ef2567a3e79e9ef"
+    },
+    "assets/NPC/Parts/Nose.07.blend": {
+      "bytes": 129337,
+      "sha256": "81271f2e8ed5ef7a4d7a20d3fd664177739f7d49ac569d491028cbf4d67a4aba"
+    },
+    "assets/NPC/Parts/Nose.07.png": {
+      "bytes": 8384,
+      "sha256": "6061fa072bea49203a3b7e5ccb116368b5ac151c269c5fee2907f93ea2a4c84b"
+    },
+    "assets/NPC/Parts/Nose.08.blend": {
+      "bytes": 128459,
+      "sha256": "daeba968cad740b33aedee6b391198ef25479b21d005e391eb38f95b4ebd9bfe"
+    },
+    "assets/NPC/Parts/Nose.08.png": {
+      "bytes": 10010,
+      "sha256": "0fc28e4c57f03fab326136a6121802764291527da1d15e2c486fac1ca718bb31"
+    },
+    "assets/NPC/Parts/Nose.09.blend": {
+      "bytes": 129185,
+      "sha256": "e6a33c897999ad9bbd89a194ac7fc0dafd16420afed00c2c707031f243061649"
+    },
+    "assets/NPC/Parts/Nose.09.png": {
+      "bytes": 10245,
+      "sha256": "26efeae8f94d4d3f0e20a60f2d70b6c902f546e0da06de5b31a1545a967785d6"
+    },
+    "assets/NPC/Parts/Nose.10.blend": {
+      "bytes": 150398,
+      "sha256": "44dc0c02bb220fe6235e1a6bd4a330e5b1508074008a55d94dc267675c43004d"
+    },
+    "assets/NPC/Parts/Nose.10.png": {
+      "bytes": 9813,
+      "sha256": "ea076216a6c507c5736a02c7f30f100b067b9a45ecce89c8b74ccd17a937d38b"
+    },
+    "assets/NPC/Parts/Shin.blend": {
+      "bytes": 104129,
+      "sha256": "d1887a3ebfde6f2963033e167c66a57be5a36d9c2d80644e1c24fbdf6862f705"
+    },
+    "assets/NPC/Parts/Shin.png": {
+      "bytes": 16858,
+      "sha256": "ecfa2535bb5e3c7dbbfd57c637a85a8ef1bf89dfd5e46919d77565d2de15ad0a"
+    },
+    "assets/NPC/Parts/ShortLeg.L.blend": {
+      "bytes": 155821,
+      "sha256": "c8afc703b6be83be61f78203da4a6f0150bc56de6a5e3cd3db5cc9f39d3391b3"
+    },
+    "assets/NPC/Parts/ShortLeg.L.png": {
+      "bytes": 23544,
+      "sha256": "b03496a04e4a2b8e5e2a027722bb99c2deee453cb7ca510e7f8069b0ad70ed75"
+    },
+    "assets/NPC/Parts/ShortLeg.R.blend": {
+      "bytes": 155655,
+      "sha256": "540b7ac6810b15c46a10da0f09bcdb4c406e08a4b53f988f163d3d19b22899fd"
+    },
+    "assets/NPC/Parts/ShortLeg.R.png": {
+      "bytes": 23961,
+      "sha256": "344dc962ac6893d3ce03c4cbb9ebc4025c2fcb1b67431be8b9b4b0d4bfcbfd20"
+    },
+    "assets/NPC/Parts/Shorts.blend": {
+      "bytes": 193805,
+      "sha256": "bba1d32aef647662f8b1c9fc159ec8865d516a3ae3d7a272ac86be13f2e2cdac"
+    },
+    "assets/NPC/Parts/Shorts.png": {
+      "bytes": 65177,
+      "sha256": "715f68ce2ff6b3bb9a1084b8b26ad4461ba7bd236350d990eca78ca58b9caa41"
+    },
+    "assets/NPC/Parts/Shoulder.blend": {
+      "bytes": 98862,
+      "sha256": "488e553bfde59745e5999828d09b996335c6d9b1d90db47e74f79bd1d3ee44a7"
+    },
+    "assets/NPC/Parts/Shoulder.png": {
+      "bytes": 15210,
+      "sha256": "c0e857d08818e985b01137862e59048ccb2459809b216cb9f16eb96ee26c4dae"
+    },
+    "assets/NPC/Parts/Thigh.blend": {
+      "bytes": 104075,
+      "sha256": "42b97ae60644c8c3149eafeba81770e47f350cb2c1a8c388d66a5bfb161c64f1"
+    },
+    "assets/NPC/Parts/Thigh.png": {
+      "bytes": 24251,
+      "sha256": "d33ce35b4f4671555cf20ae442f7401d932b26f02b16414fcbdacf024b184972"
+    },
+    "assets/NPC/Parts/Torso.blend": {
+      "bytes": 278008,
+      "sha256": "d75732c572c7007c6ac03a3a48f53b2fa826055443bf3555d1ac48d10e5c18fd"
+    },
+    "assets/NPC/Parts/Torso.png": {
+      "bytes": 74091,
+      "sha256": "9a133515c99d8bce3e2c6383f20c1707c9afd5adc6ce0d4e93289d7fdd5dbcab"
+    },
+    "assets/NPC/Parts/UpperArm.blend": {
+      "bytes": 104105,
+      "sha256": "9e138489b6a34c85609811c0ecab8cc8d1d2cbbefed0181111135c6bcd517709"
+    },
+    "assets/NPC/Parts/UpperArm.png": {
+      "bytes": 20050,
+      "sha256": "b240d5da11acebfaf2c1d5b60cb381d12b68b83d14248264c2bab0cec12a5884"
+    },
+    "assets/NPC/Parts/Waist.blend": {
+      "bytes": 104076,
+      "sha256": "dbcccd60861c46b31c9825b5eeabf8009289f98db3fa31e78e696ae45da87358"
+    },
+    "assets/NPC/Parts/Waist.png": {
+      "bytes": 24263,
+      "sha256": "8d9e47bccf32ea834fab62121b353acad6026ce63256f16af173dfb755fad012"
+    },
+    "assets/NPC/Parts/Wrist.blend": {
+      "bytes": 98798,
+      "sha256": "e80b73b236fa591b73a18da3a8053d32a04d90ab6f82f372cf8e71a752a16278"
+    },
+    "assets/NPC/Parts/Wrist.png": {
+      "bytes": 11494,
+      "sha256": "73b893b2e83e05c8a48744c0066a41f13f3b9e7420c0960b6a260714d3c1e591"
+    },
+    "assets/NPC/README.md": {
+      "bytes": 3307,
+      "sha256": "d9dd8a086ca594d78f5acc7274bffd208c38f0459b619f42339dc101cdbfdbd1"
+    },
+    "assets/NPC/checks.json": {
+      "bytes": 1941,
+      "sha256": "69fedff94d36df455168e5642b2846632324675d9ac9cc6975a95da423da9a3c"
+    },
+    "assets/NPC/index.json": {
+      "bytes": 14709,
+      "sha256": "668e04f6474cf41cd24584eb315949cb0a59cc2cd4e20fe27d9e827e612aa876"
+    },
+    "assets/NPC/references.json": {
+      "bytes": 13897,
+      "sha256": "8f75df954d03dcc38bd974920ce4f60cffc491fe1063e6769d667d1a07c79a26"
+    },
+    "assets/NPC/source/body.py": {
+      "bytes": 7150,
+      "sha256": "92959b7973f5616e65051497cfc840d5d7b4b1a3bcf7fcfb51f96c1a7a5aab20"
+    },
+    "assets/NPC/source/build.py": {
+      "bytes": 4182,
+      "sha256": "75d2e0998837f000026e62607a329e15c9a88236027fccefa8dd1379618f0ef3"
+    },
+    "assets/NPC/source/characters.py": {
+      "bytes": 5027,
+      "sha256": "6cf13fa004914714d3fee32ffd1f7c66d78c32c2997bbffb51840cb3d14900ef"
+    },
+    "assets/NPC/source/check.py": {
+      "bytes": 4736,
+      "sha256": "ab77d38c49a7e67a6a2908879721492f83af5d80b2ead4fc662e17ce780ce3c8"
+    },
+    "assets/NPC/source/face.py": {
+      "bytes": 8029,
+      "sha256": "6f57ae6cda744a2eb1180a617e2e79daefef9e890a3248e0caa1d98ee3fffd23"
+    },
+    "assets/NPC/source/fit.py": {
+      "bytes": 3653,
+      "sha256": "339496d5a64137cb2339944bc22dacca29fa71eadb052dbd975af60bbb70a4e4"
+    },
+    "assets/NPC/source/forms.py": {
+      "bytes": 9045,
+      "sha256": "ece7a08a704ba174c7f79b98edc2c0b6a27eb71d2a6c199dabcb693fec24020a"
+    },
+    "assets/NPC/source/hair.py": {
+      "bytes": 9408,
+      "sha256": "2735c0a11c70544658d629bd9c692b364e634e50e771d8cb599a0f1cc240a911"
+    },
+    "assets/NPC/source/mobile.py": {
+      "bytes": 3118,
+      "sha256": "fb97b48aa9bc8bef8db9474f067b4e7a64c4afede5360ad0551b800dcce0c940"
+    },
+    "assets/NPC/source/npc.py": {
+      "bytes": 7190,
+      "sha256": "a086eac9fa326243d4149b09e8127b2f5ea9d137479f4c6a710403f4e12e352f"
+    },
+    "assets/NPC/source/npc_blender.py": {
+      "bytes": 11705,
+      "sha256": "2429924de8324f15926e3dd3792e000fbc2112e9dc1a551cd72e64ed0e123c4f"
+    },
+    "assets/NPC/source/split_parts.py": {
+      "bytes": 2100,
+      "sha256": "722de18913d2225bbdc9d1d94d46403f9ab13c44404521ca430e1b75c8543926"
+    },
+    "assets/README.md": {
+      "bytes": 3230,
+      "sha256": "6f4fcde45b49472f21cc6666a0beeca64f13923ae520d14d2f7c29b78398fe60"
+    },
+    "assets/Studio-6.3.blend": {
+      "bytes": 29333379,
+      "sha256": "25d9642c4287ce14dce81e2164d12645addf069d0d707c9d868d1dce71441f40"
+    },
+    "assets/index.html": {
+      "bytes": 25117,
+      "sha256": "9221215b23016b67f4063611ac4fd89b0204b0c20fa2c82fceb4259268b6c196"
+    },
+    "deepu.md": {
+      "bytes": 3505,
+      "sha256": "fb419ae585333471626cffb692427a2c81adc231f7f5e7c5ba33556d2f648f77"
+    },
+    "direction.md": {
+      "bytes": 8818,
+      "sha256": "c9a12523de11faf2128042ee7721fef216816a7219759c7726cbccdacd5e2b50"
+    },
+    "engagement-loop.md": {
+      "bytes": 5120,
+      "sha256": "d9ac0c6be826443ebd07060994e1060e2ec7d77b7881a6768f86e76f7b6487ab"
+    },
+    "evals/camera-catalog/case.yaml": {
+      "bytes": 158,
+      "sha256": "7003e54e8ad85fda77ff4514e45309328bd91f3abe1b88929d6501d7f53a2f3b"
+    },
+    "evals/camera-catalog/graders/01-expected-output.md": {
+      "bytes": 141,
+      "sha256": "0df57bded08ff31b0cfe2149b2f30a3912b0ff5f451911a304ff183b420acee4"
+    },
+    "evals/camera-catalog/graders/02-translation.md": {
+      "bytes": 122,
+      "sha256": "8a84a43c0efdb4dde8d1bb2951c245ec7c1a442d3ada11e9a6733f72c932e2b1"
+    },
+    "evals/camera-catalog/prompt.md": {
+      "bytes": 451,
+      "sha256": "363dc4baba0cba0d88648676cf9f4dd1bdf5f871c151a8bc5c97c35d2d17c0bd"
+    },
+    "evals/natural/case.yaml": {
+      "bytes": 290,
+      "sha256": "4a17d58838f23faefd5d55e6c920f2716bc0b5dd526a7b1c37dd44092b2c205c"
+    },
+    "evals/natural/graders/01-continuity.md": {
+      "bytes": 431,
+      "sha256": "2d0c31f7a1e8288163e40bd648d02a56cc5890864ce26ae08d5897a81f178989"
+    },
+    "evals/natural/prompt.md": {
+      "bytes": 288,
+      "sha256": "6ba4bb6cf0f147e37e4ad6dee15509cf5d936f87355c0bf0eec470e5993fd575"
+    },
+    "evals/repeated-cue/case.yaml": {
+      "bytes": 183,
+      "sha256": "95ad4fb57016d4f1331b12300eceb413c245bd7057db8e3a71e115292eeb1350"
+    },
+    "evals/repeated-cue/graders/01-expected-output.md": {
+      "bytes": 141,
+      "sha256": "c8005abd13cf2f501f8d455dc6dd71590fe1cd7bd07c096e960e63cefea9cfa8"
+    },
+    "evals/repeated-cue/graders/02-frames.md": {
+      "bytes": 119,
+      "sha256": "f450489fc5d507a3b20b4fac81dc05bd2c3a2d1d12375a0a1f13b488757f0ba6"
+    },
+    "evals/repeated-cue/prompt.md": {
+      "bytes": 576,
+      "sha256": "c6250998107ae1e9a17116395e3eb0d18fc446e537e5e64bfda4a3ab0730e960"
+    },
+    "evals/story-direction/case.yaml": {
+      "bytes": 284,
+      "sha256": "e0688b960e8a27083fcab93eb170b64a1acc1731d36d5eeea3383db9873e482b"
+    },
+    "evals/story-direction/graders/01-ownership.md": {
+      "bytes": 155,
+      "sha256": "6c83373d4a356c4e538fbfbf97306e806f0c08808a59dcf61578d0b71b072a27"
+    },
+    "evals/story-direction/graders/02-flight.md": {
+      "bytes": 169,
+      "sha256": "49bce9c223dabf93b5efdd9e91172dab58c8589b2af43cbfbb179d7efe8f3a3e"
+    },
+    "evals/story-direction/graders/03-series.md": {
+      "bytes": 219,
+      "sha256": "2024f20805731ba826d9707e7382b1c98871a41133ed9d793dc8d7ba5594c868"
+    },
+    "evals/story-direction/prompt.md": {
+      "bytes": 484,
+      "sha256": "c2207123c98d121a4edad14fe49e54a8bddc863ac5671fc40ada151b3d401dfa"
+    },
+    "examples.md": {
+      "bytes": 14638,
+      "sha256": "a4bde7ac12dcdcb41f2c68468a29ab90310da3116d4ee46e0783a38069e5d67a"
+    },
+    "look.md": {
+      "bytes": 3666,
+      "sha256": "3251d5a831909d0bda77c8125cf1513f1521de347a18c21323ace88e1d73949a"
+    },
+    "motion-fx.md": {
+      "bytes": 5808,
+      "sha256": "651012324b2836998b9986c808edaac80591639adbe9d70b52731f5d4b020827"
+    },
+    "natural.md": {
+      "bytes": 4440,
+      "sha256": "18cf04441df03e0dc99086a40de99df2d5d6e40f8b5a03e63da9f6107db4a989"
+    },
+    "npc.md": {
+      "bytes": 2679,
+      "sha256": "aa67677816ace893c315d551f5b2b970543a0d825bdc42601774deb9a4fa17bd"
+    },
+    "playbook.md": {
+      "bytes": 3022,
+      "sha256": "1fd2640f2b2e5240fa852576300305bd195a20be9a121b2cc3161b90eab5fb11"
+    },
+    "script.md": {
+      "bytes": 14802,
+      "sha256": "d5efe4bcd6694a0887e8eee3121e6bfa43a58bfa8918c7596d82cb513c80b8cc"
+    },
+    "template/VERSION": {
+      "bytes": 14,
+      "sha256": "1d5cdb148cea27d5ce05e6030741e1df58effed90a7a0f376db89ac02bf11eab"
+    },
+    "template/appearance.py": {
+      "bytes": 1825,
+      "sha256": "50526dc31e9068cdde49c499856197bbc246bdcdd192e35acb4f17801d365cfe"
+    },
+    "template/audio/LICENSE-claude-animated-shorts": {
+      "bytes": 1063,
+      "sha256": "0c88b6c1afe23ba94a2326eb289868fa4bb24edfd6994ad0c6bb7f2f2ed517e2"
+    },
+    "template/audio/bg.mp3": {
+      "bytes": 3595636,
+      "sha256": "7b290b40840d0bb62bd3096848da665f36cf41502efc32242ac724dc46cd8b61"
+    },
+    "template/audio/sfx-kit/break.wav": {
+      "bytes": 109446,
+      "sha256": "3283800de7159d7f553cda82be67ba827c45597a9fc0456d065b398aae47e689"
+    },
+    "template/audio/sfx-kit/camera.wav": {
+      "bytes": 79458,
+      "sha256": "7521b89da4e83ab2261dc832c290c09b3ee1f0e318f2382f95515deb33a31001"
+    },
+    "template/audio/sfx-kit/click.wav": {
+      "bytes": 64590,
+      "sha256": "daaecfd0e2c89753db849df0801e68000e17cb647fd2036ff20b580bd73e75de"
+    },
+    "template/audio/sfx-kit/drop.wav": {
+      "bytes": 70638,
+      "sha256": "41d5c2e479ac6b085913c88636a170495b8d3f86836e142c6c78dfaa50f17119"
+    },
+    "template/audio/sfx-kit/hit.wav": {
+      "bytes": 565842,
+      "sha256": "172bc1e0402702f87319ba8273b6768b476364a04248aeb8dbcd1a7c65c43798"
+    },
+    "template/audio/sfx-kit/pop.wav": {
+      "bytes": 50896,
+      "sha256": "eb534f97f5fdfe7300b94a32824815f779c2027f0cfe05d3a6522d28711bf430"
+    },
+    "template/audio/sfx-kit/snap.wav": {
+      "bytes": 42414,
+      "sha256": "080d22354f10fb1fa40f3ef6c39de45152abf2746d097e4368040648be09f5b5"
+    },
+    "template/audio/sfx-kit/ting.wav": {
+      "bytes": 163850,
+      "sha256": "c1de39cd344542c7263f19ef91fcc65fd1b4867d335c178726079ead236e1463"
+    },
+    "template/audio/sfx-kit/whoosh-1.wav": {
+      "bytes": 88278,
+      "sha256": "c4a34d42658098a143ee17e75e5c1fe576b5dad12bf1f17b4d9879f9ff090001"
+    },
+    "template/audio/sfx-kit/whoosh-2.wav": {
+      "bytes": 88278,
+      "sha256": "ef3171d43add0b7c016cf00dfe531f3ce635f61f4f4ef06e181f5912efb3294e"
+    },
+    "template/audio/sfx-kit/whoosh-3.wav": {
+      "bytes": 97454,
+      "sha256": "6394c5ad8f07b149751cf96b8825539d458e2f3c22bd8bbbe60468d1edde5ed1"
+    },
+    "template/blocking.py": {
+      "bytes": 5529,
+      "sha256": "c048432e603e8f4d5aed3b297f89877c2349f6a95f93d58e1eb21e5090c5ca53"
+    },
+    "template/business.py": {
+      "bytes": 17965,
+      "sha256": "01f6a699c49fd2c0857fd9c79c6ca6e2e807d3b84618213f6ee7b6e93bd734f8"
+    },
+    "template/cast.py": {
+      "bytes": 10161,
+      "sha256": "cc8ff5b4f68d9e5f6fef70b0326504c648cf0ed55074f7315685741f58958344"
+    },
+    "template/casting.py": {
+      "bytes": 8559,
+      "sha256": "5821c6a1f89cc5e4eaf8741ee99bc2e51a574097316eafca32bb065df7dc0a50"
+    },
+    "template/continuity.py": {
+      "bytes": 4018,
+      "sha256": "e5a45dedae8f64c27bc1d7f1fe99501ead7ab798009a9d3459ee2490798cc510"
+    },
+    "template/deepu.py": {
+      "bytes": 2904,
+      "sha256": "8257a979a5c647e8ff9c360472d5f479334cc12db1ea761f52e65cff507663ca"
+    },
+    "template/deepu_motion.py": {
+      "bytes": 8007,
+      "sha256": "2ede6494622dda700e7093232011b6843b14a90df6a309b874eb5c62a5f84095"
+    },
+    "template/design.py": {
+      "bytes": 47367,
+      "sha256": "3d9335ef3eff80973c3d0cb1c36b3e352d981728def2ac33600758affa492558"
+    },
+    "template/direct.py": {
+      "bytes": 33736,
+      "sha256": "0c5fbd77bd18034f506c7aadbee8acf76da1f09bef1352a9135811a9ba25c2d9"
+    },
+    "template/film.py": {
+      "bytes": 13608,
+      "sha256": "f2087e2bae2df020130249344484f860a2c223af610287f164a7d08eb1156b99"
+    },
+    "template/fonts/LilitaOne-Regular.ttf": {
+      "bytes": 28092,
+      "sha256": "f5b641c45c69d772ee4eda687bc9fda411d5cad6b0b45371491da4580cbc8d59"
+    },
+    "template/fonts/Montserrat-Bold.ttf": {
+      "bytes": 454864,
+      "sha256": "bc6e854971cea46b463be6f9eef4d9cd52f51cfc1fc0dd90c9d3e6483dc0ec61"
+    },
+    "template/fonts/Montserrat-SemiBold.ttf": {
+      "bytes": 454716,
+      "sha256": "b4e1563393d73fdff491a869441245aef31add2ec03d9c97a6dae4de07c52fd0"
+    },
+    "template/fonts/NotoSansDevanagari.ttf": {
+      "bytes": 641944,
+      "sha256": "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e"
+    },
+    "template/fonts/OFL-LilitaOne.txt": {
+      "bytes": 4392,
+      "sha256": "255d5debbb80eb2ea762644311f266a279e8778f00156655a516e2b7781a63e1"
+    },
+    "template/fonts/OFL-NotoSansDevanagari.txt": {
+      "bytes": 4386,
+      "sha256": "a216f6f8d85c7228093e0ee5e258d9d377e6671f68acb4db1930b29583d0f331"
+    },
+    "template/fonts/OFL-PatrickHand.txt": {
+      "bytes": 4376,
+      "sha256": "377f4f9c19e935228552478eb68cc2ed82910988a60ba60e2ac73b09f32d02d1"
+    },
+    "template/fonts/OFL.txt": {
+      "bytes": 4400,
+      "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+    },
+    "template/fonts/PatrickHand-Regular.ttf": {
+      "bytes": 214772,
+      "sha256": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc"
+    },
+    "template/framing.py": {
+      "bytes": 10959,
+      "sha256": "f4b3d8baa1dedd93eb88cdf2abffaf7477371f9426671c517f0ae83e36f3689b"
+    },
+    "template/gestures.py": {
+      "bytes": 7184,
+      "sha256": "e03c5f8369912b9ed253f3981ee1384bce80783cd7a0ec3f1569fffea0ae4fe1"
+    },
+    "template/graphics.py": {
+      "bytes": 2825,
+      "sha256": "bd28c97e6ae75d41173d6779cbb4860091d78a52b1c7661aefd8c6bb7868d70e"
+    },
+    "template/intent.py": {
+      "bytes": 17683,
+      "sha256": "0c94882c3f5d0ca23a0d90c841c3864926ab0f94f020e2c6ec44cff7d960ef89"
+    },
+    "template/interaction.py": {
+      "bytes": 6260,
+      "sha256": "e42fc755ad924349e5dc481d27d0f15d95fc46d890b506acb3f18392d7862799"
+    },
+    "template/kits/deepu/deepu-racer.blend": {
+      "bytes": 7075194,
+      "sha256": "d8e659c1574d88af0b0ecacbf8c992e5227ed7b779902f46d6c96456c09ba9c2"
+    },
+    "template/kits/deepu/deepu-royal.blend": {
+      "bytes": 7037635,
+      "sha256": "948448791c414c3161d80caf6574d8aed564431cddfd71f28ada6f74c6935a13"
+    },
+    "template/kits/deepu/deepu-street.blend": {
+      "bytes": 6625278,
+      "sha256": "3d217ee59497c9fc3499475614e1434040e7df330bf8eeb47486c889f5b26fd3"
+    },
+    "template/kits/deepu/deepu-teal.blend": {
+      "bytes": 7014487,
+      "sha256": "ff5c7abce365104de1c10c2b0483ab2de889c46edd39177753ac23f06c0089f9"
+    },
+    "template/kits/deepu/deepu-varsity.blend": {
+      "bytes": 6637302,
+      "sha256": "a603baa94c7f2ad7504ac7c2c4085b0a0f7c5f1625cc5e0bd3bb551abf30a996"
+    },
+    "template/kits/deepu/index.json": {
+      "bytes": 4034,
+      "sha256": "3b5c396dd6c52b0c4e5789b39dc19f9f8fb7d6152e43f23e52aaaf12b4ae701e"
+    },
+    "template/kits/index.json": {
+      "bytes": 70124,
+      "sha256": "06ff005afaa3c8549469c6d5902cd55a59abe387f32febb719f37478db1a8024"
+    },
+    "template/kits/kaykit-furniture/LICENSE.txt": {
+      "bytes": 860,
+      "sha256": "cd8a847d4936a2aa1c97ef632808a8c9b9297ad1b1ac9fa069cf8490ada017af"
+    },
+    "template/kits/kaykit-furniture/armchair.bin": {
+      "bytes": 17312,
+      "sha256": "7e8762add696dc52fe545c3f25d6d25331e70f2fafbdf9ea79de75a75effec2b"
+    },
+    "template/kits/kaykit-furniture/armchair.gltf": {
+      "bytes": 3019,
+      "sha256": "5236bd9c4945fb60d5ac4d4b064c0c0c74bcded1c280b474d3899a1d84d68b25"
+    },
+    "template/kits/kaykit-furniture/armchair_pillows.bin": {
+      "bytes": 20420,
+      "sha256": "b40556981e1bd4593ccaf7a14593f32e20859c2f2e6022a0ed0d1a278a4194a0"
+    },
+    "template/kits/kaykit-furniture/armchair_pillows.gltf": {
+      "bytes": 3036,
+      "sha256": "1344db27a72870fb0a1b43ffcfe12f5f3dd3284f5dcecd10ed593d6e0d940f79"
+    },
+    "template/kits/kaykit-furniture/bed_double_A.bin": {
+      "bytes": 24648,
+      "sha256": "0eb1bc50981bdb0c0ff95b30b6783dc5d40fd61497a4a21165d366e301c6e53c"
+    },
+    "template/kits/kaykit-furniture/bed_double_A.gltf": {
+      "bytes": 3011,
+      "sha256": "55451127bbeb9734bb88c1a761a6246eaaf89ac33eee2f703d78053719e5c4e5"
+    },
+    "template/kits/kaykit-furniture/bed_double_B.bin": {
+      "bytes": 27856,
+      "sha256": "34c2a62639167e346b916fad93823d7a9cf25b4a93b71fd634dfa50c6bbc24ed"
+    },
+    "template/kits/kaykit-furniture/bed_double_B.gltf": {
+      "bytes": 3011,
+      "sha256": "f74f5d6d126f4821294cdf0985e7365743d28893098e625f01b58fdb75093cb4"
+    },
+    "template/kits/kaykit-furniture/bed_single_A.bin": {
+      "bytes": 22044,
+      "sha256": "fc7631db4540d31cbe76dac3c672bc8836ee302796d14bba428bda84b9237f5b"
+    },
+    "template/kits/kaykit-furniture/bed_single_A.gltf": {
+      "bytes": 3009,
+      "sha256": "7b2852bb66bf82cad3e0d03a499b1480879790fa66b645347e3e73761c4fe3f5"
+    },
+    "template/kits/kaykit-furniture/bed_single_B.bin": {
+      "bytes": 25348,
+      "sha256": "a1b26c1848d104381b311cae4dbd4b6d574a3d79e6c9fe88087405f3a99bb918"
+    },
+    "template/kits/kaykit-furniture/bed_single_B.gltf": {
+      "bytes": 3009,
+      "sha256": "f702283107f35fe400aa55775baa9515cbd9adaf9e2003b3441fd5cbedb9a07c"
+    },
+    "template/kits/kaykit-furniture/book_set.bin": {
+      "bytes": 11576,
+      "sha256": "3aa3fcc774b46c7ffe2b1a3109bf006749163bbb392cfca930b34bfba4b67853"
+    },
+    "template/kits/kaykit-furniture/book_set.gltf": {
+      "bytes": 3051,
+      "sha256": "437bfaba3f3413a0b825627a1cb905765a191f4708be51838c9b60c8132cbe61"
+    },
+    "template/kits/kaykit-furniture/book_single.bin": {
+      "bytes": 3992,
+      "sha256": "0aa0921f471184039e85488a80041a0b4aee6f68589ad53077eea03f4659d66c"
+    },
+    "template/kits/kaykit-furniture/book_single.gltf": {
+      "bytes": 3056,
+      "sha256": "7b86695b060681fc6de8ac70fc1f24b870edcaf84bfe4ed98b7e706ae594d464"
+    },
+    "template/kits/kaykit-furniture/cabinet_medium.bin": {
+      "bytes": 23304,
+      "sha256": "3fc4bff757a36226ecb9504dd6e9d031a5a6c957cb9cc2bb636f12ab49e877e6"
+    },
+    "template/kits/kaykit-furniture/cabinet_medium.gltf": {
+      "bytes": 3000,
+      "sha256": "139419c479c6f8b38ac24e12ce85bf81a199e05067a544db879f7e403446c9dc"
+    },
+    "template/kits/kaykit-furniture/cabinet_medium_decorated.bin": {
+      "bytes": 49020,
+      "sha256": "03b4374eeab5d9d9a7cb83a410b00aff243cf8d3f39ea0230ecceeedd93fbe8f"
+    },
+    "template/kits/kaykit-furniture/cabinet_medium_decorated.gltf": {
+      "bytes": 3060,
+      "sha256": "144b417f282e689ad4c40e8357c5ab76ad26fe3ca0fd777cca29d59eb6013a81"
+    },
+    "template/kits/kaykit-furniture/cabinet_small.bin": {
+      "bytes": 19468,
+      "sha256": "b29dfd659c0b0f7b5a97377e42b52ebcd8245780bcbf024b383f45ec0e59641d"
+    },
+    "template/kits/kaykit-furniture/cabinet_small.gltf": {
+      "bytes": 3001,
+      "sha256": "06ce4ee6232ee68e791927e838bb8e77c11391b7de9ba3141374626a910772e5"
+    },
+    "template/kits/kaykit-furniture/cabinet_small_decorated.bin": {
+      "bytes": 27552,
+      "sha256": "b123a747dd82f2088e2e823e9a3e42cb581b42878e67ac9060363c7d612e07f2"
+    },
+    "template/kits/kaykit-furniture/cabinet_small_decorated.gltf": {
+      "bytes": 3068,
+      "sha256": "3d241df76df2030583c7ebdc292063b5ded40cf9c642e8cfb18b4e0855f3702a"
+    },
+    "template/kits/kaykit-furniture/cactus_medium_A.bin": {
+      "bytes": 17536,
+      "sha256": "be9378a1328b82751ac651de9387d7b20db4ffbb5e1c087b0e634a00ebf7cc0f"
+    },
+    "template/kits/kaykit-furniture/cactus_medium_A.gltf": {
+      "bytes": 3072,
+      "sha256": "902c48a87bf8e48a2d72055485eaaeae3aefd91224e5af914aeb42fca99759a8"
+    },
+    "template/kits/kaykit-furniture/cactus_medium_B.bin": {
+      "bytes": 17536,
+      "sha256": "3b19e4f559ff111ef66f8bfaea3989f31368ca86d4c46212be4ee26d1a56aee4"
+    },
+    "template/kits/kaykit-furniture/cactus_medium_B.gltf": {
+      "bytes": 3072,
+      "sha256": "849e6bf20405548890ebff081970f92a39af6e749a3fbb0ecc8f0363748c5e3b"
+    },
+    "template/kits/kaykit-furniture/cactus_small_A.bin": {
+      "bytes": 9320,
+      "sha256": "43dae3699635f54fb84199b7a998c1144690c3e54d6c3fc3c045c38aa54f7fdc"
+    },
+    "template/kits/kaykit-furniture/cactus_small_A.gltf": {
+      "bytes": 3071,
+      "sha256": "4e2d93fb22b7f6097f3726b1fc513647873428224c01b17abdbe79c01c1e959b"
+    },
+    "template/kits/kaykit-furniture/cactus_small_B.bin": {
+      "bytes": 9320,
+      "sha256": "84b85293ba5ede54f1c970531e679bb181c584adb65bf96ad94c52122319edb3"
+    },
+    "template/kits/kaykit-furniture/cactus_small_B.gltf": {
+      "bytes": 3071,
+      "sha256": "f3f9555486151b309d682a94dc120d893167bd8f506f61c20264a23c8b54d38d"
+    },
+    "template/kits/kaykit-furniture/chair_A.bin": {
+      "bytes": 16504,
+      "sha256": "8db53212634ccc983dc0e9940f2809b3951abe91d0cc8ad040cf74d7100f19a8"
+    },
+    "template/kits/kaykit-furniture/chair_A.gltf": {
+      "bytes": 3022,
+      "sha256": "fdc71044f23c89c5cff9093cff18bac295c9b750e73daf3cbd8ee6ca9e930dbb"
+    },
+    "template/kits/kaykit-furniture/chair_A_wood.bin": {
+      "bytes": 16504,
+      "sha256": "726ea8962909becf3d925d272928a8e26a1f345fc9f8f165e7424221c69be733"
+    },
+    "template/kits/kaykit-furniture/chair_A_wood.gltf": {
+      "bytes": 3032,
+      "sha256": "e17a16127b9a3e44ef8888c9d52fe7ec09a06b348934627816a538720793af8d"
+    },
+    "template/kits/kaykit-furniture/chair_B.bin": {
+      "bytes": 18240,
+      "sha256": "1862f8c8392a67e39219e480ba2aafd19e67bbbfe7c6d3b459f082dea041a1fa"
+    },
+    "template/kits/kaykit-furniture/chair_B.gltf": {
+      "bytes": 3049,
+      "sha256": "e9cb04ebee4a60a22a26449b46c22efd3c7a022a3bab937ac813ed30f4392855"
+    },
+    "template/kits/kaykit-furniture/chair_B_wood.bin": {
+      "bytes": 18240,
+      "sha256": "223864f633ba3c5fb06e239a907b5f379fe0a3ad4f5c5fff2577e97ef0f6250d"
+    },
+    "template/kits/kaykit-furniture/chair_B_wood.gltf": {
+      "bytes": 3059,
+      "sha256": "7a19685725e1878f960e0ce724eaffc9a2a5fe36c0496608dd5328aa73290f03"
+    },
+    "template/kits/kaykit-furniture/chair_C.bin": {
+      "bytes": 12608,
+      "sha256": "dbcd655953927997f2a4f61676692d053f4eb261b364fe5441276aa4614cfc9d"
+    },
+    "template/kits/kaykit-furniture/chair_C.gltf": {
+      "bytes": 3036,
+      "sha256": "fc042915c24c52f96f0571db348a2de275b15c0065c3e561fce37d4dbc81568a"
+    },
+    "template/kits/kaykit-furniture/chair_stool.bin": {
+      "bytes": 10832,
+      "sha256": "c99c96e2440a55c6c08ac929493424b221b11482618229fcf8574baa93ab4566"
+    },
+    "template/kits/kaykit-furniture/chair_stool.gltf": {
+      "bytes": 3042,
+      "sha256": "6f830305b9afb97f8d77d52a92971ee237d3012db2ca1abbd4abafc2d82f4c46"
+    },
+    "template/kits/kaykit-furniture/chair_stool_wood.bin": {
+      "bytes": 10832,
+      "sha256": "59ebde1791f6c46b6f3880cbe5632e44b123466a1bc7d2d2f3008da9a2a492ac"
+    },
+    "template/kits/kaykit-furniture/chair_stool_wood.gltf": {
+      "bytes": 3052,
+      "sha256": "b1670bee678ab5920ad8ef3a6fb7c6146054bb7b859798f86aaac96be5765f35"
+    },
+    "template/kits/kaykit-furniture/couch.bin": {
+      "bytes": 21416,
+      "sha256": "00f6c9892aa87e2894e049ba47d697307c158c5096eb41bdd44474d5e7ecf5e0"
+    },
+    "template/kits/kaykit-furniture/couch.gltf": {
+      "bytes": 3014,
+      "sha256": "1a5b74b3a3368870783743c5ce7baa61f45f71131dca66af80b35fd4ac63c222"
+    },
+    "template/kits/kaykit-furniture/couch_pillows.bin": {
+      "bytes": 27632,
+      "sha256": "3157c7ce9717ff69f198f9da0395d7a57e9ab230f2161990f86e21395608cc3e"
+    },
+    "template/kits/kaykit-furniture/couch_pillows.gltf": {
+      "bytes": 3030,
+      "sha256": "d3396c15fc460c5db1e2db95b06bb623140c269369f2e9bc38dc4d3b5807011c"
+    },
+    "template/kits/kaykit-furniture/furniturebits_texture.png": {
+      "bytes": 15605,
+      "sha256": "de62db37a80d1801c3d9eb674890ae04b04469e0c149481a51fa250562c628dc"
+    },
+    "template/kits/kaykit-furniture/lamp_standing.bin": {
+      "bytes": 11648,
+      "sha256": "ee58a9e2776406071c8ac60714f1b4dd7ad83a11848ee24aec77b297c9d535d9"
+    },
+    "template/kits/kaykit-furniture/lamp_standing.gltf": {
+      "bytes": 3034,
+      "sha256": "ff42a083e688c94948493c441d4db51c7e0736336525b3eed4f4da75825b88b7"
+    },
+    "template/kits/kaykit-furniture/lamp_table.bin": {
+      "bytes": 12816,
+      "sha256": "c3d4cc2fea09cfb3037b9ece861abf6126cae3226858f18de37bd8cf87a06145"
+    },
+    "template/kits/kaykit-furniture/lamp_table.gltf": {
+      "bytes": 3029,
+      "sha256": "7cc2e9f24145551bfc919247e74a414bbd40bc2fde1fb9a1ac33e16cb9d0497b"
+    },
+    "template/kits/kaykit-furniture/pictureframe_large_A.bin": {
+      "bytes": 3176,
+      "sha256": "85368442c0af0cc12cd32fa512284391905219dd7a88e3360d69a1a25db2262c"
+    },
+    "template/kits/kaykit-furniture/pictureframe_large_A.gltf": {
+      "bytes": 3071,
+      "sha256": "b12aadc4e0179aa9c27a18cd31f5a980159188a20d11cc62b9c5a97e4381c59f"
+    },
+    "template/kits/kaykit-furniture/pictureframe_large_B.bin": {
+      "bytes": 3176,
+      "sha256": "ff87db23fa7e1b9c7e55c8a25bbb9b5d37f11bf94c36e1d97b104fa8d9b22660"
+    },
+    "template/kits/kaykit-furniture/pictureframe_large_B.gltf": {
+      "bytes": 3054,
+      "sha256": "1ee9d4842d9f4626e08ffce88e34293a7a8b11ffdc1cd0340eb934c209a97cdc"
+    },
+    "template/kits/kaykit-furniture/pictureframe_medium.bin": {
+      "bytes": 3176,
+      "sha256": "ae120086448ad5f8c8a2e1a360355f9052f4b7848e5b422b00398827b9355e8d"
+    },
+    "template/kits/kaykit-furniture/pictureframe_medium.gltf": {
+      "bytes": 3069,
+      "sha256": "768ebf5e81d2d4dfe87276e70b7373ee541592ca409a57067e5e76626a010926"
+    },
+    "template/kits/kaykit-furniture/pictureframe_small_A.bin": {
+      "bytes": 3176,
+      "sha256": "e0e7dd8c5fcbc564e19934d9b820942aaa0637c1a7112e714d56db9d90926db6"
+    },
+    "template/kits/kaykit-furniture/pictureframe_small_A.gltf": {
+      "bytes": 3073,
+      "sha256": "4482cf85a994f9ba3ef45fe490858e5633ef0f09767f79a8511b826024e1de85"
+    },
+    "template/kits/kaykit-furniture/pictureframe_small_B.bin": {
+      "bytes": 3176,
+      "sha256": "08da006ae3bb669f591b742ce25aa9007068282be3cae1fc43525f623ab25fca"
+    },
+    "template/kits/kaykit-furniture/pictureframe_small_B.gltf": {
+      "bytes": 3073,
+      "sha256": "b65a9e655be3dbdfa02c0363bf5652461b480f53a584a3749d19e26120435bfa"
+    },
+    "template/kits/kaykit-furniture/pictureframe_small_C.bin": {
+      "bytes": 3176,
+      "sha256": "0b4a3ef34939cf0232bf0d01a398095238704385314e02c196e44d38c9322a14"
+    },
+    "template/kits/kaykit-furniture/pictureframe_small_C.gltf": {
+      "bytes": 3071,
+      "sha256": "ca88e60a46bfa85e6b22bd318b2d2aac33a247ab0d480ae995fa13157f4d2731"
+    },
+    "template/kits/kaykit-furniture/pictureframe_standing_A.bin": {
+      "bytes": 4092,
+      "sha256": "5c1f0b5344fea1938b5058bc6f1f5b402593728a6d0b926e3eb542e1de0807d3"
+    },
+    "template/kits/kaykit-furniture/pictureframe_standing_A.gltf": {
+      "bytes": 3050,
+      "sha256": "214ae94eacc35984cfec9185ef05e6c930bea45c974b3cec013e991b841fae1b"
+    },
+    "template/kits/kaykit-furniture/pictureframe_standing_B.bin": {
+      "bytes": 4188,
+      "sha256": "e94f9884301a778cee61c3c03b63e7c013a66a1dc32f42f75e25650e9918c203"
+    },
+    "template/kits/kaykit-furniture/pictureframe_standing_B.gltf": {
+      "bytes": 3081,
+      "sha256": "93933e6d9b96b8f3718e2dc7be1723e8bf8604f35dd035796a88618f2a33dddc"
+    },
+    "template/kits/kaykit-furniture/pillow_A.bin": {
+      "bytes": 2724,
+      "sha256": "9a295dd293a96e518b0388d3cfcbc7c0ce491e46cfe2c5e3affa016b99e8c0ff"
+    },
+    "template/kits/kaykit-furniture/pillow_A.gltf": {
+      "bytes": 3029,
+      "sha256": "c24247361c709675257b516dfab950708adf8c086710e8a1fc85e572ea5ebb61"
+    },
+    "template/kits/kaykit-furniture/pillow_B.bin": {
+      "bytes": 2724,
+      "sha256": "4cf9482b7fc816e038da3f25a793761b30d60880cb24b4f04ce1aee5f07f9d53"
+    },
+    "template/kits/kaykit-furniture/pillow_B.gltf": {
+      "bytes": 3029,
+      "sha256": "cf47391e684e93241ba5f9db6bb1e518700fe3a7a79b7f58c40e38ee62e9e36d"
+    },
+    "template/kits/kaykit-furniture/rug_oval_A.bin": {
+      "bytes": 6560,
+      "sha256": "4d55cba0cc3e86c930b320a14a25d2742e8bd214f298bfbf23f73329b0cea32e"
+    },
+    "template/kits/kaykit-furniture/rug_oval_A.gltf": {
+      "bytes": 2970,
+      "sha256": "5d49e065dcb89c0585a17c41823b19788c6e41ab2d8dd45299250241911b1231"
+    },
+    "template/kits/kaykit-furniture/rug_oval_B.bin": {
+      "bytes": 6560,
+      "sha256": "57804d2de6c6ce964b5e597d288492912d99fc90a311e86ea6e80a6a22087a55"
+    },
+    "template/kits/kaykit-furniture/rug_oval_B.gltf": {
+      "bytes": 2970,
+      "sha256": "34e61ec3d96e4af2de6691fa376796469d157f82f91fbc69d69a2e364ce95851"
+    },
+    "template/kits/kaykit-furniture/rug_rectangle_A.bin": {
+      "bytes": 1800,
+      "sha256": "10eb71fc2b20b056b6186526d451ee0a560c425495402d7818f4413795aba506"
+    },
+    "template/kits/kaykit-furniture/rug_rectangle_A.gltf": {
+      "bytes": 2971,
+      "sha256": "892417306a01eac711c6af97b148fc152d375940ec3660964b36e10ea2a8cfda"
+    },
+    "template/kits/kaykit-furniture/rug_rectangle_B.bin": {
+      "bytes": 1800,
+      "sha256": "d60abedef14aed184c9231fc59ff296bd9435b8fe28844804c5aa4515beb3b70"
+    },
+    "template/kits/kaykit-furniture/rug_rectangle_B.gltf": {
+      "bytes": 2971,
+      "sha256": "03fba0522315e872a545fe915f111aaaa54d5682329766e98e1fcb6e9a78ba51"
+    },
+    "template/kits/kaykit-furniture/rug_rectangle_stripes_A.bin": {
+      "bytes": 2712,
+      "sha256": "4ce28e95c940d486b3bb94e91b79a8ad9633b3628dbd6f07be03a6ec6b3ac579"
+    },
+    "template/kits/kaykit-furniture/rug_rectangle_stripes_A.gltf": {
+      "bytes": 2988,
+      "sha256": "daeafdd3efd5c2d3781426d1bb48ac6dc31893dea30abd3e6f2b22ff70890c55"
+    },
+    "template/kits/kaykit-furniture/rug_rectangle_stripes_B.bin": {
+      "bytes": 2712,
+      "sha256": "b4fbacb59a9289490f74d059e921efcc6aaef54a3ba3e8f4b927886aed93da5c"
+    },
+    "template/kits/kaykit-furniture/rug_rectangle_stripes_B.gltf": {
+      "bytes": 2988,
+      "sha256": "dbad49ace370c37e3821b5f029dd8af0ed0ea6b768180983ca960d5b2565fa85"
+    },
+    "template/kits/kaykit-furniture/shelf_A_big.bin": {
+      "bytes": 10104,
+      "sha256": "d133c5a07e63360d69a1363d6a96cc011b4db9e645358824fb8f274b02a59700"
+    },
+    "template/kits/kaykit-furniture/shelf_A_big.gltf": {
+      "bytes": 3025,
+      "sha256": "e2f1e24576e603a390f29f5c55c2013389cebaddb0255e1a4808e35ef1279873"
+    },
+    "template/kits/kaykit-furniture/shelf_A_small.bin": {
+      "bytes": 10104,
+      "sha256": "4e87b996fe8184cac7d556d0ea854513bd7d04e674d254fb8c7d296320cbdfc0"
+    },
+    "template/kits/kaykit-furniture/shelf_A_small.gltf": {
+      "bytes": 3033,
+      "sha256": "198fb7851f987c51c8dba4ea2e22c27345467c1cbef700995699c10298f9edd5"
+    },
+    "template/kits/kaykit-furniture/shelf_B_large.bin": {
+      "bytes": 10104,
+      "sha256": "30bbd1a44054d02245bd7388d7143c5f676928d4e293a93f9fd442479afd4840"
+    },
+    "template/kits/kaykit-furniture/shelf_B_large.gltf": {
+      "bytes": 3047,
+      "sha256": "438921fdd044014a02f4e77e4b02205222d83cec3632db2eb8dad50173b24d5c"
+    },
+    "template/kits/kaykit-furniture/shelf_B_large_decorated.bin": {
+      "bytes": 25772,
+      "sha256": "80b560eac9dd1d2750149f96f4845ead4c734f446088975a5c0a1c259dd50611"
+    },
+    "template/kits/kaykit-furniture/shelf_B_large_decorated.gltf": {
+      "bytes": 3069,
+      "sha256": "fc613ad31e07529ad1ec9044a8e7e900821c8636efbd714a3238292326a49fad"
+    },
+    "template/kits/kaykit-furniture/shelf_B_small.bin": {
+      "bytes": 10104,
+      "sha256": "7e75cbd1c734a901852c4dc924dc47f9fa75eaed85b19503a6b24218b5efcdb1"
+    },
+    "template/kits/kaykit-furniture/shelf_B_small.gltf": {
+      "bytes": 3049,
+      "sha256": "6e6a946ef20fc916247f9ff59b74a3c958edad53c2594356086e7e36fcde5e6e"
+    },
+    "template/kits/kaykit-furniture/shelf_B_small_decorated.bin": {
+      "bytes": 23416,
+      "sha256": "de3efcfcdc9572dfb1f82d22f99017d56e0b7c1451ce9bbe12fe1d828f8c677f"
+    },
+    "template/kits/kaykit-furniture/shelf_B_small_decorated.gltf": {
+      "bytes": 3071,
+      "sha256": "7a8748dbe6dc428aa45dbef650c7d10bccee41e823c832ecd9a95b870675aa59"
+    },
+    "template/kits/kaykit-furniture/table_low.bin": {
+      "bytes": 12408,
+      "sha256": "e9f604c5676bfa974d6d1bf45757a11d298ac40e8e7981be29d249936c8339cd"
+    },
+    "template/kits/kaykit-furniture/table_low.gltf": {
+      "bytes": 2990,
+      "sha256": "3bf202a3ee70ee95943c26419bd5f540353a16b8b6a0b41449746f85c3319a2a"
+    },
+    "template/kits/kaykit-furniture/table_medium.bin": {
+      "bytes": 9328,
+      "sha256": "0e6ba8fd006f673d946979e45487067f4e274be9bbd07816fd371578d2a37518"
+    },
+    "template/kits/kaykit-furniture/table_medium.gltf": {
+      "bytes": 2973,
+      "sha256": "fd5e5fe8bbf1d3729b6bd725165d58490e9cbd8dd46ce42314b01f20951a302b"
+    },
+    "template/kits/kaykit-furniture/table_medium_long.bin": {
+      "bytes": 9328,
+      "sha256": "b436c4b982a7defac5310f6ca17bf387f24c8c9b843e035c09d23094ace9b788"
+    },
+    "template/kits/kaykit-furniture/table_medium_long.gltf": {
+      "bytes": 2987,
+      "sha256": "e3ba8f08ce5964d602cde13ecba2b837f90b3ed22d092e28fa489f3c216e2488"
+    },
+    "template/kits/kaykit-furniture/table_small.bin": {
+      "bytes": 9328,
+      "sha256": "e18bad66ad227a4a374fd58fbe6870a73c0f3f3687cb363506e0d77e07964066"
+    },
+    "template/kits/kaykit-furniture/table_small.gltf": {
+      "bytes": 2979,
+      "sha256": "6ae46ef60d18cf1fe507fbb2fb20235144af2ac7101f410269a761ac91ae9aee"
+    },
+    "template/kits/kaykit-restaurant/LICENSE.txt": {
+      "bytes": 897,
+      "sha256": "47a1812de438d7452117753d0efbe734c5293db00859b605679128725acf86ef"
+    },
+    "template/kits/kaykit-restaurant/bowl.bin": {
+      "bytes": 8256,
+      "sha256": "63e58259e0f92cad6d4cab88ac89609b1ee877b059c2f9658343e809b543fe73"
+    },
+    "template/kits/kaykit-restaurant/bowl.gltf": {
+      "bytes": 3041,
+      "sha256": "cc10f197bd52be38352c1c7bf1371a577ca5e9a64f05059cae357eff138f8916"
+    },
+    "template/kits/kaykit-restaurant/bowl_dirty.bin": {
+      "bytes": 11196,
+      "sha256": "24d485317a258608aa803ff94df4a33b7d02a53e74459c70ca5be02b7571ff6d"
+    },
+    "template/kits/kaykit-restaurant/bowl_dirty.gltf": {
+      "bytes": 3054,
+      "sha256": "912c0b94be5b155a9c648fc279cdf8827aab2d0686d6833f6ae45335b00b473d"
+    },
+    "template/kits/kaykit-restaurant/bowl_small.bin": {
+      "bytes": 8768,
+      "sha256": "78c8d4b1735eb91348878d4621dbbeb5f3ede2c39782226cd5bf26ce1cbe96c5"
+    },
+    "template/kits/kaykit-restaurant/bowl_small.gltf": {
+      "bytes": 3040,
+      "sha256": "d015f6b90078827d1533b53b329a3fdf48edad38edf76f433f4da2596409650c"
+    },
+    "template/kits/kaykit-restaurant/chair_A.bin": {
+      "bytes": 16872,
+      "sha256": "c95a15bc30e2bb9f122762590819c99934db31b7e7dbf3e54b68eb105e36148b"
+    },
+    "template/kits/kaykit-restaurant/chair_A.gltf": {
+      "bytes": 3037,
+      "sha256": "0d0abdc382abedb3e4bc2e0260af663c16ff2dab0d441f09d675e0709a7a7310"
+    },
+    "template/kits/kaykit-restaurant/chair_B.bin": {
+      "bytes": 16872,
+      "sha256": "bd49e308ee3ba0c68a8ded2aebbdf3575c6b676adfc291dcf7e0748b5bdce2fa"
+    },
+    "template/kits/kaykit-restaurant/chair_B.gltf": {
+      "bytes": 3037,
+      "sha256": "99f967a4de8d458fb4c75e9c32e64e3871fa0d18d4a0df65b40120e3b6d35707"
+    },
+    "template/kits/kaykit-restaurant/chair_stool.bin": {
+      "bytes": 10016,
+      "sha256": "dc5b44cad6aece8dc5c6de343f76ff6d600a8bf3c24da27dc44e62a583176325"
+    },
+    "template/kits/kaykit-restaurant/chair_stool.gltf": {
+      "bytes": 3009,
+      "sha256": "6b224ab4884e7fff7083c02f630afc63cad698dbd4a99860d6f8988f308069b6"
+    },
+    "template/kits/kaykit-restaurant/crate.bin": {
+      "bytes": 8984,
+      "sha256": "252687039209b62a3283319d2836d0e0d6745dd638ea53e2315df981c75a6c07"
+    },
+    "template/kits/kaykit-restaurant/crate.gltf": {
+      "bytes": 3017,
+      "sha256": "f745014f6239147f2528ac24ef988a5833d048bd3aede81085f4c4fc879a8e16"
+    },
+    "template/kits/kaykit-restaurant/crate_buns.bin": {
+      "bytes": 102776,
+      "sha256": "027f1511a12f4b4bd7926ef592731e2a3f2414e30195f5648f8df016c352781e"
+    },
+    "template/kits/kaykit-restaurant/crate_buns.gltf": {
+      "bytes": 3041,
+      "sha256": "1bf19d10a601dc62820df5c2ccb239cd1fb35f5a5866363810b8c3c33b2a3594"
+    },
+    "template/kits/kaykit-restaurant/crate_carrots.bin": {
+      "bytes": 63184,
+      "sha256": "40e0bf2bced5f00d6d5af93ec3769a335a37291c47e6d6bab82db7fd940f1454"
+    },
+    "template/kits/kaykit-restaurant/crate_carrots.gltf": {
+      "bytes": 3046,
+      "sha256": "874ce9c535908dbc355b42c99c1b04dc8e5ba0e3b5b3c7687b21165dd09a2429"
+    },
+    "template/kits/kaykit-restaurant/crate_cheese.bin": {
+      "bytes": 50248,
+      "sha256": "19e9337e9fa91d0b93ae7811650e08e2c381f5f079841ffa74895a919662af36"
+    },
+    "template/kits/kaykit-restaurant/crate_cheese.gltf": {
+      "bytes": 3043,
+      "sha256": "33e677e0ed4a7b89fd1e03316827cc8160dccab6ef6e29417b2f914caff13d0f"
+    },
+    "template/kits/kaykit-restaurant/crate_ham.bin": {
+      "bytes": 26392,
+      "sha256": "5cbe769bcdfc32cea94a1ce7e65e1acfdc4246085b52d3958d9099d884df7aa6"
+    },
+    "template/kits/kaykit-restaurant/crate_ham.gltf": {
+      "bytes": 3030,
+      "sha256": "b053509349cb31f48cf512d387ede276b6d3a08ac50d0daec1363478b27d699e"
+    },
+    "template/kits/kaykit-restaurant/crate_lettuce.bin": {
+      "bytes": 69416,
+      "sha256": "52646e26ffeff9b5ffc1e43ab04a02bc1f7be5f8fa979130d22fa6add086c208"
+    },
+    "template/kits/kaykit-restaurant/crate_lettuce.gltf": {
+      "bytes": 3046,
+      "sha256": "cdc567b305563ffc9d49020e5baddfce95b26a9d76f375e5652b7671addcd5ee"
+    },
+    "template/kits/kaykit-restaurant/crate_lid.bin": {
+      "bytes": 12504,
+      "sha256": "3723dbf9a7a9f2b06da7e0359bfbd0735c370d805644f5df4a961fc1ec30dc80"
+    },
+    "template/kits/kaykit-restaurant/crate_lid.gltf": {
+      "bytes": 2980,
+      "sha256": "04d43a7832346bc68dc560735f8e08c446676768c9a702fda91eea7f6429e476"
+    },
+    "template/kits/kaykit-restaurant/crate_onions.bin": {
+      "bytes": 60664,
+      "sha256": "44cad75a538bd9f9d3801df15df9d64ee1b37596aff9d74b72850614e1297510"
+    },
+    "template/kits/kaykit-restaurant/crate_onions.gltf": {
+      "bytes": 3043,
+      "sha256": "ef56ebc45c3607301743205af71b1af7df5840fde234ae5f8cc04ae1834bc757"
+    },
+    "template/kits/kaykit-restaurant/crate_potatoes.bin": {
+      "bytes": 29960,
+      "sha256": "0f77c9bdef536155f586907f3d100d373c8a62a7a017f032e5e623e604794996"
+    },
+    "template/kits/kaykit-restaurant/crate_potatoes.gltf": {
+      "bytes": 3040,
+      "sha256": "4d04acf2bfebdee4d1f3585cf7e0507d50c61b729c255231271416171af564f5"
+    },
+    "template/kits/kaykit-restaurant/crate_steak.bin": {
+      "bytes": 49304,
+      "sha256": "ed24e6a9db9a7e02aab5181e3743e3d9667e830e38c72951941bdd8fef808ae4"
+    },
+    "template/kits/kaykit-restaurant/crate_steak.gltf": {
+      "bytes": 3041,
+      "sha256": "424a3912f732b673300ac9c76e1e7cf1bf17cb8a975784412a21829230606a53"
+    },
+    "template/kits/kaykit-restaurant/crate_tomatoes.bin": {
+      "bytes": 81904,
+      "sha256": "8b5f6e2796aaf8f205e2130d571ba59bdc0c00f35059a4c457bf91228295d0fe"
+    },
+    "template/kits/kaykit-restaurant/crate_tomatoes.gltf": {
+      "bytes": 3048,
+      "sha256": "ac6f8440203300763a3381b0fac4937707096832d91267eead1647d5a2e01846"
+    },
+    "template/kits/kaykit-restaurant/cuttingboard.bin": {
+      "bytes": 2212,
+      "sha256": "5b2e7f063f3ddea8ef54e9d248cd18966d11e4a5ce4e2aa2486fc1e4ed9efb26"
+    },
+    "template/kits/kaykit-restaurant/cuttingboard.gltf": {
+      "bytes": 2966,
+      "sha256": "8e21f1d8ed779beb58dc7e159adba88a0a0317b53ce3d75e380841ff393b0072"
+    },
+    "template/kits/kaykit-restaurant/dishrack.bin": {
+      "bytes": 13344,
+      "sha256": "dcbe7a3b18e73f9bc33a2fca40d422cc1e7a82a0c384753302601239b40c7367"
+    },
+    "template/kits/kaykit-restaurant/dishrack.gltf": {
+      "bytes": 3030,
+      "sha256": "cda49e3619b21fe5cc75b5114d59cc1ab8996b48aedf2b063bcd84c09d163419"
+    },
+    "template/kits/kaykit-restaurant/dishrack_plates.bin": {
+      "bytes": 37920,
+      "sha256": "cf407f6199ece5af971d6c5200c956a14ce4d83f12ca212a1d669c5a93975595"
+    },
+    "template/kits/kaykit-restaurant/dishrack_plates.gltf": {
+      "bytes": 3052,
+      "sha256": "1b5884389ac2a771710996a9331946f29135a17ba7e7a9e494a4d451c53468dc"
+    },
+    "template/kits/kaykit-restaurant/door_A.bin": {
+      "bytes": 11752,
+      "sha256": "7db6f8465a5851c7cc38c1c41cf5845a652624f46118e2533847585d06c275b5"
+    },
+    "template/kits/kaykit-restaurant/door_A.gltf": {
+      "bytes": 3026,
+      "sha256": "5bcfe533544343c0dc6e32ce96ee727b2525ca76233c2db560961bc733d78cdc"
+    },
+    "template/kits/kaykit-restaurant/door_B.bin": {
+      "bytes": 11752,
+      "sha256": "7784d66b5676999fc9e79ef85a0f95b45f942f20782c1af89c60fa725acdb0b3"
+    },
+    "template/kits/kaykit-restaurant/door_B.gltf": {
+      "bytes": 3026,
+      "sha256": "b30674b5655925030aabe7520bd2fc1aa8e9d1d3318373fb5f606aa0f281fb63"
+    },
+    "template/kits/kaykit-restaurant/extractorhood.bin": {
+      "bytes": 11912,
+      "sha256": "d9a31db725f770ee6099fd3e5d84bef651c315fec104b32c87f17e13831ee319"
+    },
+    "template/kits/kaykit-restaurant/extractorhood.gltf": {
+      "bytes": 2967,
+      "sha256": "eef870be46217dcf23c6b644b3505626b302d6ff877fa0165932b65d5c4fccaa"
+    },
+    "template/kits/kaykit-restaurant/floor_kitchen.bin": {
+      "bytes": 3232,
+      "sha256": "05f3a380b290d59b75eeb000f1b476e42d92a21198850a2af79a28b3dae072f5"
+    },
+    "template/kits/kaykit-restaurant/floor_kitchen.gltf": {
+      "bytes": 2947,
+      "sha256": "a258c6bbc92264a3e163b7d1c01e6d3ccf04ef9fba98a07b0f6dcd7408250f4b"
+    },
+    "template/kits/kaykit-restaurant/floor_kitchen_small.bin": {
+      "bytes": 3232,
+      "sha256": "558ad83588578341b34d2f0a2fddbb0bf2f33493706387839df913b619f5c685"
+    },
+    "template/kits/kaykit-restaurant/floor_kitchen_small.gltf": {
+      "bytes": 2959,
+      "sha256": "1edbf77831d7ab8146a37cc4cfd81af064b623629deb665b25ebe2aa4abc1808"
+    },
+    "template/kits/kaykit-restaurant/food_burger.bin": {
+      "bytes": 62308,
+      "sha256": "449ac7849b4bfb2dac8858d8c54435bd452a6115b5c1393cb555357cc5b1c861"
+    },
+    "template/kits/kaykit-restaurant/food_burger.gltf": {
+      "bytes": 3066,
+      "sha256": "1d2f6b52ead42cb513f5ae7a71b56a98286c68035518b746857abd95ecdf28f6"
+    },
+    "template/kits/kaykit-restaurant/food_dinner.bin": {
+      "bytes": 44744,
+      "sha256": "cdab092747bd4cdafaf8966e0d510f227e7becd695d71d312a3055fdfa098e47"
+    },
+    "template/kits/kaykit-restaurant/food_dinner.gltf": {
+      "bytes": 3065,
+      "sha256": "d5882d178346c41305152ee9199d7fbee3fa8e34704292e906d13372f374a242"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_bun.bin": {
+      "bytes": 15632,
+      "sha256": "a49d342c9dad3f2318798f7dddd72298ea3d364cc76a6440efacd46ffb473fe8"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_bun.gltf": {
+      "bytes": 3071,
+      "sha256": "d535883d1395208132a441a264c6bb91f0fb045a4a2bac613ba599fca7ca7c06"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_bun_bottom.bin": {
+      "bytes": 4944,
+      "sha256": "51c24200117dbdc3f853bb1385e342ddd915a3fbcdf591884b137062babed2c8"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_bun_bottom.gltf": {
+      "bytes": 3082,
+      "sha256": "865d0f40595c36bff67c1045cfc059e8f5c9c7dd4420db1f0ab5aa505dcfbc54"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_bun_top.bin": {
+      "bytes": 11968,
+      "sha256": "55887552ae9fcdb723dffc952bca66ccc9eb1e33d202f0f6f833ab598e5a8924"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_bun_top.gltf": {
+      "bytes": 3076,
+      "sha256": "1b1c26ce5387a03e79feb37a879e6105150459095f6995689eecf6f5f69df504"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_burger_cooked.bin": {
+      "bytes": 7264,
+      "sha256": "d3fd36b8ecda288ac50c04f95045df4cff8e71dbb96894cc3efbb7b0bbffa13e"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_burger_cooked.gltf": {
+      "bytes": 3092,
+      "sha256": "7efb5080c7cd9d21c03c39f1ba767554f186abb4fb1fcac95daaeaaf914ec2b7"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_burger_trash.bin": {
+      "bytes": 7264,
+      "sha256": "da1b40551869253f751dc01a6ef9a2b455924d3f75a765385ea120c13a8e519b"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_burger_trash.gltf": {
+      "bytes": 3090,
+      "sha256": "b1ded7414dad7c1e1337cd5c2e3644551e32b9bda8db1d8fa0ad7d020ab82a57"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_burger_uncooked.bin": {
+      "bytes": 6688,
+      "sha256": "00a3325a8e73fc285260809282762bee92ac7e07230e052415736a48054f538b"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_burger_uncooked.gltf": {
+      "bytes": 3096,
+      "sha256": "46f1e48ac0ca67a7c10dcdceae4d7c15db5e97cf2ce5a2e979996f59b43cda25"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_carrot.bin": {
+      "bytes": 10072,
+      "sha256": "eb86af3ba6189850e98e399ae69cc836cbba741f6a20492f84a9b1504d84c44d"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_carrot.gltf": {
+      "bytes": 3076,
+      "sha256": "8c794b3ee8326723ed7b86fec1f5df4e8784d4816140ff1df7cb816d89a6696c"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_carrot_chopped.bin": {
+      "bytes": 18276,
+      "sha256": "b177512541a687b355c8b354f94a48a7806ff6ae7d4156dbaf5c347e83d2d68d"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_carrot_chopped.gltf": {
+      "bytes": 3097,
+      "sha256": "16419d4357071e9ba2e2067ff90eeca752246c96472d0913c75b7bfb4f6be17a"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_carrot_pieces.bin": {
+      "bytes": 22144,
+      "sha256": "b17c81c1c1b82742ac153f64b8e9c0dd805690a829643a5a19401cd215802d2b"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_carrot_pieces.gltf": {
+      "bytes": 3096,
+      "sha256": "cbb4c089a0af30e6b390a0cae2bec8e27970a72a2a825900aa98f369c398f1ca"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_cheese.bin": {
+      "bytes": 10060,
+      "sha256": "07af05a4bd7e1f117c30cb7367f07e5181469803b16833825bc1c843e69948fd"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_cheese.gltf": {
+      "bytes": 3061,
+      "sha256": "d229e1ab2c74629c4df80250aced5acbc69e5811d4809ba1e52569ee6c825816"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_cheese_chopped.bin": {
+      "bytes": 9908,
+      "sha256": "10cf7a02591c65bbfc0caf40678acfc42e9d7d9ca5dd937c488c90ea2e2b19e8"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_cheese_chopped.gltf": {
+      "bytes": 3091,
+      "sha256": "e9adbf73cb0cf49329b0a95e24156f614a964f4197f807591230d11717872b79"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_cheese_slice.bin": {
+      "bytes": 2020,
+      "sha256": "343ad449b9cf5a8168fc41e43d0cb359ce4b439f249c6de733727cba5483b664"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_cheese_slice.gltf": {
+      "bytes": 3080,
+      "sha256": "835a0e36811df9d27f7e14caeb38a60a4a5c61eb2396a41630eda2d67c6729ff"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_ham.bin": {
+      "bytes": 8672,
+      "sha256": "bc2c518205770c71a4a775ad53dc3579bb84b01cf572605fc32c2d9dd84425f1"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_ham.gltf": {
+      "bytes": 3068,
+      "sha256": "4d1d9a9661a7872bdb85c52e3d9f8d7ad99fdc5cc4ea2665f0dd5c788a2fcba8"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_ham_cooked.bin": {
+      "bytes": 8672,
+      "sha256": "31f9e1d3ec63c65fca72a315acc3a7972cb033f390e31352c8c1861e2c72d9c0"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_ham_cooked.gltf": {
+      "bytes": 3082,
+      "sha256": "ee6657913d75a268a26a14d81651f5db1ad8b599fd42c058106a411f37536834"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_ham_trash.bin": {
+      "bytes": 8672,
+      "sha256": "2c5f14353ba1dc6baa85f0c893622ebb49310cb1576934538ad39a22e74dad91"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_ham_trash.gltf": {
+      "bytes": 3080,
+      "sha256": "ed98d76b591c02baf77c586ecec432e03445b33ede4cb67d9f7ba9ba0a6c2c8b"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_lettuce.bin": {
+      "bytes": 14932,
+      "sha256": "9bcd2d629c76503367863108f771e0faca1b04a0a7a2d1b3138534c1c6928c46"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_lettuce.gltf": {
+      "bytes": 3193,
+      "sha256": "ec904de2db1021eb234a1d700a4f6fe6f6ef4ab6125b9c8bae4fb6cf3bcb135d"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_lettuce_chopped.bin": {
+      "bytes": 15732,
+      "sha256": "783f757c660f79b8828b6e992598a18ecbb76683ebebbb485ac97079b555433d"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_lettuce_chopped.gltf": {
+      "bytes": 3208,
+      "sha256": "476b1e2b8927a1851b6da10986903867ea26ddada7777c53f61d51c579ba0b9e"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_lettuce_slice.bin": {
+      "bytes": 5864,
+      "sha256": "b80221e0883fefb96a71a630b41720a77933527fc8fcb085db36abc37438ac55"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_lettuce_slice.gltf": {
+      "bytes": 3086,
+      "sha256": "7bbb31a47cce17757809963022ece548000100692fbf9bf79711ffcc29c38923"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_onion.bin": {
+      "bytes": 10336,
+      "sha256": "d7146fca7faa3f78797c852fbbbc3bda8fe1d2e0274e20f2d12d639735aec9f0"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_onion.gltf": {
+      "bytes": 3060,
+      "sha256": "b507c3964dfa8c4f6679c104d62ebd51a99c49296c6ccd823b5b7958d21df08f"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_onion_chopped.bin": {
+      "bytes": 25792,
+      "sha256": "29b8415216ed71b6d5abe4740f44a8998430d10d3766db47a5645cdbf7e4e35f"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_onion_chopped.gltf": {
+      "bytes": 3092,
+      "sha256": "7595a0e14f6344b41696d0d322f7f79c43aaff76915c511940b5d669b07937e1"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_onion_rings.bin": {
+      "bytes": 14592,
+      "sha256": "9c7844fb83955412013b43eacbcbdf161e7828eda5f45a39d38282c1c3f122d4"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_onion_rings.gltf": {
+      "bytes": 3085,
+      "sha256": "840d53d0bbfd3cd30adb239f909b5f92e755eabd936b3a26ebe4611e9071bd29"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_potato.bin": {
+      "bytes": 3496,
+      "sha256": "905ad1d4c25e9b6a4b4eb20c994f485cd3a48f72cb1ce94a34fe37ccb49dc182"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_potato.gltf": {
+      "bytes": 3064,
+      "sha256": "978e456df24110a4ac9f7469bd24a9e65ecc5a312a0475e34cb2567ce19d8f40"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_potato_chopped.bin": {
+      "bytes": 9048,
+      "sha256": "1603f80a6c5881107ced4a6cc6574efdc532928e97396c7e28d1c6940f4ddcd8"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_potato_chopped.gltf": {
+      "bytes": 3090,
+      "sha256": "8e2f5a40e3da3c52d48ea31274cbd3611e91e17878022fb318763d9f4f08a012"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_potato_mashed.bin": {
+      "bytes": 1312,
+      "sha256": "a1f535fca9d2d9a1cd6a078b57957efc11249b73fcbb15dfcf109fe3a49091a0"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_potato_mashed.gltf": {
+      "bytes": 3083,
+      "sha256": "9c350c4df3f932f69dacfa18a9095ff4713aa51269d06bf21f7eaac9743fbe0d"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_steak.bin": {
+      "bytes": 13440,
+      "sha256": "6196cd9e50e6c2db8fdf0472f0cf031245e898cc4fe98424cfad8b207cedb717"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_steak.gltf": {
+      "bytes": 3077,
+      "sha256": "651a04027439cb47c814db3b943cc28f10f7093e74695214ba86441d212873f3"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_steak_pieces.bin": {
+      "bytes": 9264,
+      "sha256": "6c8a3aae1abc8f36fac0a673de6f63a220eff2ed34f4e2e22692212abc9ab5b6"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_steak_pieces.gltf": {
+      "bytes": 3083,
+      "sha256": "0bf450b3fab9b6eccaebac0b9c182b123a13f3d95039716429d1c9c17df661a5"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_tomato.bin": {
+      "bytes": 13304,
+      "sha256": "82a2319e73119c1dbb9e35eb357b205936bf6f185b9bbf1bf66b5025109925b2"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_tomato.gltf": {
+      "bytes": 3082,
+      "sha256": "563c960cbc6a7a0580a75e24e964cab4426fdeda90f602912e57be2fe568c90d"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_tomato_slice.bin": {
+      "bytes": 9512,
+      "sha256": "d82a7994c915130c94cf756970167de9d114d51b30f48257cc7a4ba457f99407"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_tomato_slice.gltf": {
+      "bytes": 3092,
+      "sha256": "060f1f9e14f0e3263a971454253cdb9042c1cd183cbf45e5c9752401f9dc0a22"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_tomato_slices.bin": {
+      "bytes": 20648,
+      "sha256": "fc9aafe5d7e7bfc08ce2df75d2601e6422d266f444c7f8815e085cc21f34f1b9"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_tomato_slices.gltf": {
+      "bytes": 3097,
+      "sha256": "f32bc9cf89580a43318318474f85d61521984a7405c1baac2c49ee315e5d8965"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_vegetableburger_cooked.bin": {
+      "bytes": 16364,
+      "sha256": "c91b4f7431787246f55e895b11c5ea1d6a7c8526166ade96783fb59013c5a36e"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_vegetableburger_cooked.gltf": {
+      "bytes": 3115,
+      "sha256": "e90c90ec14e35d86e5181841cf59f86c2c951ab0dda8712895c6fae313602ce7"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_vegetableburger_uncooked.bin": {
+      "bytes": 15788,
+      "sha256": "c87bf54f0da11e399f8898d47fb516b2bf2500771d368c354871e90a9fced7eb"
+    },
+    "template/kits/kaykit-restaurant/food_ingredient_vegetableburger_uncooked.gltf": {
+      "bytes": 3119,
+      "sha256": "6a1ffd8af79bd81d13eb0144d3fb78e0ec65a387ed3e9f8c54068880ab82e40c"
+    },
+    "template/kits/kaykit-restaurant/food_stew.bin": {
+      "bytes": 22944,
+      "sha256": "74cd8cfe414a46bc5308e93e37bb810694f752e9924ec2abcbb165874cb396eb"
+    },
+    "template/kits/kaykit-restaurant/food_stew.gltf": {
+      "bytes": 3056,
+      "sha256": "753f6b30842589c744f959f5ddb90bf07fba4aba30c5d72dc0ba300549b5bff4"
+    },
+    "template/kits/kaykit-restaurant/food_vegetableburger.bin": {
+      "bytes": 69388,
+      "sha256": "9067b1686122570a627fa1a9321a45669db1975e5c9614cfab4e1d1bddd928d1"
+    },
+    "template/kits/kaykit-restaurant/food_vegetableburger.gltf": {
+      "bytes": 3085,
+      "sha256": "0f99c5c76b49a04224342d3b38cbba7580f69a38f7f1c26c71fd4e8f3d12f878"
+    },
+    "template/kits/kaykit-restaurant/fridge_A.bin": {
+      "bytes": 26980,
+      "sha256": "58448d94b0c4799586344b2802fdb2c83dbdd80a350778621b0da096c7c77459"
+    },
+    "template/kits/kaykit-restaurant/fridge_A.gltf": {
+      "bytes": 7062,
+      "sha256": "a1835597180f9636dd23669900c1f07fd38813fc5a50685e1d4a7ac1b988ae62"
+    },
+    "template/kits/kaykit-restaurant/fridge_A_decorated.bin": {
+      "bytes": 88116,
+      "sha256": "01e82c05c14de76f2131c302b346bf3dbf59bd19f99154734ef48cd9450d703e"
+    },
+    "template/kits/kaykit-restaurant/fridge_A_decorated.gltf": {
+      "bytes": 7125,
+      "sha256": "898bc003e891572956c5eb3aa86c450b94bf66f0434d4d95ad855563b255e34e"
+    },
+    "template/kits/kaykit-restaurant/fridge_B.bin": {
+      "bytes": 19324,
+      "sha256": "b0ddf72a0e50233999a36f8eccc64609fe21d4d12b09371818540d5268e90925"
+    },
+    "template/kits/kaykit-restaurant/fridge_B.gltf": {
+      "bytes": 5016,
+      "sha256": "44944244748e6cba62aaee738c35a6cfea65bfbff00f0c5930550481bd8172f0"
+    },
+    "template/kits/kaykit-restaurant/jar_A_large.bin": {
+      "bytes": 6448,
+      "sha256": "d8c85da629a0a80823720e64bc2885fd8b85783db569a333185f1e5c1534050f"
+    },
+    "template/kits/kaykit-restaurant/jar_A_large.gltf": {
+      "bytes": 3027,
+      "sha256": "593f586c816ff1cf542a4e249da8f27c39ebc22511a75dacc692a0f4092cb60b"
+    },
+    "template/kits/kaykit-restaurant/jar_A_medium.bin": {
+      "bytes": 7208,
+      "sha256": "83882e909ea76df52c42763c85047e1ed6d1bf6a9c5465eeb64ddc1984814cf0"
+    },
+    "template/kits/kaykit-restaurant/jar_A_medium.gltf": {
+      "bytes": 3029,
+      "sha256": "3eadead8b5bc31a99b2ece53e1aede59638eb45191f828f7b768862547465333"
+    },
+    "template/kits/kaykit-restaurant/jar_A_small.bin": {
+      "bytes": 6976,
+      "sha256": "cdfb773edad8d9ca4707797aac2c08c1375caef527a478e482408e829e496c42"
+    },
+    "template/kits/kaykit-restaurant/jar_A_small.gltf": {
+      "bytes": 3056,
+      "sha256": "7ad38df33895d9efbe0fee65df87f7920f75abf403ccbbabc116f70f2dfc225b"
+    },
+    "template/kits/kaykit-restaurant/jar_B_large.bin": {
+      "bytes": 6448,
+      "sha256": "fd1c7564c5de2cf62e0073d875ae6e2f5be8bcc3c988d788fbb22f22320a0561"
+    },
+    "template/kits/kaykit-restaurant/jar_B_large.gltf": {
+      "bytes": 3027,
+      "sha256": "831ca922b891c0efabec644c6d5f03592f519adda86bf5ebebdbfc9b3443574d"
+    },
+    "template/kits/kaykit-restaurant/jar_B_medium.bin": {
+      "bytes": 7208,
+      "sha256": "195369a3f5589cb5e50fa41c1070d753f11e4034ca34bbe45260be67569431c3"
+    },
+    "template/kits/kaykit-restaurant/jar_B_medium.gltf": {
+      "bytes": 3029,
+      "sha256": "c730924b7b6ea11613b236c3bf5225343ae8c89c969cd721b50111402f0f9c6a"
+    },
+    "template/kits/kaykit-restaurant/jar_B_small.bin": {
+      "bytes": 6976,
+      "sha256": "a34b6dabb7059a24ebaf31da87a3431c7c907e9f04f8aec58c39b7cd0cb79682"
+    },
+    "template/kits/kaykit-restaurant/jar_B_small.gltf": {
+      "bytes": 3056,
+      "sha256": "fc75158c9904e5b3f6fa45a27f51f839388ea3419a2a3fc2efcc3ff3efe3c539"
+    },
+    "template/kits/kaykit-restaurant/jar_C_large.bin": {
+      "bytes": 6448,
+      "sha256": "266f5928d20ea1c79f7f879b615bc25239cc60d7ab6471e4c22fa5ba57cfb3c9"
+    },
+    "template/kits/kaykit-restaurant/jar_C_large.gltf": {
+      "bytes": 3027,
+      "sha256": "bd4f4899ad27d751ffe59d8b0664043a85956d40fe5ee3275995b88948bc604a"
+    },
+    "template/kits/kaykit-restaurant/jar_C_medium.bin": {
+      "bytes": 7208,
+      "sha256": "5b65519d559eb16e94ef0c6f5356ba57cfa3865f9f8852a4bbccedef0da16970"
+    },
+    "template/kits/kaykit-restaurant/jar_C_medium.gltf": {
+      "bytes": 3029,
+      "sha256": "86c55c5d8173481d508b9153a1dbe791c1987f9681803eaca7523bc3252aa577"
+    },
+    "template/kits/kaykit-restaurant/jar_C_small.bin": {
+      "bytes": 6976,
+      "sha256": "863cfbb0041a93d7286160a9ab8d1f22f6d555a58df7e8029ed0fa5620dbe7e0"
+    },
+    "template/kits/kaykit-restaurant/jar_C_small.gltf": {
+      "bytes": 3056,
+      "sha256": "e098bf6baddf81dd3bbdfc24f7268b5f3b90831b0ee87c01ad66d767fed54b5e"
+    },
+    "template/kits/kaykit-restaurant/jar_D_large.bin": {
+      "bytes": 6448,
+      "sha256": "5b21bb13531811d8c18fa93e5a42057cd6e79588e1d74d7e1f1d1aa9eefeb6ec"
+    },
+    "template/kits/kaykit-restaurant/jar_D_large.gltf": {
+      "bytes": 3027,
+      "sha256": "4ef3ed47bb21c1c7bea9cd631a8c2207d9e6023a17d04d4a64b863baac60bf89"
+    },
+    "template/kits/kaykit-restaurant/jar_D_medium.bin": {
+      "bytes": 7208,
+      "sha256": "47789bccc8f5df70f5a59c9a86c0a55815a8ef8423e1d501a01d6c7668c9b56f"
+    },
+    "template/kits/kaykit-restaurant/jar_D_medium.gltf": {
+      "bytes": 3029,
+      "sha256": "bc542bfc44f64f16cb2bd3032f760aff9da2888a931db84c9521817807ec1370"
+    },
+    "template/kits/kaykit-restaurant/jar_D_small.bin": {
+      "bytes": 6976,
+      "sha256": "d048d0f70c2e8eb4b311eb66af4825ef16349b0c80037b2cddb71a10fd3326a7"
+    },
+    "template/kits/kaykit-restaurant/jar_D_small.gltf": {
+      "bytes": 3056,
+      "sha256": "c8b230a26b272d4b5a7169e00c5e3ae99221b9909c13d91d2d8369a0cabd6da7"
+    },
+    "template/kits/kaykit-restaurant/ketchup.bin": {
+      "bytes": 6448,
+      "sha256": "d6c747356caaf2dea8058a8568463499d5130c82505f3cecea5e119a3a972bd5"
+    },
+    "template/kits/kaykit-restaurant/ketchup.gltf": {
+      "bytes": 3030,
+      "sha256": "85418b12838767b9368a328c34008324c7cea7ca1a2aac2a6acf98185cf49462"
+    },
+    "template/kits/kaykit-restaurant/kitchencabinet.bin": {
+      "bytes": 7400,
+      "sha256": "a25d0ba886e4bf558ea4afc636f1b62cbd0e45ee4c6a7cc3e488022f98dfc136"
+    },
+    "template/kits/kaykit-restaurant/kitchencabinet.gltf": {
+      "bytes": 2965,
+      "sha256": "73969db052be1f37717012874f43c2dace7e011bf9b59179d8e0d3a40f5c24c1"
+    },
+    "template/kits/kaykit-restaurant/kitchencabinet_corner.bin": {
+      "bytes": 8392,
+      "sha256": "c554ab6a0db2ddc6f1b4004dedf06c45937398533b7690299261578d20fb39f5"
+    },
+    "template/kits/kaykit-restaurant/kitchencabinet_corner.gltf": {
+      "bytes": 2964,
+      "sha256": "25d13aac0312bfd7b2e58efa98e27e982e74947fed9d547dde4b371e33ef80c8"
+    },
+    "template/kits/kaykit-restaurant/kitchencabinet_corner_half.bin": {
+      "bytes": 8520,
+      "sha256": "944a717268b8ef13b831414abcfc6d2f2abecf077bb109c83246de4b988441dd"
+    },
+    "template/kits/kaykit-restaurant/kitchencabinet_corner_half.gltf": {
+      "bytes": 2974,
+      "sha256": "e761cdfb855a8dc00ffbae1ff7410ab62a43ccdd5ee857d6f9f242b6235cef1e"
+    },
+    "template/kits/kaykit-restaurant/kitchencabinet_half.bin": {
+      "bytes": 7400,
+      "sha256": "b4360cc622b3d39df2629884260aeb86dd55853f644a724371be2fb2f10de21b"
+    },
+    "template/kits/kaykit-restaurant/kitchencabinet_half.gltf": {
+      "bytes": 2975,
+      "sha256": "1000cd315df2e44ed86f2a91b82c7cf6a23fc511168bc446576113b4162b0bd8"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_innercorner.bin": {
+      "bytes": 2404,
+      "sha256": "775b5c27152bf35d9bd139a9a07ad1c23bb97dab210143a7b057160d14821890"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_innercorner.gltf": {
+      "bytes": 2967,
+      "sha256": "47866ba0bf7568a5b66b2f71bb39bd9523dd3711f32f022e4ab796a36253eb95"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_innercorner_backsplash.bin": {
+      "bytes": 3376,
+      "sha256": "61cf3423b58e30653df2bee7a17dc0620511a0c5c3d1abed98bd631da001bfd4"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_innercorner_backsplash.gltf": {
+      "bytes": 3009,
+      "sha256": "4c10f576e985cf7d86a87a4e2ee3010b99069a526559182ed2f2a421cf54fcda"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_outercorner.bin": {
+      "bytes": 2404,
+      "sha256": "59cfbaf5cf1f62d87976535115f272fcece466d6bad2f104a6e7a29f35b63a1e"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_outercorner.gltf": {
+      "bytes": 2984,
+      "sha256": "1e4ae270976f26ec4ab757770645528ed00f263dd9650efed6e7c23ec3cd8060"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_outercorner_backsplash.bin": {
+      "bytes": 3376,
+      "sha256": "83d62af17d150fb9e8d8d3c22baeeb0a9f25ac15dc7aec60e53ccf4dab9e90a8"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_outercorner_backsplash.gltf": {
+      "bytes": 3026,
+      "sha256": "8ef1a48e24255934de1aa3febceb69146e309a8ebefeabd8ff75b83e3d5a6cab"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_sink.bin": {
+      "bytes": 29228,
+      "sha256": "a0d0ca0667dedccea5af25a4b69c272a4dfdff2b45dc99f3bfe95f512072630f"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_sink.gltf": {
+      "bytes": 3000,
+      "sha256": "41e576c8211cd3e6a33d8622e195b583795b47c671f13bf636e344f037d0f56c"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_sink_backsplash.bin": {
+      "bytes": 29908,
+      "sha256": "e49067bb91f2e55bb9dfe3f787763bec3e6d081bac72aca64560933d598549bc"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_sink_backsplash.gltf": {
+      "bytes": 3020,
+      "sha256": "574fe697303f22694dc003ff3be538713ce45899fed8fd29d049b7265ccfdb73"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_A.bin": {
+      "bytes": 8400,
+      "sha256": "78e3e82538faf0f03d0799b7980f006f1fe7a45ab7c64ae401d66dee576ebb19"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_A.gltf": {
+      "bytes": 2989,
+      "sha256": "500afffa4c87a579a046b67f10c8b2b7907a3dd0983544643c581b95153d6008"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_A_backsplash.bin": {
+      "bytes": 9048,
+      "sha256": "983b35ec19de0760e90225a7b675ea262a3842ab32cf089413a588039fddce1d"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_A_backsplash.gltf": {
+      "bytes": 3028,
+      "sha256": "d123476df9136b87197e8a2c4eaff725f6c3fc761c732cb6c0e09ec37fce2fd0"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_A_decorated.bin": {
+      "bytes": 63456,
+      "sha256": "e8246070033bed592f2bcf4a75dcb93225d7c3c9d6626577fb46f4c16d8df938"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_A_decorated.gltf": {
+      "bytes": 3055,
+      "sha256": "0ba812fdb11256a1a2581a0e55f124023ce726861aa341270400ab49a04dc12f"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_B.bin": {
+      "bytes": 8048,
+      "sha256": "764bb6b8adc0db05bcff00a665675d3fd0f9ea8344f605b017ade006a335f4f0"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_B.gltf": {
+      "bytes": 2989,
+      "sha256": "4b5c4f5e6291f0dad714a6101ca6d3d9cd02e4d5b92ae4ad6b908a7bca5bce46"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_B_backsplash.bin": {
+      "bytes": 8696,
+      "sha256": "741d71a21cf0ccee0025bdfb0cd642298bf66a75b88d7ac2aaaca4f8db33d81e"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_B_backsplash.gltf": {
+      "bytes": 3028,
+      "sha256": "f8595f7eff5eb6ec5544fbd88dd7aebd46dd0239909817c74b5b6b2f88894b17"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_decorated.bin": {
+      "bytes": 37012,
+      "sha256": "fb61b9522d2274562f3060a1b8ff1a0eb5e082eb65f27cbbf1e8f831dfc10fb0"
+    },
+    "template/kits/kaykit-restaurant/kitchencounter_straight_decorated.gltf": {
+      "bytes": 3029,
+      "sha256": "a67729f13c37ddf6db114d588e6199c1c843f7a2921ff95dc32bfba75cc81e59"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_A.bin": {
+      "bytes": 11752,
+      "sha256": "fc3669ecd8395b01661f2f44b68a07acc960f6026ef46b033d31acfd7782f162"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_A.gltf": {
+      "bytes": 2974,
+      "sha256": "cbd7b5f1d3c093307840ecdc72b62ff1eb6d966bbda2ca49a16786ae83d79734"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_A_large.bin": {
+      "bytes": 11688,
+      "sha256": "b6eb89d970f8adf945fba884a1c060f759cb3fdfebd1b128637c50acbea48b20"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_A_large.gltf": {
+      "bytes": 2990,
+      "sha256": "dbc7503d534b779eaf2ea0c5bbac233359f8b0ff0fcff73cbbeb688f036d939e"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_A_large_decorated.bin": {
+      "bytes": 77800,
+      "sha256": "fd1e10e8449b16663c68d753adfa3a70613172fb1f78301ed8a0b421c0dfb4ae"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_A_large_decorated.gltf": {
+      "bytes": 3037,
+      "sha256": "c1b78de110e0a460dbe20622bd53a8125c919b4c9d8feb9627c315720425f469"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_B.bin": {
+      "bytes": 11752,
+      "sha256": "6809bfa32117228f5aa5661b557d7bc0e83984309ac6937d788a5134ebac2d0b"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_B.gltf": {
+      "bytes": 2974,
+      "sha256": "36b6e8244ef3351fd940c3f2a080fe27f2c59a69b9fbc44d3ea1b2f60ccb6ebe"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_B_large.bin": {
+      "bytes": 11688,
+      "sha256": "87a438994655418b9685897ac9d1a26d5122784816cb197edd543e88131a1661"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_B_large.gltf": {
+      "bytes": 2990,
+      "sha256": "4951b7ff3a7764a03b1188a0e9e836cefff5e17c2f10cb90cde9e70200ebb15c"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_sink.bin": {
+      "bytes": 32580,
+      "sha256": "c4a8f52959322cfb0980bee9dbd5a078157b9b9246abefe01e34691ebfdb2d3b"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_sink.gltf": {
+      "bytes": 3002,
+      "sha256": "647338eeda6099e6f6203a7a5b33c8b6e707d8485516ac5c7f43560680135d0a"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_sink_large.bin": {
+      "bytes": 38452,
+      "sha256": "04c5be4bdd9a54495a78bb25c7a34d620d6963cce107fb20d420afc9cf36c220"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_sink_large.gltf": {
+      "bytes": 3000,
+      "sha256": "fb1b3442804364120ad4f79a5e63dd8469e46d1e17a9006df28859fb5fa9894a"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_sink_large_decorated.bin": {
+      "bytes": 105776,
+      "sha256": "9e20e8fe70b1b3d03f4b3794a380aacec7901a0b0bfa430d8ba970a52d213db5"
+    },
+    "template/kits/kaykit-restaurant/kitchentable_sink_large_decorated.gltf": {
+      "bytes": 3023,
+      "sha256": "2beb49844c6061f792a35aac9efd5bae87f7461af04125768e3c5ebb228ea311"
+    },
+    "template/kits/kaykit-restaurant/knife.bin": {
+      "bytes": 4560,
+      "sha256": "6aedd2b31bb2162725ce1a58e3e7ee4d909fc9bebeeb28dc2447243e5f8bbc20"
+    },
+    "template/kits/kaykit-restaurant/knife.gltf": {
+      "bytes": 3039,
+      "sha256": "5e2b8210e96da58603f7a03460243d3eafe5123942a0a3feaf9730092bc43022"
+    },
+    "template/kits/kaykit-restaurant/lid_A.bin": {
+      "bytes": 7184,
+      "sha256": "7b938218aabfd0f42780a7ef55745ad392908511c6f9501089c58b338afe8d07"
+    },
+    "template/kits/kaykit-restaurant/lid_A.gltf": {
+      "bytes": 2984,
+      "sha256": "a862c0220ccfbf1faafca3fd0aec848c3e4b036da9c5c039a8d08c1db0372f20"
+    },
+    "template/kits/kaykit-restaurant/lid_B.bin": {
+      "bytes": 7184,
+      "sha256": "6f5330bc94f12fff2c38b6c4c6837c39b249a44f356f40ac3bc1e73d8bdde152"
+    },
+    "template/kits/kaykit-restaurant/lid_B.gltf": {
+      "bytes": 2984,
+      "sha256": "773dd29c864929f1e8e85c285814a04135e7767e33f3bf763bf477870ba3a96e"
+    },
+    "template/kits/kaykit-restaurant/lid_large.bin": {
+      "bytes": 7056,
+      "sha256": "d3d401c3fb7bcf34e2342693906571b25793ba158eca36f2d61ea9c6b95751ed"
+    },
+    "template/kits/kaykit-restaurant/lid_large.gltf": {
+      "bytes": 3023,
+      "sha256": "0b0ff0f9c14fc0fc5c18266c93d96949b70de435e6399bc3dd6eacb8abc028ce"
+    },
+    "template/kits/kaykit-restaurant/menu.bin": {
+      "bytes": 5448,
+      "sha256": "56bee60b3e949e829f4801d9c01dae2706d9a3f36d326b336881c9ec21cc5650"
+    },
+    "template/kits/kaykit-restaurant/menu.gltf": {
+      "bytes": 2990,
+      "sha256": "8f71400aa63c18c893dc85144e5ea5fa4f152525510548d68e0f6f5f5d3966fb"
+    },
+    "template/kits/kaykit-restaurant/mustard.bin": {
+      "bytes": 6448,
+      "sha256": "7374684f5ae90412152930383fadcbcdae693cca79dfea46f15371341be5f5df"
+    },
+    "template/kits/kaykit-restaurant/mustard.gltf": {
+      "bytes": 3030,
+      "sha256": "64662efd398e1b7dfcc54defa5801ca1493b9682287b78b67729ae441cb65899"
+    },
+    "template/kits/kaykit-restaurant/oven.bin": {
+      "bytes": 34580,
+      "sha256": "974435f9fe0148975c972baef5ca8cc928858baff4ebe71e362cf171ebd1d9fe"
+    },
+    "template/kits/kaykit-restaurant/oven.gltf": {
+      "bytes": 5058,
+      "sha256": "bec7709fbf8d2e92269ce5efc4f564769216966720eee35febadcf6f0f42a35a"
+    },
+    "template/kits/kaykit-restaurant/pan_006.bin": {
+      "bytes": 10884,
+      "sha256": "6f84a20b9043630bec1fbf367e8d5ff68a265e76dc44719af527e336cd31c5e2"
+    },
+    "template/kits/kaykit-restaurant/pan_006.gltf": {
+      "bytes": 2988,
+      "sha256": "875bf1e61b6fa19d366df5ef65a3792c84a5a5a278f0952b22bd6ce7efec4bc6"
+    },
+    "template/kits/kaykit-restaurant/pan_A.bin": {
+      "bytes": 11108,
+      "sha256": "b37ea391f9aeaf17a73dc951c7401460edd33fcfbeef0e9f6c07a7abb666e186"
+    },
+    "template/kits/kaykit-restaurant/pan_A.gltf": {
+      "bytes": 2947,
+      "sha256": "565176e530c59893cb2080c6d18becd4c963e55edb1748c80cdab942d82e4da1"
+    },
+    "template/kits/kaykit-restaurant/pan_B.bin": {
+      "bytes": 11108,
+      "sha256": "292e02e35e3ac90510d27227997568ae28a8d8a50e9505fda0215b6c07f9356a"
+    },
+    "template/kits/kaykit-restaurant/pan_B.gltf": {
+      "bytes": 2947,
+      "sha256": "5f58e35bb71e8e86f85b24070d222a4c0fefdf4de145d0729e0442ccb81fcb04"
+    },
+    "template/kits/kaykit-restaurant/papertowel.bin": {
+      "bytes": 8536,
+      "sha256": "0f2f650d63f20b75a594c359a43419b539ca654ea9e1663b167dc8eb629f8510"
+    },
+    "template/kits/kaykit-restaurant/papertowel.gltf": {
+      "bytes": 2995,
+      "sha256": "9338e202654e1100c14f72ae2726a502231f5729ce3be72932f56aaaae1fa7ce"
+    },
+    "template/kits/kaykit-restaurant/pillar_A.bin": {
+      "bytes": 3080,
+      "sha256": "58b2598af50e06eedbddb3b74d9363b5af5ed2d13437619f31bb9b25e55840b5"
+    },
+    "template/kits/kaykit-restaurant/pillar_A.gltf": {
+      "bytes": 3022,
+      "sha256": "8995e350d2f1af56d3007287bcd1782b27ce3be7e2188414aca73d1be14bb7ba"
+    },
+    "template/kits/kaykit-restaurant/pillar_B.bin": {
+      "bytes": 3080,
+      "sha256": "04a2fe2e286f54324d6cd85461e55c40c3e4b97e4dbcf0b7d8d1ca6ca31618f3"
+    },
+    "template/kits/kaykit-restaurant/pillar_B.gltf": {
+      "bytes": 2958,
+      "sha256": "654b8e88b69de33675341091a00ae5dcf59e483ffee392811f5e92b34d6b6bb0"
+    },
+    "template/kits/kaykit-restaurant/plate.bin": {
+      "bytes": 6144,
+      "sha256": "8dfa3b0c2987686238b936608c722df1616bb954e1908b37113b9d6770101006"
+    },
+    "template/kits/kaykit-restaurant/plate.gltf": {
+      "bytes": 3043,
+      "sha256": "ba3fce191452ccc3a54351a2969a5942958ced0b3c1e6e005692c946642e58de"
+    },
+    "template/kits/kaykit-restaurant/plate_dirty.bin": {
+      "bytes": 11108,
+      "sha256": "0e63c2a9040a67b72163c646b4f42545bb4ccb801e2b683b142d1677748e68f5"
+    },
+    "template/kits/kaykit-restaurant/plate_dirty.gltf": {
+      "bytes": 3057,
+      "sha256": "a42bb46c8cfd36351332f9e167091cebf5c43f42e3b80bdc367260cbb877d982"
+    },
+    "template/kits/kaykit-restaurant/plate_small.bin": {
+      "bytes": 4624,
+      "sha256": "51537dca557cb31787e253153d2b85e9d75966fa9ef2773aca9c4199b210db67"
+    },
+    "template/kits/kaykit-restaurant/plate_small.gltf": {
+      "bytes": 3015,
+      "sha256": "6173beca2f424b7a11b399c4ed38699877a787149a9a1492f07394a6b9698c63"
+    },
+    "template/kits/kaykit-restaurant/pot_A.bin": {
+      "bytes": 13016,
+      "sha256": "1a60075faf796fae6897bb4c97e09d326bb755a6d16369658994332cc582404d"
+    },
+    "template/kits/kaykit-restaurant/pot_A.gltf": {
+      "bytes": 2977,
+      "sha256": "3dc03eff7a73860aa61f41d49d118811c75ca74113ce49f27446a8f99040df1c"
+    },
+    "template/kits/kaykit-restaurant/pot_A_stew.bin": {
+      "bytes": 27064,
+      "sha256": "f7e08f04a8263c871a8a27e585dcfddddd35d11675e4daeebffdf8e7665e0945"
+    },
+    "template/kits/kaykit-restaurant/pot_A_stew.gltf": {
+      "bytes": 3004,
+      "sha256": "8e03dd8aabb7c1c7bad1770fcd154661b9ac0382e548df610ea1d624942c713b"
+    },
+    "template/kits/kaykit-restaurant/pot_B.bin": {
+      "bytes": 13016,
+      "sha256": "c0d2b3fc9d509cd2f01936aafd5edf90d34ac97b7a29b965905737298b470c17"
+    },
+    "template/kits/kaykit-restaurant/pot_B.gltf": {
+      "bytes": 2977,
+      "sha256": "0e0df6ecf518efc8af0e712328ff3c3619ca9965cda1539027b8cf0d14b4d2f4"
+    },
+    "template/kits/kaykit-restaurant/pot_B_stew.bin": {
+      "bytes": 27064,
+      "sha256": "b9574718fe113b19c840fc1ed6526a7a4b74438609901762ef6fc915bbf7e125"
+    },
+    "template/kits/kaykit-restaurant/pot_B_stew.gltf": {
+      "bytes": 3004,
+      "sha256": "0b3124f8b0a3f25bb7eb04709870d984b7036a5a5535dc7dabc124a345df46ee"
+    },
+    "template/kits/kaykit-restaurant/pot_large.bin": {
+      "bytes": 16760,
+      "sha256": "e35e7577dd6b855a55051b2cd8f0b1a1cd489dff2f31fce61ffcdc6eb9e22c62"
+    },
+    "template/kits/kaykit-restaurant/pot_large.gltf": {
+      "bytes": 2985,
+      "sha256": "5289242fc02b708cfd2ef8318cf2bf5a3ee6c06263d636e75350960fa8d4f4b9"
+    },
+    "template/kits/kaykit-restaurant/restaurantbits_texture.png": {
+      "bytes": 21070,
+      "sha256": "1bfff8f880c5e5e1b793bc46fa1f91149b7f70766174a817b3d5962495c5e40f"
+    },
+    "template/kits/kaykit-restaurant/shelf_papertowel.bin": {
+      "bytes": 14184,
+      "sha256": "54d5759c0bb43dd2a35d48c177fd1889161752d1344d6a3dd32919470abe2927"
+    },
+    "template/kits/kaykit-restaurant/shelf_papertowel.gltf": {
+      "bytes": 3009,
+      "sha256": "1a957220b5da4267672432fbf2d65403e8d6265fc41a83a74f127b69d4808f1d"
+    },
+    "template/kits/kaykit-restaurant/shelf_papertowel_decorated.bin": {
+      "bytes": 34816,
+      "sha256": "2039a0d69564558dac136c80d62d54977b51226e5e46b500d0ecd9673ea73eaf"
+    },
+    "template/kits/kaykit-restaurant/shelf_papertowel_decorated.gltf": {
+      "bytes": 3032,
+      "sha256": "6ab95c81a8bb3f295d1411ae0ffdb3588f7633c9bda8847eb27b56336f718888"
+    },
+    "template/kits/kaykit-restaurant/stew_bowl.bin": {
+      "bytes": 14688,
+      "sha256": "164b0c1a17eb985f8fd0270a6ba12279a93648ec8298a0cb486e079c50c2ceae"
+    },
+    "template/kits/kaykit-restaurant/stew_bowl.gltf": {
+      "bytes": 3051,
+      "sha256": "72f77353d1ac4fcac8e21b5480fe1666544b8399590ce5a337b31e9fbc2be338"
+    },
+    "template/kits/kaykit-restaurant/stew_pot.bin": {
+      "bytes": 14688,
+      "sha256": "f5201cea5ac83687c2df57192e6166b7cda020b5c30edd28be85d20b78c27875"
+    },
+    "template/kits/kaykit-restaurant/stew_pot.gltf": {
+      "bytes": 3046,
+      "sha256": "a8cb68c28917a23bc06f1f1c0773bec00966e7029272e355518bd004ce9d77dc"
+    },
+    "template/kits/kaykit-restaurant/stove_multi.bin": {
+      "bytes": 54696,
+      "sha256": "d1f2211797b53f491a4e3020602f9761c6207fc30b681fdf464c7e0e89b58893"
+    },
+    "template/kits/kaykit-restaurant/stove_multi.gltf": {
+      "bytes": 3006,
+      "sha256": "5b197d1dc28b2c4d0e4bf70446451d63e079da9d768835ad6897f41c711c18f9"
+    },
+    "template/kits/kaykit-restaurant/stove_multi_countertop.bin": {
+      "bytes": 35672,
+      "sha256": "4d9f82dab1fd0ddb64fae55f09f5e0319e703f354a4f614e8571a1d91831b718"
+    },
+    "template/kits/kaykit-restaurant/stove_multi_countertop.gltf": {
+      "bytes": 3075,
+      "sha256": "200b03cf02e0916e0295bd4fbdc8f7674f49f7dc524241b072a2c72ce33092a5"
+    },
+    "template/kits/kaykit-restaurant/stove_multi_decorated.bin": {
+      "bytes": 103188,
+      "sha256": "9350340cc14df8542c98d626c80a2235632786e92c3599846bdcdd67324dcf4c"
+    },
+    "template/kits/kaykit-restaurant/stove_multi_decorated.gltf": {
+      "bytes": 3046,
+      "sha256": "49c88b7a386d2216ed07232ec793f2dae6584d75e482b4a459f1e2f50cfc1785"
+    },
+    "template/kits/kaykit-restaurant/stove_single.bin": {
+      "bytes": 36368,
+      "sha256": "a388f9f1668f7deec37dedf9b45113e593a4f0876d25454d9c22decd0edbaf28"
+    },
+    "template/kits/kaykit-restaurant/stove_single.gltf": {
+      "bytes": 3008,
+      "sha256": "cce0730ec2025399a68cb6afaa8acb2f54fcb3d70537a26f62564f6f7754f679"
+    },
+    "template/kits/kaykit-restaurant/stove_single_countertop.bin": {
+      "bytes": 17728,
+      "sha256": "0cafb9935eaafd297ff5c330f5040677aef5983c395ce97f0346c47fbf63f1ca"
+    },
+    "template/kits/kaykit-restaurant/stove_single_countertop.gltf": {
+      "bytes": 3073,
+      "sha256": "c61f074d372a0194b570cfb6762e97d08638285deaa98a510d44f0da5e44dfac"
+    },
+    "template/kits/kaykit-restaurant/table_round_A.bin": {
+      "bytes": 12528,
+      "sha256": "d6122d1b2b5c5b7348f033b97e6cac7f897dd0978a4b7a9c383d2f15a02a5844"
+    },
+    "template/kits/kaykit-restaurant/table_round_A.gltf": {
+      "bytes": 3001,
+      "sha256": "20a3b1b8d1cf6cad642f3f9590667bb9b7fa3c318dd603604280a3254be5cf33"
+    },
+    "template/kits/kaykit-restaurant/table_round_A_decorated.bin": {
+      "bytes": 172612,
+      "sha256": "6c095e9fc82a138da8809cbe97f11c129b811b6c613553d4e3e5ef5410d7e1d8"
+    },
+    "template/kits/kaykit-restaurant/table_round_A_decorated.gltf": {
+      "bytes": 3034,
+      "sha256": "4e1e3a78f39eedd74cb274d77e35c1582324aab81aeef0bf74cd43c5d51a430d"
+    },
+    "template/kits/kaykit-restaurant/table_round_A_small.bin": {
+      "bytes": 12528,
+      "sha256": "8f39b021b1153eb22653a20103e3308bcc8fb7d3c53439c53d6f0e20331f51c4"
+    },
+    "template/kits/kaykit-restaurant/table_round_A_small.gltf": {
+      "bytes": 3017,
+      "sha256": "eba53971817c536c8df8b69dd41e1f320cf16c450a2f3141ac92bc0eb5213996"
+    },
+    "template/kits/kaykit-restaurant/table_round_A_small_decorated.bin": {
+      "bytes": 30936,
+      "sha256": "0bb14d0b133e9bc093d76c390ef0ee360a0ee902fa008965c062dfa60dbd3f54"
+    },
+    "template/kits/kaykit-restaurant/table_round_A_small_decorated.gltf": {
+      "bytes": 3039,
+      "sha256": "e7ec4792ff25dd495aa9ccc485b771a762f1aa052382a973b8253ddc82b91199"
+    },
+    "template/kits/kaykit-restaurant/table_round_B.bin": {
+      "bytes": 13000,
+      "sha256": "d9bfae3989c723043dec87d9ccce107b3a5cb398ab824b8337d357003f861e74"
+    },
+    "template/kits/kaykit-restaurant/table_round_B.gltf": {
+      "bytes": 3000,
+      "sha256": "5f3203b0661b4cd0294580d6e671066eb1cc75b40096b8383e0159aef9db741c"
+    },
+    "template/kits/kaykit-restaurant/towelrail.bin": {
+      "bytes": 8056,
+      "sha256": "612423f3d557ecc6333acdf1a489618ad8b48d39aa6f1952549375091988b120"
+    },
+    "template/kits/kaykit-restaurant/towelrail.gltf": {
+      "bytes": 3041,
+      "sha256": "33dbdc1e08863fc41e1dbda7eaafe660c0ca77a76af9533a6807fc52b5df70bb"
+    },
+    "template/kits/kaykit-restaurant/wall.bin": {
+      "bytes": 5320,
+      "sha256": "7bb2ea4be9038077a77d1ef2295c292072b9e5bf1815c11b11c33c0c6fc9940c"
+    },
+    "template/kits/kaykit-restaurant/wall.gltf": {
+      "bytes": 2983,
+      "sha256": "f50162af946c236fce27f3f561d9d4ab01b0f31fd033a4694f2969e34b992f42"
+    },
+    "template/kits/kaykit-restaurant/wall_decorated.bin": {
+      "bytes": 173328,
+      "sha256": "571f26ae44bc8d447a812565f1f8879c67a202224576e51d96a63f6044569993"
+    },
+    "template/kits/kaykit-restaurant/wall_decorated.gltf": {
+      "bytes": 3017,
+      "sha256": "e289ddbc890aca0de4b73a72d2368430fc110a98065bbdf3c02a4d92a2fa7654"
+    },
+    "template/kits/kaykit-restaurant/wall_doorway.bin": {
+      "bytes": 10316,
+      "sha256": "8190f781ad58e006d1ddfdf065476302e2004765b0b351e001d782a6adfed060"
+    },
+    "template/kits/kaykit-restaurant/wall_doorway.gltf": {
+      "bytes": 3000,
+      "sha256": "85e91a96f9a010bd0680342453a16ee1d94f1dfa7858d4cd99f5047cd01a74c6"
+    },
+    "template/kits/kaykit-restaurant/wall_half.bin": {
+      "bytes": 5320,
+      "sha256": "7e94696837da0feb559e56147df256c2eb0d08d84eee966cf1172aa205f31fd8"
+    },
+    "template/kits/kaykit-restaurant/wall_half.gltf": {
+      "bytes": 2996,
+      "sha256": "0ab40c9cc406e441382039f2f53736889ed92f2b316f325f6f54603d6d46011c"
+    },
+    "template/kits/kaykit-restaurant/wall_orderwindow.bin": {
+      "bytes": 12116,
+      "sha256": "08a03caa05d8aba4a601a3e6077eac04931df4c1f093b0ed8fd431b3836a18d2"
+    },
+    "template/kits/kaykit-restaurant/wall_orderwindow.gltf": {
+      "bytes": 3026,
+      "sha256": "8513b09ef5e24ef63c52bd831ae53bd4bcef5c93ee8d5d73fd10431f8f17abeb"
+    },
+    "template/kits/kaykit-restaurant/wall_orderwindow_decorated.bin": {
+      "bytes": 30396,
+      "sha256": "568bfab69b4e8ddee5112cc4899ad72d16661009d3a801f72d3e0ab5a9238b06"
+    },
+    "template/kits/kaykit-restaurant/wall_orderwindow_decorated.gltf": {
+      "bytes": 3048,
+      "sha256": "0daaaaea542d6829284297d87a83e47f229d590d03903eb61ee99382d37c3b14"
+    },
+    "template/kits/kaykit-restaurant/wall_window_closed.bin": {
+      "bytes": 11672,
+      "sha256": "2ad9032f37bc64006d5c3a4215726fda79f16845af460f966df4a70eadca3739"
+    },
+    "template/kits/kaykit-restaurant/wall_window_closed.gltf": {
+      "bytes": 3014,
+      "sha256": "d8fde64df278efcdb23bb3e87408efc92c3a90fc08bbb7a410900aa85d9a39a1"
+    },
+    "template/kits/kaykit-restaurant/wall_window_open.bin": {
+      "bytes": 11392,
+      "sha256": "2e2712c4761cb20de81bac2b6c7bac4cbfd4da2c00beb28427898c40b3f6b682"
+    },
+    "template/kits/kaykit-restaurant/wall_window_open.gltf": {
+      "bytes": 3010,
+      "sha256": "2c1e209505ca0d7538a369a2ef00d39c5095cb7ca31a04ddc4a9504e355e4d66"
+    },
+    "template/kits/npc/NPC-Parts.blend": {
+      "bytes": 14727053,
+      "sha256": "1a427d647580742555aa84bae94778e0d3123e27534e9d88899a911c5ba0b5b6"
+    },
+    "template/kits/npc/index.json": {
+      "bytes": 14709,
+      "sha256": "668e04f6474cf41cd24584eb315949cb0a59cc2cd4e20fe27d9e827e612aa876"
+    },
+    "template/kits/styloo-kitchen/LICENSE.txt": {
+      "bytes": 204,
+      "sha256": "7ce88faed924653ece722c469f2bc3867444d4a4e9133519936ad8e8d0e1efa9"
+    },
+    "template/kits/styloo-kitchen/barchair.glb": {
+      "bytes": 31344,
+      "sha256": "7abc34487d243fc9daa1d35e42b62a1e5403adb187e3c321a37373f6b5fc39d9"
+    },
+    "template/kits/styloo-kitchen/barchair2.glb": {
+      "bytes": 31352,
+      "sha256": "c495917e902b07cf64e8520918dd14f6ddf3daa8f5dfb859a91adfcab0b596c4"
+    },
+    "template/kits/styloo-kitchen/barchair3.glb": {
+      "bytes": 31352,
+      "sha256": "4719cae0f82541842e24def50c430d7111c44544b8de9223ff52ea301dca42c1"
+    },
+    "template/kits/styloo-kitchen/barchair4.glb": {
+      "bytes": 31352,
+      "sha256": "45e515593e3c7884f7672aa2081c7df55b73b6d2e074c02138d6fa81fc67e794"
+    },
+    "template/kits/styloo-kitchen/bartable.glb": {
+      "bytes": 12040,
+      "sha256": "ccfd023dab1836960aa745386d4b11f296032c3df906cfba5d2a1a76b18ff986"
+    },
+    "template/kits/styloo-kitchen/chair1.glb": {
+      "bytes": 93664,
+      "sha256": "f3f8f055889d38117e31ca1eb7dde12b520e5add9228e3a8335f4c41e2ab6761"
+    },
+    "template/kits/styloo-kitchen/chair2.glb": {
+      "bytes": 93708,
+      "sha256": "2aaec889e061ece9f8b9816f9706fd22c3e0bab17488c22382d6629d0f72ce93"
+    },
+    "template/kits/styloo-kitchen/chair3.glb": {
+      "bytes": 93712,
+      "sha256": "9207b431fbf12b1a13c66667d6ccbfafa6b7042d554ac9996a2599602d33fa3e"
+    },
+    "template/kits/styloo-kitchen/fork.glb": {
+      "bytes": 23988,
+      "sha256": "ce77b83c27b86e04a7459a743cf7da788b51f76e426b400b7b3611a2080683ba"
+    },
+    "template/kits/styloo-kitchen/fridge.glb": {
+      "bytes": 140180,
+      "sha256": "e7c2a251272d404000fb6e6a3a7da1ad114622a8db774ce144bbabfe3e0df52d"
+    },
+    "template/kits/styloo-kitchen/fridgeletter.glb": {
+      "bytes": 76140,
+      "sha256": "698bd060fc0323cba6a26e264c550c480b691085cd6b0eab15d85e3a54aa6b14"
+    },
+    "template/kits/styloo-kitchen/gazini_re.glb": {
+      "bytes": 1056144,
+      "sha256": "a2c7e588bb66bc83c8c0a5246b3b8cd2a6c84092c3c30ed8f349cb5471cc1da1"
+    },
+    "template/kits/styloo-kitchen/glasslong.glb": {
+      "bytes": 80904,
+      "sha256": "c538b52ad470a42a37b694783a0f585fc77adf30802f243fa3443a7b1b1a3e19"
+    },
+    "template/kits/styloo-kitchen/glassmartini.glb": {
+      "bytes": 44040,
+      "sha256": "05c4d0f5fc32a8e7ef61f247695ccabdf941fbdd411fa3fb83c1a82359585b63"
+    },
+    "template/kits/styloo-kitchen/glassnormal.glb": {
+      "bytes": 31960,
+      "sha256": "480debf4cfba0ae4e01c7db038d9b6e954e354f121b35313075e475f1eef131f"
+    },
+    "template/kits/styloo-kitchen/hote.glb": {
+      "bytes": 8564,
+      "sha256": "dbdc93a300d1eede558a061aa784ef80a62bd80f7467042a69c74811ff4ba9c5"
+    },
+    "template/kits/styloo-kitchen/jar.glb": {
+      "bytes": 73372,
+      "sha256": "f5002fd6f9b102664bfd56eee330ac492e0a3c1458c6fbf975030ce9a7a12244"
+    },
+    "template/kits/styloo-kitchen/jar_001.glb": {
+      "bytes": 73416,
+      "sha256": "8f6f14ff2309040a25b319161d7f76334eedd6134fc573b04ebdb6036ce4975d"
+    },
+    "template/kits/styloo-kitchen/jar_002.glb": {
+      "bytes": 73412,
+      "sha256": "0bcf9f214ba3335ee23e05751da4d81a0cc57db9244f6509665e2c21b55f1a3d"
+    },
+    "template/kits/styloo-kitchen/lamp.glb": {
+      "bytes": 249820,
+      "sha256": "68b4820b234483360e0fbc114194bf9654dde93bcf6ee0fb29c1a5b742bd0f19"
+    },
+    "template/kits/styloo-kitchen/lamp_001.glb": {
+      "bytes": 249828,
+      "sha256": "61a5e111b4a9208f088f0572c89e08956363dbf9af43a3a0fd548c1e9335a87e"
+    },
+    "template/kits/styloo-kitchen/lamp_002.glb": {
+      "bytes": 249820,
+      "sha256": "b757c9de2cf477494b9d95a855a32b19d3e429dd5d4aed36f860e866964b0a5d"
+    },
+    "template/kits/styloo-kitchen/plate.glb": {
+      "bytes": 42764,
+      "sha256": "dbda21ed5282b46911759a863294bc6bc184bf45dc2ef5f80baf440305b6e819"
+    },
+    "template/kits/styloo-kitchen/poele.glb": {
+      "bytes": 56892,
+      "sha256": "a370b806b84bd6d3813b757be4b31ce88cc8935028b3e8d394dae99e514e63a3"
+    },
+    "template/kits/styloo-kitchen/poseustensils.glb": {
+      "bytes": 105704,
+      "sha256": "12456e46fb276b0b37db2c3a597099102802272fa1e12be219f7f39287f4a333"
+    },
+    "template/kits/styloo-kitchen/postit.glb": {
+      "bytes": 2832,
+      "sha256": "26b4e19ebbcb55dbc00451d45cd7a05465edc7f7ec9f9fd908c853b8a6128245"
+    },
+    "template/kits/styloo-kitchen/pot.glb": {
+      "bytes": 102136,
+      "sha256": "d965ac29006406f74dab5fb3cca4cf2e897ead3104993d94f383be041c3611d4"
+    },
+    "template/kits/styloo-kitchen/robinet.glb": {
+      "bytes": 249544,
+      "sha256": "c3cb068ff4e3969ed5770a1cbda9e3713d7e1a1ce79f67d74baf54d151111029"
+    },
+    "template/kits/styloo-kitchen/shelf.glb": {
+      "bytes": 14380,
+      "sha256": "dd2bc65d2c389938ed108a96190f0f6953356c928a433408618add3a2e35b2a8"
+    },
+    "template/kits/styloo-kitchen/shelftockage.glb": {
+      "bytes": 83288,
+      "sha256": "1b8112ec5d9d9e49d37475f5a1bc744ff5f7d07d548d240b11451e48e595ce73"
+    },
+    "template/kits/styloo-kitchen/soubik1.glb": {
+      "bytes": 423732,
+      "sha256": "f87af1f544e6090d511ea605c48f9c79807bc6dfbb8b0e61129a1b8b39dc3e5d"
+    },
+    "template/kits/styloo-kitchen/soubik2.glb": {
+      "bytes": 687972,
+      "sha256": "9b59100161573c4d5e5f4973bd68a0c923e10727dbdfd31f6ea5d267bf0f42a9"
+    },
+    "template/kits/styloo-kitchen/spoon.glb": {
+      "bytes": 43180,
+      "sha256": "be59f6f43b72d14cdebdf175195315f05c0e3a136a68e008912801ab457162ff"
+    },
+    "template/kits/styloo-kitchen/strainergreen.glb": {
+      "bytes": 1084368,
+      "sha256": "e0cd181c663e0c055228562aff153993ee951c9e8b828dab43d3724a5263d5e4"
+    },
+    "template/kits/styloo-kitchen/strainerred.glb": {
+      "bytes": 1084340,
+      "sha256": "ae45270e69e2865b666a30b0c39b6611a7e56c5649a56fa3f42ba892116f2aa3"
+    },
+    "template/kits/styloo-kitchen/table.glb": {
+      "bytes": 551272,
+      "sha256": "5899ba43cfe3511e962cb0351cd2563193aa1605fcd6a1c032ea960cb8dd7bd5"
+    },
+    "template/kits/styloo-kitchen/tapetteamouche.glb": {
+      "bytes": 252472,
+      "sha256": "635ff171ef0eec5b1525b1af92d8a9a07a05bfbd88a15bc8b19eb734ad99f245"
+    },
+    "template/kits/styloo-kitchen/tile1.glb": {
+      "bytes": 124044,
+      "sha256": "0d42b5bb8c89995de4a75dd19b16765e81ff446fd6a00f23df9a1511c18b623a"
+    },
+    "template/kits/styloo-kitchen/tile2.glb": {
+      "bytes": 124048,
+      "sha256": "b93229d382c6b832a2a7c48ad45fce939b671ea632e7107ee375290351dac76b"
+    },
+    "template/kits/styloo-kitchen/tile3.glb": {
+      "bytes": 124148,
+      "sha256": "f620085bee4a2a3473e03c36e3a5dbe62240abec672442ed466adb587abe6915"
+    },
+    "template/kits/styloo-kitchen/tile4.glb": {
+      "bytes": 124148,
+      "sha256": "da049f8e7dad0ada2d026f02118ad60437d9087e802f2a9f5f2f524512d763bc"
+    },
+    "template/kits/styloo-kitchen/tile5.glb": {
+      "bytes": 124148,
+      "sha256": "88b635cc2e701ef9bd29bc893b74fc8d54aebe60f703f823c6340401077c18d9"
+    },
+    "template/kits/styloo-kitchen/trash.glb": {
+      "bytes": 67756,
+      "sha256": "a9ed331162962241c9148ff0f11d9c1b0f2d08402ea38f5e124abfb6a8aaee18"
+    },
+    "template/kits/styloo-kitchen/ustensiliron.glb": {
+      "bytes": 30916,
+      "sha256": "e16bdfb219d1f400b9469d6bafc1510a4351d80340fb374f915e9fbc6c4a1db2"
+    },
+    "template/kits/styloo-kitchen/ustensilwood.glb": {
+      "bytes": 58504,
+      "sha256": "71d94e9aad1a0a614a12ef2164e9063ba9b5973e4b43b4edaef1cb659f1bb1fd"
+    },
+    "template/kits/styloo-kitchen/ustensilwood_001.glb": {
+      "bytes": 33288,
+      "sha256": "5617f1aee0c804c24751f2b50c1ed68f5a3510a10bb56e3df5618a2f356b32b6"
+    },
+    "template/kits/styloo-kitchen/ustensilwood_002.glb": {
+      "bytes": 65160,
+      "sha256": "c850b20f48e1a9b14f9a95a0d45a9232e35b9ed65b6a257f91501d49b8155edb"
+    },
+    "template/kits/styloo-kitchen/ustensilwood_003.glb": {
+      "bytes": 539792,
+      "sha256": "b8ac581bb834fc6476d612410e6c69ce3cd3680c19a7db1893820bdb4286b5e8"
+    },
+    "template/kits/styloo-kitchen/ustensilwood_004.glb": {
+      "bytes": 38784,
+      "sha256": "12ae58435cfedd218ff2ab530772ea93d7cffbfe8da0f2ab90bfd9cacf142604"
+    },
+    "template/kits/styloo-kitchen/ustensilwood_005.glb": {
+      "bytes": 52300,
+      "sha256": "e330b6050bb67b7d9bd146bb41ce52fa5060860930423d514359c0b86b4a766d"
+    },
+    "template/kits/styloo-kitchen/ustensilwood_006.glb": {
+      "bytes": 32160,
+      "sha256": "c381e6f982b47edbf4fa9e22b1a35d6cf209e3ece0d96b39e87f5853caf77390"
+    },
+    "template/kits/styloo-kitchen/wallsandfloor.glb": {
+      "bytes": 59404,
+      "sha256": "ecfb75acc914d863d0edbedc491fb3fe225690f6692f6c74bbd67610d2a932b4"
+    },
+    "template/kits/styloo-kitchen/whashing_machine.glb": {
+      "bytes": 78596,
+      "sha256": "158bd65e0c1ae0741a12472d85864defc5d92eedac811a06cc8d3a745b0b8446"
+    },
+    "template/kits/styloo-kitchen/window.glb": {
+      "bytes": 5848,
+      "sha256": "96d4a8ab2c5115b037b5e117375a3d91682a25cf10b8cb93e105fddded3139ea"
+    },
+    "template/kits/styloo-kitchen/workplan.glb": {
+      "bytes": 7060,
+      "sha256": "9c22c38b96fb68d7e3f04c5e8cf200835a314855016f1febd0bd424ac5de2980"
+    },
+    "template/kits/styloo-kitchen/workplan_001.glb": {
+      "bytes": 12340,
+      "sha256": "745ad9c4dafa460365e5e04b1811aa27c2d1c2ca26bf6b565a99dd1fd163ac56"
+    },
+    "template/kits/styloo-kitchen/workplan_002.glb": {
+      "bytes": 126012,
+      "sha256": "d6c84dccc65f03369ed943b54966e06cfbfeaba1968f4d170cf731d501d7312e"
+    },
+    "template/kits/styloo-kitchen/workplan_003.glb": {
+      "bytes": 257780,
+      "sha256": "e8b90968dbecc2febf8c97df4320597c213610d92cc86724e37ccd80a529575e"
+    },
+    "template/lead.py": {
+      "bytes": 5343,
+      "sha256": "0d4f808c113b9cf6246dbf4407cbd54e36c68d1699b6b0a099b99a1c865eff3b"
+    },
+    "template/library.py": {
+      "bytes": 3412,
+      "sha256": "f6fd9a0df3e6fe8143641842770567a4197a2d7753d89de8de38d2f77324dc4b"
+    },
+    "template/lipcheck.py": {
+      "bytes": 3364,
+      "sha256": "4069afdf60a4d829bbf8e3f264654b97ec2ee7be1f655ad1a8ceeb1a4e7ee477"
+    },
+    "template/master.py": {
+      "bytes": 10021,
+      "sha256": "44af27c651de735cd0dcb25ae2b728c9df0ca2ab47048759c80007dd6475e060"
+    },
+    "template/motion.py": {
+      "bytes": 12379,
+      "sha256": "f0f63cb43aaff38791a4b4d003536492a4b9e4b197e1e2c2f06d6a7addb59845"
+    },
+    "template/motion_fx.py": {
+      "bytes": 10536,
+      "sha256": "906aa134b362434e2812babf0c8169f106617db93053ccb68242f1647f46c008"
+    },
+    "template/motion_fx_blender.py": {
+      "bytes": 9102,
+      "sha256": "1a08ade63c81fa0c569882100bb22a9100074a3a58e4340313a8d820709b583f"
+    },
+    "template/natural.py": {
+      "bytes": 2385,
+      "sha256": "67e144aea16ed9e2b331f0df3ccb3c9abe76e8ac1858c3cbf29905ce1f2d8b1c"
+    },
+    "template/natural_stage.py": {
+      "bytes": 13681,
+      "sha256": "bec902900866cd47bed6e5684ea9ab1f0ba4f60fef295f87a559c2f575e65f90"
+    },
+    "template/npc.py": {
+      "bytes": 7190,
+      "sha256": "a086eac9fa326243d4149b09e8127b2f5ea9d137479f4c6a710403f4e12e352f"
+    },
+    "template/npc_blender.py": {
+      "bytes": 11705,
+      "sha256": "2429924de8324f15926e3dd3792e000fbc2112e9dc1a551cd72e64ed0e123c4f"
+    },
+    "template/objects.py": {
+      "bytes": 18094,
+      "sha256": "fa051cf8aa409958be50c60a465e5bc796724f84109db4b49da0b80f8e28bf4b"
+    },
+    "template/outfits/2m4pqtf8fr/outfit.json": {
+      "bytes": 130,
+      "sha256": "9e7e0b95144dcc0fe866de55826c9ffc6f3786771976d3de7f6eff7ef94c58b0"
+    },
+    "template/outfits/2m4pqtf8fr/pants.webp": {
+      "bytes": 19284,
+      "sha256": "5ab21ddfc09ee4951d77ceb1fa123bf58168a2bb386eafffe2593e57e618ac33"
+    },
+    "template/outfits/2m4pqtf8fr/shirt.webp": {
+      "bytes": 14188,
+      "sha256": "e8b830954651f15b576c89e8c13a387ee3fe183b48d3c993fc5ae430511f4d2b"
+    },
+    "template/outfits/2r29tq2tx7/outfit.json": {
+      "bytes": 123,
+      "sha256": "95b08918cda9a497b1a764722a795d3e178d681812c2ec38512f1ef5d9df9f87"
+    },
+    "template/outfits/2r29tq2tx7/pants.webp": {
+      "bytes": 22442,
+      "sha256": "d3aeb2a05cb303e8d8955a6dfef2791226e2437a76710a55bf192df9ae2e14cc"
+    },
+    "template/outfits/2r29tq2tx7/shirt.webp": {
+      "bytes": 24618,
+      "sha256": "c7fbfff3c8079a669d04399b709f9a08518dc3c6d53f34a5a8f8dee5842591e6"
+    },
+    "template/outfits/3k8c783f25/outfit.json": {
+      "bytes": 122,
+      "sha256": "f4a97f054a0fda92bddd900f91e4bf16b31e93e7ef8a11d2be5b7348caf2bd45"
+    },
+    "template/outfits/3k8c783f25/pants.webp": {
+      "bytes": 79936,
+      "sha256": "5ab7426504ed579c4caf1e3f4f7b02fb169625e9514c092ef0f393bc3a3c9c1e"
+    },
+    "template/outfits/3k8c783f25/shirt.webp": {
+      "bytes": 83134,
+      "sha256": "b13b771eee43ffe2f917f5a24945116c9d1cc2648a287ec4c58d14a8961ca53b"
+    },
+    "template/outfits/3s5wnz2npk/outfit.json": {
+      "bytes": 119,
+      "sha256": "00996b30da2f12c28fccb1584abd4a41d8e0d3ca455a86debe8fe370dfd44136"
+    },
+    "template/outfits/3s5wnz2npk/pants.webp": {
+      "bytes": 53050,
+      "sha256": "b52002cd6835192fe6b73747734d23d5a233ceb37aeb81cab48712488d6c1bfe"
+    },
+    "template/outfits/3s5wnz2npk/shirt.webp": {
+      "bytes": 33720,
+      "sha256": "541f9d5b07cea464a2f6853a26e1a8e75681128110237da160b64838c6c57847"
+    },
+    "template/outfits/3xnp5p8svd/outfit.json": {
+      "bytes": 137,
+      "sha256": "37c993256c9aab57801b54b4cb427880f516d16a1b0a59d52ef735a08e6391e5"
+    },
+    "template/outfits/3xnp5p8svd/pants.webp": {
+      "bytes": 3414,
+      "sha256": "3e324415f3769938a73f99299f531528e7751705142b53bf03a1472752930db2"
+    },
+    "template/outfits/3xnp5p8svd/shirt.webp": {
+      "bytes": 6058,
+      "sha256": "c5dcd99ea17920c18772cf80ec56fdaab819d558b01625a7f1c6087c1b65968a"
+    },
+    "template/outfits/3zvv8kxmzn/outfit.json": {
+      "bytes": 113,
+      "sha256": "4b2f05e0ecafa96a007fd865b787cd5e76aef3cb33c8860ce0666699f5b8b179"
+    },
+    "template/outfits/3zvv8kxmzn/pants.webp": {
+      "bytes": 34938,
+      "sha256": "d69a234f2343e7858485d5a976b854b0e3f64adc099421647e84108796d5bf08"
+    },
+    "template/outfits/3zvv8kxmzn/shirt.webp": {
+      "bytes": 50036,
+      "sha256": "8aa8ce90f93f18b6128c0c49ec7d62c98e6fef999b4bf82954aed36387aa8ef4"
+    },
+    "template/outfits/47q2frgfc4/outfit.json": {
+      "bytes": 140,
+      "sha256": "1a32b0394743649168969aa08a04fe96eda9b146f17bdb41c219ad3497f1ab1e"
+    },
+    "template/outfits/47q2frgfc4/pants.webp": {
+      "bytes": 11192,
+      "sha256": "c0a8341ca66c4047a88b61278eaae59332a0c8d08cc10f63eaae0c985b26f9d2"
+    },
+    "template/outfits/47q2frgfc4/shirt.webp": {
+      "bytes": 9976,
+      "sha256": "ea94c2a57b156d395c77598964b3907b78aeb64b385e88ad992cb7c861ba98b9"
+    },
+    "template/outfits/4p5hkj3tjp/outfit.json": {
+      "bytes": 125,
+      "sha256": "5fab19ea16005867a7c40e820ff00b2c2f0950193dfd7e4b24e2a31d810c8ece"
+    },
+    "template/outfits/4p5hkj3tjp/pants.webp": {
+      "bytes": 58136,
+      "sha256": "94a92135be4017fe8f8b1df8d8c7400262ca4498b412b4eda336ffd0295cd88a"
+    },
+    "template/outfits/4p5hkj3tjp/shirt.webp": {
+      "bytes": 23460,
+      "sha256": "2f5f74deb7390dd4443b65758dc6df606fa056f3cee267b6d10daff626c4ac15"
+    },
+    "template/outfits/4pxn8nvh93/outfit.json": {
+      "bytes": 133,
+      "sha256": "187a8225025859ae9d731679d4605f1e678c5c75a0c13de7dcdfa2700ed76307"
+    },
+    "template/outfits/4pxn8nvh93/pants.webp": {
+      "bytes": 8240,
+      "sha256": "281a222f54cc19bfb28b06859d013df85d96d58208ca7624e667d2394184834d"
+    },
+    "template/outfits/4pxn8nvh93/shirt.webp": {
+      "bytes": 8288,
+      "sha256": "c53fdf345e289bd7add8e76787d4fef50dbd2b5e3d836238c46a2a5dd5047c0a"
+    },
+    "template/outfits/4rs8bwtfk6/outfit.json": {
+      "bytes": 124,
+      "sha256": "62c66e997dee53fca333518788a3e84a9b253831992c07c325b03ffc78432091"
+    },
+    "template/outfits/4rs8bwtfk6/pants.webp": {
+      "bytes": 19850,
+      "sha256": "7396677a8e4e903fd76426222478ea8ee0fdd68f821da4923808e481072aed43"
+    },
+    "template/outfits/4rs8bwtfk6/shirt.webp": {
+      "bytes": 21092,
+      "sha256": "d8b11cba36843d5198880482c23265bde669781151aff17d59db3a2007531450"
+    },
+    "template/outfits/52tqcnzzr2/outfit.json": {
+      "bytes": 123,
+      "sha256": "6ce18ab0c3950084900f00282d6d321ece3eec9af3967b680d708f2e33a1a6ce"
+    },
+    "template/outfits/52tqcnzzr2/pants.webp": {
+      "bytes": 28280,
+      "sha256": "6c261748329a88309f64196acd72767f6e4cc207a6b4bad09fe80f9deeea1c3f"
+    },
+    "template/outfits/52tqcnzzr2/shirt.webp": {
+      "bytes": 10920,
+      "sha256": "aff52a064899c2b2b0c71c3329044f5e72d98cc9bcb2d7b83a3d8e8123ec8f21"
+    },
+    "template/outfits/5f3276g7xc/outfit.json": {
+      "bytes": 107,
+      "sha256": "78d158e852db49f639a09b221b02bfeb9e3cfc99275a3e089515a0a7b71195e1"
+    },
+    "template/outfits/5f3276g7xc/shirt.webp": {
+      "bytes": 13876,
+      "sha256": "90690f7a7569a5770235eb21948347956a89e9694adfedfed4c38a57eba3bd30"
+    },
+    "template/outfits/5jd3rdxgvt/outfit.json": {
+      "bytes": 124,
+      "sha256": "f4dd27406c9f097448c5a77e2726612e34d4613432591fd34d0f67391895f493"
+    },
+    "template/outfits/5jd3rdxgvt/pants.webp": {
+      "bytes": 25346,
+      "sha256": "0b48afe0aa9c4b377d34eb3efa993f0dc45a418c242ca961633935c213977d44"
+    },
+    "template/outfits/5jd3rdxgvt/shirt.webp": {
+      "bytes": 25520,
+      "sha256": "8dce2f9fe8e6e81117ef898b09ebf0d2161e5703a3c67a720229734d5569eafd"
+    },
+    "template/outfits/64ck4nzhcz/outfit.json": {
+      "bytes": 119,
+      "sha256": "fb858fd2d9d900c590042ea55199acb3fc5b491d7c83f1f8b53bf5fe71f212fb"
+    },
+    "template/outfits/64ck4nzhcz/pants.webp": {
+      "bytes": 46224,
+      "sha256": "d206cafcb2cdda20994f4751d3e043d5d67a1df75b5489f97e3889b1ffd7ee27"
+    },
+    "template/outfits/64ck4nzhcz/shirt.webp": {
+      "bytes": 47330,
+      "sha256": "961d71101776d1a36facc101c5f9c12e81fa76c6bfdeeb01ea87e2f3a095cf8d"
+    },
+    "template/outfits/65xqfxfhvf/outfit.json": {
+      "bytes": 122,
+      "sha256": "f1351d278d24be537720af031d30f77961b8f9a7f2e9342fddcd050143aaeac4"
+    },
+    "template/outfits/65xqfxfhvf/pants.webp": {
+      "bytes": 32020,
+      "sha256": "78070dbebfb6f3d60c80a2f4f49c62ea0cba3fb5d5557cc7cf581242c2f096fc"
+    },
+    "template/outfits/65xqfxfhvf/shirt.webp": {
+      "bytes": 15808,
+      "sha256": "0669f3ba744d531bd4734d72884fb2c7ca36502e866609fec7e8f2b251d97fbe"
+    },
+    "template/outfits/66m6nfkkk5/outfit.json": {
+      "bytes": 93,
+      "sha256": "7594df3babeab9b885db1197680e8d96568f4eec24bc9ae8cb033fd5737d4b54"
+    },
+    "template/outfits/66m6nfkkk5/shirt.webp": {
+      "bytes": 3118,
+      "sha256": "02ba08f005cdc0cec22975ae25d7abb66c4c969569e628f28bb01eafb1a613f8"
+    },
+    "template/outfits/6836r5p5j8/outfit.json": {
+      "bytes": 122,
+      "sha256": "c500d973db4d2c2e3be066f3b437f05f7842c1b33e20b8b47d96c70b38e33eb4"
+    },
+    "template/outfits/6836r5p5j8/pants.webp": {
+      "bytes": 26306,
+      "sha256": "6ca2a278790bb88a5859b009d44ec530c270c44c5943888164ffc16ae574e78b"
+    },
+    "template/outfits/6836r5p5j8/shirt.webp": {
+      "bytes": 32394,
+      "sha256": "48262fd78575a35a49e9b235506af4f2159fb474126e9a741c15f1761fe17acb"
+    },
+    "template/outfits/6jp7f2mhjx/outfit.json": {
+      "bytes": 122,
+      "sha256": "dfb715ecf7aa15b817584283cf45dd9cc22a616e0fdaee2e85107b5b5a58bec1"
+    },
+    "template/outfits/6jp7f2mhjx/pants.webp": {
+      "bytes": 32412,
+      "sha256": "8b7a128bad7aa3ca335e45ff72b2fe7e789bcc4b32f81d475c285b3ae0d14a93"
+    },
+    "template/outfits/6jp7f2mhjx/shirt.webp": {
+      "bytes": 29864,
+      "sha256": "2c24fcffa71086c6209bbc3b572a417e27a217f59705616a9c5e5deb291baa43"
+    },
+    "template/outfits/6trw8pkwvc/outfit.json": {
+      "bytes": 132,
+      "sha256": "902416cfda232b38f38f766e22b4d55d605f770259daf85137f39485fc57fe8e"
+    },
+    "template/outfits/6trw8pkwvc/pants.webp": {
+      "bytes": 37008,
+      "sha256": "092d539230374920013de0250aef4d8b4ece996074c476e13790584676bfa756"
+    },
+    "template/outfits/6trw8pkwvc/shirt.webp": {
+      "bytes": 53596,
+      "sha256": "e7db3f994bf8c2ca7fdfac1339ffcefceb15e3be6eeb265f74ae7b39296f5a90"
+    },
+    "template/outfits/76gq34qh84/outfit.json": {
+      "bytes": 123,
+      "sha256": "288a705aa1a144efa798a07e89fb8744f1a0d9046500a725d21870d26d321e4e"
+    },
+    "template/outfits/76gq34qh84/pants.webp": {
+      "bytes": 30272,
+      "sha256": "9e9351c5cf79acc4ce6b96fa824198cdc71a70b7e4a574a4f2a077cb970d2d42"
+    },
+    "template/outfits/76gq34qh84/shirt.webp": {
+      "bytes": 33968,
+      "sha256": "2f653425ee0a0b1932c24c857d82d13f2319fe3fed01b9bc9a3a32351efa7222"
+    },
+    "template/outfits/7vw97ptnfd/outfit.json": {
+      "bytes": 128,
+      "sha256": "d42520fc8a8732bbe13e3a67b8f445ec76d5abae50bab9c1ce1957ab55f09d88"
+    },
+    "template/outfits/7vw97ptnfd/pants.webp": {
+      "bytes": 32706,
+      "sha256": "73fd3d4809539e491f8f40749aa3eecabfaf47cdce397bedb20ae3ba4b376045"
+    },
+    "template/outfits/7vw97ptnfd/shirt.webp": {
+      "bytes": 23866,
+      "sha256": "b1a2fd331acd7c873b49a7fb7fe10d0d22f39baf1d45b94777c1d4c0e618348b"
+    },
+    "template/outfits/844ksb22zs/outfit.json": {
+      "bytes": 129,
+      "sha256": "01c018f9a6024ce3643b39bf19898f22d6d7b4e94b9001b837c32ae48f5a3683"
+    },
+    "template/outfits/844ksb22zs/pants.webp": {
+      "bytes": 17996,
+      "sha256": "e5998c5a96cbedc8a30203dfb3cfa8ec34c09fbd2746bc2facccf818358806ea"
+    },
+    "template/outfits/844ksb22zs/shirt.webp": {
+      "bytes": 41002,
+      "sha256": "e1057dda2f73bc3091bbe21b287b83f49472babaf3b91642577c1c3c4bea20b2"
+    },
+    "template/outfits/8s79hgdzwt/outfit.json": {
+      "bytes": 132,
+      "sha256": "062963eb2015cb714853bafe95332633f3fcc4ff50319c1009973a8806f13829"
+    },
+    "template/outfits/8s79hgdzwt/pants.webp": {
+      "bytes": 15706,
+      "sha256": "b039b81ffdf12719e30bd7940bd45dfa701dd11db48a368a5a9c74400742ec5c"
+    },
+    "template/outfits/8s79hgdzwt/shirt.webp": {
+      "bytes": 19954,
+      "sha256": "4fa4e1b86165c0b4ab71f63b4b9d89e8d99cb50e318bf8b7bbb669fabfb6a251"
+    },
+    "template/outfits/8sbvxs8fn8/outfit.json": {
+      "bytes": 124,
+      "sha256": "d92803571d793864a5e5d405dd9e71d169ff6b1de9ed6dbedc120eaff97120e3"
+    },
+    "template/outfits/8sbvxs8fn8/pants.webp": {
+      "bytes": 25366,
+      "sha256": "a28b24ac44269a7b223f919b0bf4db471c390cfcd9db8efa3dcaec4cd4addfb2"
+    },
+    "template/outfits/8sbvxs8fn8/shirt.webp": {
+      "bytes": 22874,
+      "sha256": "d5069626c82b06dd2dfe6773dcb6ec158bda0be1f32261974abdb58ea8c84532"
+    },
+    "template/outfits/8vhcscvh2k/outfit.json": {
+      "bytes": 158,
+      "sha256": "c83109731e1bf463e8b65a71b5fca6c0f92d4d7720820d7f191898c745068a1d"
+    },
+    "template/outfits/8vhcscvh2k/pants.webp": {
+      "bytes": 20526,
+      "sha256": "d559ac619320e899e3db6fbc0a5138abf2cec8b586ba6fc8680e4bf87a9ff15b"
+    },
+    "template/outfits/8vhcscvh2k/shirt.webp": {
+      "bytes": 8902,
+      "sha256": "a5fe9520dc1749bca189e17edf40caf595ed8d6cfb798eaeaa97824ceef480aa"
+    },
+    "template/outfits/8x3txg5p56/outfit.json": {
+      "bytes": 127,
+      "sha256": "0d61e067d4d8055008752b8d750cd68d60fcbd4017596da850cd6bb03e481811"
+    },
+    "template/outfits/8x3txg5p56/pants.webp": {
+      "bytes": 29524,
+      "sha256": "177a17a06295fd7674362fc3179cdbfdad335c811223e829cffc981977953c0b"
+    },
+    "template/outfits/8x3txg5p56/shirt.webp": {
+      "bytes": 65210,
+      "sha256": "5f9338d1eb01bb8796aa89d326ef10c2dc492f463b1343388817dd83be55df78"
+    },
+    "template/outfits/98m6tvmvxp/outfit.json": {
+      "bytes": 138,
+      "sha256": "edfc7289303f812fec89f93065113e8885600ddfb3180fc34711f6225f5f3a8f"
+    },
+    "template/outfits/98m6tvmvxp/pants.webp": {
+      "bytes": 18838,
+      "sha256": "add4f917f145c7efc46eb5be7c65df094b29e5962ad90ba5dd4277ed5fd116f5"
+    },
+    "template/outfits/98m6tvmvxp/shirt.webp": {
+      "bytes": 22686,
+      "sha256": "d14627691b3fb81f9d8bbf38fb97ff581bc03d9da463998882366931c5b06cee"
+    },
+    "template/outfits/9c98pk8wj5/outfit.json": {
+      "bytes": 125,
+      "sha256": "cfb7e1837f030f9922ff000c1165f723adbceb7dfb9caf396450a10f54dc5b63"
+    },
+    "template/outfits/9c98pk8wj5/pants.webp": {
+      "bytes": 44924,
+      "sha256": "da2aa255bbe03111445daecb2317fb5d98b7a249ec854fd09d948a3df72be2ee"
+    },
+    "template/outfits/9c98pk8wj5/shirt.webp": {
+      "bytes": 42000,
+      "sha256": "82ac62fac54ee296de3a7c69b8ca565865cd6957ce5b09067a2212e97b77f995"
+    },
+    "template/outfits/9fnbpnh4hg/outfit.json": {
+      "bytes": 122,
+      "sha256": "6d3073587a053402902c01603d4fba473537907222a106583ee346df62a07bea"
+    },
+    "template/outfits/9fnbpnh4hg/pants.webp": {
+      "bytes": 23092,
+      "sha256": "25cb1069522c60a19ba5b63559a7d7ae69f768f33fa75848938ed87fc766702a"
+    },
+    "template/outfits/9fnbpnh4hg/shirt.webp": {
+      "bytes": 17330,
+      "sha256": "e7e9ff3481915f166b0e2a83d1972bbaef5e6951de4a0d296dab3f2dcff1f569"
+    },
+    "template/outfits/9tnr4xndfg/outfit.json": {
+      "bytes": 122,
+      "sha256": "9b8bbc1f50bb0ba54e2e2ca12289dc29dff25a33ce4bb4e70af30d25b59e0eeb"
+    },
+    "template/outfits/9tnr4xndfg/pants.webp": {
+      "bytes": 55172,
+      "sha256": "39c4cdb276e6ef92fee3deb987ac1b8d3a682c66963d9ad14f5445a3a8ed12ee"
+    },
+    "template/outfits/9tnr4xndfg/shirt.webp": {
+      "bytes": 56646,
+      "sha256": "ced30f4c941098517131fe54450f0c83c76388a2fb53837e64f408512b177b8d"
+    },
+    "template/outfits/b45wz9f4tv/outfit.json": {
+      "bytes": 123,
+      "sha256": "85b2c42475a4c1572829601102212b16d449fa48a433933aadbceeebf0f15f00"
+    },
+    "template/outfits/b45wz9f4tv/pants.webp": {
+      "bytes": 36812,
+      "sha256": "b03aaf695798bec38a92deba55b22d2b164c3a64c369f6ab2a65ab741ec86886"
+    },
+    "template/outfits/b45wz9f4tv/shirt.webp": {
+      "bytes": 25146,
+      "sha256": "ccfac797ea9864a38748985e1e9e54486e88a97f2ff8839f30d9714fd1bdf29c"
+    },
+    "template/outfits/bk6hbfjth5/outfit.json": {
+      "bytes": 121,
+      "sha256": "87080c27a5f816a6afd3deb322b0b8fb39cd9f3ae92cb93ed05c102c53fcd863"
+    },
+    "template/outfits/bk6hbfjth5/pants.webp": {
+      "bytes": 72470,
+      "sha256": "9bb790f800961db9e75677042936f753e76df3ebd79195648278543a0ac2f123"
+    },
+    "template/outfits/bk6hbfjth5/shirt.webp": {
+      "bytes": 26986,
+      "sha256": "9a48447628f997d3632c62a9454fbb95e1e28c56246abfd1091729afbb530210"
+    },
+    "template/outfits/bs99drrh68/outfit.json": {
+      "bytes": 122,
+      "sha256": "adf44bc36595532c7af5acc2d2beaa4c7788cc7f982ef3fe3f9323623d7938f8"
+    },
+    "template/outfits/bs99drrh68/pants.webp": {
+      "bytes": 15942,
+      "sha256": "36f2eda879d38e9d57bd67db0303f0afc4b9ecc0014807f824228089cb1bee7d"
+    },
+    "template/outfits/bs99drrh68/shirt.webp": {
+      "bytes": 15502,
+      "sha256": "507a18509222863ad9c4005b5344479f11a22195f52507498aa4a5a8c529f69b"
+    },
+    "template/outfits/bv725964kw/outfit.json": {
+      "bytes": 132,
+      "sha256": "65d93ecd4b18576b8b6c893c3189a9ef1797fde98558ec5c2427c18fdf8ac098"
+    },
+    "template/outfits/bv725964kw/pants.webp": {
+      "bytes": 30970,
+      "sha256": "6136bcf28f92dc3523aed1ed21863a9f8a017cc125d683b7a51592e6c3928906"
+    },
+    "template/outfits/bv725964kw/shirt.webp": {
+      "bytes": 20780,
+      "sha256": "43fb228ec72cf4c247b879f6eb9de775c30fa3194502656864ebd673f239d57d"
+    },
+    "template/outfits/bv7j3snjrj/outfit.json": {
+      "bytes": 122,
+      "sha256": "93dce25bdb76c3b43d7650e1d183645c66be85f99b705fe17294a139d0004181"
+    },
+    "template/outfits/bv7j3snjrj/pants.webp": {
+      "bytes": 59100,
+      "sha256": "a6da70b61f7048563f42fc8220b819e8845511cd304367283ef209cc24e50481"
+    },
+    "template/outfits/bv7j3snjrj/shirt.webp": {
+      "bytes": 61996,
+      "sha256": "17849b531ed6b3e89923b7c014cd8876a02883a6c037a0038e0c8b1e9122a2e3"
+    },
+    "template/outfits/bw73bbt4n5/outfit.json": {
+      "bytes": 117,
+      "sha256": "f15a754529075489d1f4f26b2a7515d020646ed4b090c1a3f2b7ec70b1c31085"
+    },
+    "template/outfits/bw73bbt4n5/pants.webp": {
+      "bytes": 51346,
+      "sha256": "db6409cf3e42282c7560a786a528b97623aa4b5e1b590c0b05a299afa448b06f"
+    },
+    "template/outfits/bw73bbt4n5/shirt.webp": {
+      "bytes": 50088,
+      "sha256": "e96756825b0dc5285cc7e2e3909af03881b38027e6e03c26c8768142f9722353"
+    },
+    "template/outfits/c87cf4dwxx/outfit.json": {
+      "bytes": 118,
+      "sha256": "880c5ad32de694865ad95fc4b5dfef0b33ac7b5b062053537184aeb578991676"
+    },
+    "template/outfits/c87cf4dwxx/pants.webp": {
+      "bytes": 19350,
+      "sha256": "685e275a8a5cdc0b97ebef567da8f5255a352ede4fdefc6bf65240419bdaff51"
+    },
+    "template/outfits/c87cf4dwxx/shirt.webp": {
+      "bytes": 8394,
+      "sha256": "f2880f5102add8d4c76aa2cfb75496ed02f08229b604c87881aed7667caa24a2"
+    },
+    "template/outfits/c9mtvvzpmw/outfit.json": {
+      "bytes": 136,
+      "sha256": "adb3c18391339b6b93597a1502d0e5585ffb456c51bfbdfb0ee65588f39786cb"
+    },
+    "template/outfits/c9mtvvzpmw/pants.webp": {
+      "bytes": 1762,
+      "sha256": "cee65bc682185b7dab4c8d5d9994361b1039e1ff7cb1533b1110064e677e1073"
+    },
+    "template/outfits/c9mtvvzpmw/shirt.webp": {
+      "bytes": 1084,
+      "sha256": "38f0492c70bed6d7f7f45467e8196bf3b81c99d4705eaa262f8b96b94b776ddf"
+    },
+    "template/outfits/catalog.json": {
+      "bytes": 11838,
+      "sha256": "bc222c8ba460392ee0d1955ed78d3af1108bc09f0adb7698b16411cb6fd9fc86"
+    },
+    "template/outfits/cfh658vg3d/outfit.json": {
+      "bytes": 132,
+      "sha256": "3e46e39d34ed3c11427573d9fe403898b0091eca988cbf49d20fc713fa970a2b"
+    },
+    "template/outfits/cfh658vg3d/pants.webp": {
+      "bytes": 20780,
+      "sha256": "43fb228ec72cf4c247b879f6eb9de775c30fa3194502656864ebd673f239d57d"
+    },
+    "template/outfits/cfh658vg3d/shirt.webp": {
+      "bytes": 30970,
+      "sha256": "6136bcf28f92dc3523aed1ed21863a9f8a017cc125d683b7a51592e6c3928906"
+    },
+    "template/outfits/cherry/outfit.json": {
+      "bytes": 170,
+      "sha256": "c254d46a4a85990d51fa768ce34c2b5328a2c2bbeeea3d348ec9bd0db2132e45"
+    },
+    "template/outfits/cherry/pants.webp": {
+      "bytes": 80872,
+      "sha256": "4e380fa5ca84af04a4f922e26301ec1d5317195355328a5ef6eacfa1ad694633"
+    },
+    "template/outfits/cherry/shirt.webp": {
+      "bytes": 153472,
+      "sha256": "b0ac234b51a22ff22db16b077676dac1fd0ed3cbf5b5c71dabb734fad506547e"
+    },
+    "template/outfits/cobalt/outfit.json": {
+      "bytes": 164,
+      "sha256": "b4355b32471fd54bf5eb92c4dead9433a0e132530d3b81be78145da118360a37"
+    },
+    "template/outfits/cobalt/pants.webp": {
+      "bytes": 68448,
+      "sha256": "a59313d1cf46b168ce4e8cc164584a8210b2154684c6be85c8498565db3ecddd"
+    },
+    "template/outfits/cobalt/shirt.webp": {
+      "bytes": 150754,
+      "sha256": "194cc96d7b57d05a2d60fd8dd1c98d08b80e0d38a6f9e3769158898d7fb16e5b"
+    },
+    "template/outfits/crrhhj7jtz/outfit.json": {
+      "bytes": 121,
+      "sha256": "d7ffa40114d2ba03cc59585cf1a2c173a3993df7a4887d3b3e3ca182adab185a"
+    },
+    "template/outfits/crrhhj7jtz/pants.webp": {
+      "bytes": 36468,
+      "sha256": "1d1d33da1bf6d97e8a338218e8c6008e09c58f77d963255210510c3ee385c64f"
+    },
+    "template/outfits/crrhhj7jtz/shirt.webp": {
+      "bytes": 23412,
+      "sha256": "7078e097fc8154f3cb9b64e863c35b6f6ec46fb29b668ae71027ab29048d42ca"
+    },
+    "template/outfits/crzrtk5j59/outfit.json": {
+      "bytes": 121,
+      "sha256": "e3f01f0fcd9034c7aea3c8c1f7193b7c1fbeb6d5bbb75d50454c50c457ee743a"
+    },
+    "template/outfits/crzrtk5j59/pants.webp": {
+      "bytes": 47076,
+      "sha256": "09f9f83ae814255f98a393ce9a8e9dd9eb821a58b8aa5cc1ce5666bb292cd4ff"
+    },
+    "template/outfits/crzrtk5j59/shirt.webp": {
+      "bytes": 9716,
+      "sha256": "4a343d23e3a1449be2d8493c1ac61903682cbf758948f4c84bf3e863074e7858"
+    },
+    "template/outfits/dbm34dx33r/outfit.json": {
+      "bytes": 121,
+      "sha256": "3c93fd3e0048b91b7bf19776a54542409a86467b1833ea8ebe3661e28be04715"
+    },
+    "template/outfits/dbm34dx33r/pants.webp": {
+      "bytes": 44034,
+      "sha256": "c7d51f1263f3df8dc12a95b71c8456b1b13f8a2574fc3a578a856a0c574ac6bc"
+    },
+    "template/outfits/dbm34dx33r/shirt.webp": {
+      "bytes": 39098,
+      "sha256": "562febe9302f0dd5f9bc021615e10617b90a373a31f787dc421f17165596d505"
+    },
+    "template/outfits/dcv9p8sz3p/outfit.json": {
+      "bytes": 122,
+      "sha256": "11fefad90edff07f842f3a21f42bbabf0e0f0d0692d41066a6e6ec7c1fdb64f2"
+    },
+    "template/outfits/dcv9p8sz3p/pants.webp": {
+      "bytes": 22426,
+      "sha256": "970cc26dc2e3ef9303dec88e327539c99b0ba4757b0e8e1a16aafe28b0bbeee2"
+    },
+    "template/outfits/dcv9p8sz3p/shirt.webp": {
+      "bytes": 26080,
+      "sha256": "c22008ce382dcc342e8d245f7a7de110ecfbc8880df0ea218567d8236c110acb"
+    },
+    "template/outfits/ember/outfit.json": {
+      "bytes": 168,
+      "sha256": "85d3de0baedb9b61a809210fd022fe5390ff4c26b49b418dd39c898d5f135221"
+    },
+    "template/outfits/ember/pants.webp": {
+      "bytes": 80078,
+      "sha256": "0b2241ee4746485cfa959770c6d020184c9199826bf52f2c6fc11c2ab3218db8"
+    },
+    "template/outfits/ember/shirt.webp": {
+      "bytes": 153528,
+      "sha256": "b3141df06ff1da0726fb35512a39aa662fda314b523de29c47659fac13d39735"
+    },
+    "template/outfits/fb9h38ngfr/outfit.json": {
+      "bytes": 88,
+      "sha256": "87b6161fc8f665a6a8a702b59e331b1ce2c66dc421b5e37d46bdc162f2627f18"
+    },
+    "template/outfits/fb9h38ngfr/shirt.webp": {
+      "bytes": 41468,
+      "sha256": "54be1be7c9f430fbeb17f0ee68ebd59d696289a3d5b27f683ef312cd2b4ef8f5"
+    },
+    "template/outfits/fjt4x3g3xh/outfit.json": {
+      "bytes": 122,
+      "sha256": "f2288c9b49835b0b6cf5837e2767cfa474b6291423741825d141b80439812ffe"
+    },
+    "template/outfits/fjt4x3g3xh/pants.webp": {
+      "bytes": 68240,
+      "sha256": "7aec43f6771618d245494fcd2340dc4e937f9615af956ba3887a4b113ed0611f"
+    },
+    "template/outfits/fjt4x3g3xh/shirt.webp": {
+      "bytes": 71606,
+      "sha256": "7299e94ddbca9e349c1a1738d1fa9b7f597a78151bf3a42ca9907461378c955b"
+    },
+    "template/outfits/fs47bkm8kj/outfit.json": {
+      "bytes": 138,
+      "sha256": "fd93f8ba451d815d0800495d481fcec4590abc219a43bb42bfed54052f262131"
+    },
+    "template/outfits/fs47bkm8kj/pants.webp": {
+      "bytes": 33072,
+      "sha256": "e22588bb0ec29d8c060bb225f355617496c3dfcabe8b0671e3feb2210c17223f"
+    },
+    "template/outfits/fs47bkm8kj/shirt.webp": {
+      "bytes": 53426,
+      "sha256": "1f05707c50cf69981a3d07f479d8e460b514a819571ff543d94936b2676e22ed"
+    },
+    "template/outfits/fx88mpvt28/outfit.json": {
+      "bytes": 124,
+      "sha256": "027780bce124c15bbc1b5a01b971dc199fbbadcee2915e9e9c3eceabb25e16a9"
+    },
+    "template/outfits/fx88mpvt28/pants.webp": {
+      "bytes": 31220,
+      "sha256": "04631b34e9f6d02683926943be39b535cf75d54101f4a3898884fc1dae47fe9f"
+    },
+    "template/outfits/fx88mpvt28/shirt.webp": {
+      "bytes": 28774,
+      "sha256": "0cee965e6dbc409ca4e40e96c4af781f4cdf590663a09243cf51960dddbf4199"
+    },
+    "template/outfits/g8zbjdp7fd/outfit.json": {
+      "bytes": 125,
+      "sha256": "598831e4f3dabf1126e5934549b9a2e8d5b54dc35a863782383365e894052dae"
+    },
+    "template/outfits/g8zbjdp7fd/pants.webp": {
+      "bytes": 26294,
+      "sha256": "cbabff7fbb217732531c3383aabdf9d98b19603c3a934588e6f130bdbb03884f"
+    },
+    "template/outfits/g8zbjdp7fd/shirt.webp": {
+      "bytes": 21882,
+      "sha256": "55d8219fe9d0b59a57913ddbbc8c68e1a277552bcb7a0937e3a5eac5be7807c4"
+    },
+    "template/outfits/gc5z4d2xtr/outfit.json": {
+      "bytes": 110,
+      "sha256": "9ceb382843470c4218637e8f7ee9d76151de1df516ba2e7088160cab36825aa0"
+    },
+    "template/outfits/gc5z4d2xtr/shirt.webp": {
+      "bytes": 8972,
+      "sha256": "e6dcb3144c62cdf897f8e9ba538508cdb9d0e9ab492d545748d9782c0a4d3e23"
+    },
+    "template/outfits/gk3gpgdc4h/outfit.json": {
+      "bytes": 119,
+      "sha256": "a404b36faf89c2a29f6cb34f8191c61d61ec5b14dbee3098ac6e3e6b1eed8940"
+    },
+    "template/outfits/gk3gpgdc4h/pants.webp": {
+      "bytes": 35220,
+      "sha256": "b9a439dabc7fb65faae464955e96f4a5e2efbe346cbc2f564e63a64d71bed180"
+    },
+    "template/outfits/gk3gpgdc4h/shirt.webp": {
+      "bytes": 36526,
+      "sha256": "aecc1a440cef58074a75d4e1a845e4c63000e19701d492ce2788eb2b778e41ea"
+    },
+    "template/outfits/grkk9npqgz/outfit.json": {
+      "bytes": 124,
+      "sha256": "e9d885bc76e68ef510c090a89bf87476decc997793f279523327c2222f3dff6b"
+    },
+    "template/outfits/grkk9npqgz/pants.webp": {
+      "bytes": 27280,
+      "sha256": "a21c15287a03ef3936172faf32a4e8649f40018d0da7ee1e7e8a187e4228d251"
+    },
+    "template/outfits/grkk9npqgz/shirt.webp": {
+      "bytes": 21406,
+      "sha256": "dd5bb7fffbe31861835e2daa25540604d773477d2f687991ab058597349edc90"
+    },
+    "template/outfits/gx5644md55/outfit.json": {
+      "bytes": 86,
+      "sha256": "40f3f0894dac2be75e17271a65e615370d29fe170059ebeb01bab2f3df527ef7"
+    },
+    "template/outfits/gx5644md55/shirt.webp": {
+      "bytes": 4758,
+      "sha256": "78a92fe9efea5cdee1dc549a0de1356394e634d05db860a9a07bc076ee572330"
+    },
+    "template/outfits/h2czd8m8jz/outfit.json": {
+      "bytes": 124,
+      "sha256": "2283860dac8b2230e359db40edf6548c801075a7b29d147d4d25b28dcb331268"
+    },
+    "template/outfits/h2czd8m8jz/pants.webp": {
+      "bytes": 29168,
+      "sha256": "7f9aca9758ba073430494dd67446fc868c2a2de7d38b6c39c15a62ac8f1008f6"
+    },
+    "template/outfits/h2czd8m8jz/shirt.webp": {
+      "bytes": 21950,
+      "sha256": "2bcf7074230a9b01b8f71cfa3104b07a15c6f95dfd5ace84ead644e32e5adf10"
+    },
+    "template/outfits/h3vd79nvnv/outfit.json": {
+      "bytes": 140,
+      "sha256": "d714b83d41bedcb2f6381085ce04c415442db04e21f178d980a52f8b5650d782"
+    },
+    "template/outfits/h3vd79nvnv/pants.webp": {
+      "bytes": 18682,
+      "sha256": "25a7ec6c6c03aebb9da4aa4e935cbe429265be7a7c7244b4984c70b8faf7693c"
+    },
+    "template/outfits/h3vd79nvnv/shirt.webp": {
+      "bytes": 22708,
+      "sha256": "9cbd52adc95b76752c6f1bae23246448180e0ffab387a6e919161e703008c087"
+    },
+    "template/outfits/hbcpc2mqd8/outfit.json": {
+      "bytes": 177,
+      "sha256": "8c5e220b27950e30319aad8fce29f772fad7390c6114584748a36591dd8cd3c3"
+    },
+    "template/outfits/hbcpc2mqd8/pants.webp": {
+      "bytes": 33872,
+      "sha256": "434230d8e6c6227178079cba16921af018ba158d00db7d3aa3b07ade33457a5d"
+    },
+    "template/outfits/hbcpc2mqd8/shirt.webp": {
+      "bytes": 18534,
+      "sha256": "fb68798db8e0ca81a1534758155830081f1a7e941557c6b260278f304c87f0d9"
+    },
+    "template/outfits/hdxnhp6sgd/outfit.json": {
+      "bytes": 114,
+      "sha256": "efbd586e4b42b011409edf2bc1c28fc11f62c34beb82557760d90d0467c9ed67"
+    },
+    "template/outfits/hdxnhp6sgd/pants.webp": {
+      "bytes": 39288,
+      "sha256": "a1538e5551eeb441bca0f9bff408abf3f75407783f325d5c32dddbc751a62fac"
+    },
+    "template/outfits/hdxnhp6sgd/shirt.webp": {
+      "bytes": 50036,
+      "sha256": "8aa8ce90f93f18b6128c0c49ec7d62c98e6fef999b4bf82954aed36387aa8ef4"
+    },
+    "template/outfits/j3r7hxc7x7/outfit.json": {
+      "bytes": 87,
+      "sha256": "d9ca03975bbdd925535b9745dbd34e33ec5f1dee32bb8785528a3df27775ea24"
+    },
+    "template/outfits/j3r7hxc7x7/pants.webp": {
+      "bytes": 7214,
+      "sha256": "43048862ae5699030a0e280634ecb22832a8e59c95afe9044cfc459b60c5d9bd"
+    },
+    "template/outfits/jg84cdb259/outfit.json": {
+      "bytes": 103,
+      "sha256": "5612b2dceee88f0b841ed0185bd54d4f7ad772781402e71eb3a86c95459d2574"
+    },
+    "template/outfits/jg84cdb259/shirt.webp": {
+      "bytes": 4834,
+      "sha256": "ec602aed51a66f21af30977f75b0349946b6d573ab6c66bfcfb0e8670dbf09f9"
+    },
+    "template/outfits/jn2jfxzdzj/outfit.json": {
+      "bytes": 121,
+      "sha256": "61aea2622044b41d216dcca69ba8c7da14c6537bcb871733c9f83afc86a17f1e"
+    },
+    "template/outfits/jn2jfxzdzj/pants.webp": {
+      "bytes": 17820,
+      "sha256": "3bd6bf40e0cfa58157e7d968dd69e9a6f51f414311450b8f32f1e51ec3457fe6"
+    },
+    "template/outfits/jn2jfxzdzj/shirt.webp": {
+      "bytes": 16832,
+      "sha256": "47d433970b25820bdb57a6cba2a52161240cf046cb4deefae9bca10b2c410e14"
+    },
+    "template/outfits/jrjf229ggb/outfit.json": {
+      "bytes": 124,
+      "sha256": "482f07196ca1699409a7fc978ae8da0218a45c53c92e75ebe539e9ecf699ab7b"
+    },
+    "template/outfits/jrjf229ggb/pants.webp": {
+      "bytes": 33758,
+      "sha256": "e532901b195e23e0174d7d363a8e079a16cc2b35aea5bb7be900ae87e754ed71"
+    },
+    "template/outfits/jrjf229ggb/shirt.webp": {
+      "bytes": 42546,
+      "sha256": "57941c7d4a587f3d86059460f58702ba14f72826ae6d862f24473b5b6c417d26"
+    },
+    "template/outfits/k7tp6w7r5z/outfit.json": {
+      "bytes": 124,
+      "sha256": "a714a92965dc3073ef928060f4a5397b74dd4b3ade8cd0d6dade986ad26a983f"
+    },
+    "template/outfits/k7tp6w7r5z/pants.webp": {
+      "bytes": 44892,
+      "sha256": "6ec8e6e0c3800062bfc139ba1475ea03b435d7299f48d8aa9eb4e7613b7dddc3"
+    },
+    "template/outfits/k7tp6w7r5z/shirt.webp": {
+      "bytes": 33996,
+      "sha256": "819a4929b840131cf492e23d120333d5c8142f58f0a7e618adf2f29eff7a3cd0"
+    },
+    "template/outfits/kx89xp9gtb/outfit.json": {
+      "bytes": 124,
+      "sha256": "b0060379b3fc86bc576f27c9273dd43ff593e3a8be6744977254e6f4a400ba93"
+    },
+    "template/outfits/kx89xp9gtb/pants.webp": {
+      "bytes": 30762,
+      "sha256": "c5f4dee472e080f40a2f765a6719c887148080a31421ba8429eaed2f98a1009a"
+    },
+    "template/outfits/kx89xp9gtb/shirt.webp": {
+      "bytes": 30844,
+      "sha256": "1caa0ede4f5411230379ac2578a5d23ac812bbf0e27a79556669af81b39ba8c7"
+    },
+    "template/outfits/kzdh2q39ds/outfit.json": {
+      "bytes": 119,
+      "sha256": "867e22a56b71c4523f08e0e77cb76191a6bb7e1dda4b412fcd18ecd81e12f3c3"
+    },
+    "template/outfits/kzdh2q39ds/pants.webp": {
+      "bytes": 63590,
+      "sha256": "14c454a4f0bc8f9743ce715edea31367d637f13c292e46fe8f500010a65cdbee"
+    },
+    "template/outfits/kzdh2q39ds/shirt.webp": {
+      "bytes": 65998,
+      "sha256": "8a30672d6c548b7fb1395d1cdb8e163b25e1083183e5aa564b7890ea961d62b3"
+    },
+    "template/outfits/mbb74frbm5/outfit.json": {
+      "bytes": 123,
+      "sha256": "01a51d6df1cac689516e667592aabd6caae4a17bd7388777eedaf161fed59382"
+    },
+    "template/outfits/mbb74frbm5/pants.webp": {
+      "bytes": 21968,
+      "sha256": "3d2b078ac128adcc6fdd7d6c958761b049ac9edee017cdcf00210e4c707db277"
+    },
+    "template/outfits/mbb74frbm5/shirt.webp": {
+      "bytes": 11352,
+      "sha256": "29b2e3df894e762590d1906eac8a3ddb6be2db638a12708736f6c86b04291f0f"
+    },
+    "template/outfits/mc4ds5ngfs/outfit.json": {
+      "bytes": 123,
+      "sha256": "7d6c316c96052c7dd1fb56460f83c683f321442602df7cd47c50c8e2f74a2e1d"
+    },
+    "template/outfits/mc4ds5ngfs/pants.webp": {
+      "bytes": 33804,
+      "sha256": "fc725671ca25149bcf30df1487a577ba81c832fbbf1eea70241e49a7bfd88495"
+    },
+    "template/outfits/mc4ds5ngfs/shirt.webp": {
+      "bytes": 26422,
+      "sha256": "2c18c3375c5b8d323390dc7694a670e6b99fa38a8760fb0da7c51459631541bb"
+    },
+    "template/outfits/mint/outfit.json": {
+      "bytes": 165,
+      "sha256": "74760a1ae18926a7cb8365ab3325ea8ee6576877d3bc4ecbba447effc0d352ae"
+    },
+    "template/outfits/mint/pants.webp": {
+      "bytes": 80520,
+      "sha256": "e6665bf78c9cd0ac39fe6064378b81cc7cd1033057b5508c52fbc973969c8b3a"
+    },
+    "template/outfits/mint/shirt.webp": {
+      "bytes": 143216,
+      "sha256": "d83db2e3218963b9aee02651e5d4828cf2fedd38dfd6181b59807402835efb01"
+    },
+    "template/outfits/mkb74v6bbw/outfit.json": {
+      "bytes": 122,
+      "sha256": "f79ae3020db2afa655b2c5347bcc4375a3631c36c460e24b96075340bdf7d788"
+    },
+    "template/outfits/mkb74v6bbw/pants.webp": {
+      "bytes": 20958,
+      "sha256": "9d984f2bcd04ccd98216c9b20ed68e1aefb4259a36e3253cc311147d07ebad74"
+    },
+    "template/outfits/mkb74v6bbw/shirt.webp": {
+      "bytes": 21354,
+      "sha256": "d34385bad6e39e15e681a6ec7df64dd93f2aa865f6948cf9d072a16c0cfaedea"
+    },
+    "template/outfits/nv7mdpm8nv/outfit.json": {
+      "bytes": 127,
+      "sha256": "b170a0afb50393cd018b06a3ad857e91f9894ea242eb251698abd0afc6807823"
+    },
+    "template/outfits/nv7mdpm8nv/pants.webp": {
+      "bytes": 32318,
+      "sha256": "1ba93f715493a7ca0790e62543715f410b225733504f33afc177c03eef8035da"
+    },
+    "template/outfits/nv7mdpm8nv/shirt.webp": {
+      "bytes": 22980,
+      "sha256": "ea10f8bb19a988eba626bbc777164f832f4407d8c7256c857e7fae7b3592a5fc"
+    },
+    "template/outfits/orchid/outfit.json": {
+      "bytes": 163,
+      "sha256": "f9aae7b94d5bc496e3c8497f78750b5c7cd8ae2b3391108131f27fda4150cf12"
+    },
+    "template/outfits/orchid/pants.webp": {
+      "bytes": 82516,
+      "sha256": "1c4b1862625d539eb5e7edf2fb268f5a494ab6a68e98825957c9724e85203f95"
+    },
+    "template/outfits/orchid/shirt.webp": {
+      "bytes": 157070,
+      "sha256": "80cdf03a0dbba6c39febf9dfd5fbdeb3404d53da7cbea6957cb7c1e8c874239b"
+    },
+    "template/outfits/p7vkh823v8/outfit.json": {
+      "bytes": 114,
+      "sha256": "435a4eeb86bf0ea67570ef4fd22856692c3fe7b584be6fba728bda855547613c"
+    },
+    "template/outfits/p7vkh823v8/pants.webp": {
+      "bytes": 28238,
+      "sha256": "fe0ac17ba2bd915f5e746f1c5aaf3723b1d3366230b5204623456e4f9ef4c91b"
+    },
+    "template/outfits/p7vkh823v8/shirt.webp": {
+      "bytes": 22692,
+      "sha256": "d3a3df32d5b62d5560534f9346fb67c14e78d45c2683e0aab2c42d3c4cfa94e9"
+    },
+    "template/outfits/pine/outfit.json": {
+      "bytes": 165,
+      "sha256": "bf995bc1722a654b86bd6f45d62dd376baccc9e2d3bad3e9ab1c5ae5c286393f"
+    },
+    "template/outfits/pine/pants.webp": {
+      "bytes": 80320,
+      "sha256": "9ad3a0eb649cf51f5df24bde90c1d37d0ec3da77e92e8281384d2d4384c70653"
+    },
+    "template/outfits/pine/shirt.webp": {
+      "bytes": 103284,
+      "sha256": "e7a15c0a053efdc3bb5090c9201486bdffa74f1e91dfbd148d731db2207c2e4a"
+    },
+    "template/outfits/pp82tjpzgs/outfit.json": {
+      "bytes": 124,
+      "sha256": "bb45cff1d12323900206bfd06dbe315d129f9033ab40df2cf760e06df2bc9245"
+    },
+    "template/outfits/pp82tjpzgs/pants.webp": {
+      "bytes": 45332,
+      "sha256": "a9ac870a5b8507436c9b328d8304574e337595cdd6f4bf4ceab3cf34b8df1f6c"
+    },
+    "template/outfits/pp82tjpzgs/shirt.webp": {
+      "bytes": 42266,
+      "sha256": "97600ca3d4d8a231cbb390714f4673a9447863cb6632f259c049f1939cfb8910"
+    },
+    "template/outfits/ppd4d43bs7/outfit.json": {
+      "bytes": 118,
+      "sha256": "0ac733ca71d55ad4085d973d52f552bfcdbc57f94153df3662c31fee7c92f669"
+    },
+    "template/outfits/ppd4d43bs7/shirt.webp": {
+      "bytes": 5400,
+      "sha256": "47330d111250334c956dec3bca01b846602eff359fc091a4ccf2e122f022f859"
+    },
+    "template/outfits/pvnhcpmwpf/outfit.json": {
+      "bytes": 124,
+      "sha256": "91a07af26c5d75249bc79f2d5e2210f0cfc8d4ad9d6165ae5bd1e23281b4b938"
+    },
+    "template/outfits/pvnhcpmwpf/pants.webp": {
+      "bytes": 38760,
+      "sha256": "5838e56fcaaeb0c518f692efcaf1ade6bcc780bad8d89219bd376adb9699c539"
+    },
+    "template/outfits/pvnhcpmwpf/shirt.webp": {
+      "bytes": 30612,
+      "sha256": "8a31a7bee993c230e60cc75058f5a2ea80463306db3ea9494d36097e0a731b52"
+    },
+    "template/outfits/pwkd5j2hf3/outfit.json": {
+      "bytes": 119,
+      "sha256": "7c5aaf06ab219341b737e2fd87f60b3457281a6511c546409959a51fed8f831b"
+    },
+    "template/outfits/pwkd5j2hf3/pants.webp": {
+      "bytes": 22022,
+      "sha256": "d98b949e2c808ea721c1922c10e84f17af520dbf32b1f2887bfc6473aade84e7"
+    },
+    "template/outfits/pwkd5j2hf3/shirt.webp": {
+      "bytes": 34140,
+      "sha256": "a452c50ea81924b30f813203873ebdd181cef18190789e4107188bf65a6911d0"
+    },
+    "template/outfits/q7hs73g2rw/outfit.json": {
+      "bytes": 115,
+      "sha256": "ec2a8c1fa4bcde3801b8883ef2ee64d346ca594109b38c357865024ec407a075"
+    },
+    "template/outfits/q7hs73g2rw/pants.webp": {
+      "bytes": 31536,
+      "sha256": "91e7122785e49638ab5b0772918ca4f8f2bd15e69d8ff46bcf27162c6df8cca3"
+    },
+    "template/outfits/q7hs73g2rw/shirt.webp": {
+      "bytes": 33944,
+      "sha256": "f835bdb9211a3a5eb94c7ce74a9ea77becb30ee563ec7aabba18758f1ee4102f"
+    },
+    "template/outfits/q9mn2wx3vw/outfit.json": {
+      "bytes": 122,
+      "sha256": "5e18f9b8ab0591b7000ffb740234c662da55ef3ec501007cb9f9897b0b597d9e"
+    },
+    "template/outfits/q9mn2wx3vw/pants.webp": {
+      "bytes": 19850,
+      "sha256": "7396677a8e4e903fd76426222478ea8ee0fdd68f821da4923808e481072aed43"
+    },
+    "template/outfits/q9mn2wx3vw/shirt.webp": {
+      "bytes": 20146,
+      "sha256": "3bef4420754ff0f4e7ef6e7b2dcb3a5e050a1e67aef4e7e1abdfe34c4b51cd68"
+    },
+    "template/outfits/qctg2v8qmk/outfit.json": {
+      "bytes": 116,
+      "sha256": "48d30152138ecbbc4c35d602e76608e175e5d1fc674d42ede8b7e568ba48c7d0"
+    },
+    "template/outfits/qctg2v8qmk/pants.webp": {
+      "bytes": 23290,
+      "sha256": "078bb4583703e853b0c14ebffba4a1780724ef2496a44dc1d5ba50cd0f047cb5"
+    },
+    "template/outfits/qctg2v8qmk/shirt.webp": {
+      "bytes": 18500,
+      "sha256": "7697ebbc9c89a00fee7cc54354dceccfd6f275d0a3c351830b290a764fc3bf69"
+    },
+    "template/outfits/qd84s3gh36/outfit.json": {
+      "bytes": 125,
+      "sha256": "d14a567ffc544dc6a4fb768a3f8c6a23050f974edfa3f7a2c036d187a00d7c1f"
+    },
+    "template/outfits/qd84s3gh36/pants.webp": {
+      "bytes": 52738,
+      "sha256": "68729d87856bafb013db649b0dd063ea7f904b787454a375e029b8e93a985ebf"
+    },
+    "template/outfits/qd84s3gh36/shirt.webp": {
+      "bytes": 45072,
+      "sha256": "8550523c7e58cb117998111fee75c34ebcac24ef62eabb9dedf11c6727586e93"
+    },
+    "template/outfits/qjvjp5q37q/outfit.json": {
+      "bytes": 124,
+      "sha256": "f252f22b04e0a35122fd7e9a38ea41504d0b77123e72a7efd869ce2cb3080a8c"
+    },
+    "template/outfits/qjvjp5q37q/pants.webp": {
+      "bytes": 17024,
+      "sha256": "fa2f4236dca73951dbd1c0ac210f2e9c5a9804ac5976e1c9a17a0fc2947e53d7"
+    },
+    "template/outfits/qjvjp5q37q/shirt.webp": {
+      "bytes": 12976,
+      "sha256": "d9558a96becf719365e5de9640beb0d575b91ba03104d56227a7184d4426e584"
+    },
+    "template/outfits/qp6gknhgtv/outfit.json": {
+      "bytes": 121,
+      "sha256": "07ebb0ffcbf1c2c4451b88ed1d34fbbb917aec8dbfff2ee536329f83a166d2c2"
+    },
+    "template/outfits/qp6gknhgtv/pants.webp": {
+      "bytes": 47374,
+      "sha256": "9b49f4430a1afa5e11d506a21bd494449c2b70f3579c677ba6ad62acb4273ecd"
+    },
+    "template/outfits/qp6gknhgtv/shirt.webp": {
+      "bytes": 47558,
+      "sha256": "d5a66075127da844d535839ccc192c6469de85490acaaa2365b2337ea5307d73"
+    },
+    "template/outfits/qr28k9bxzd/outfit.json": {
+      "bytes": 121,
+      "sha256": "b9c32fa626c4ed187f2377e224ea0809f243288873aaf69e6a279b2cba5cb561"
+    },
+    "template/outfits/qr28k9bxzd/pants.webp": {
+      "bytes": 28694,
+      "sha256": "f2e0109240ad6ea05ec4d75a0ec71c2f4c7e653e016e294b7c7e058c6489ecb5"
+    },
+    "template/outfits/qr28k9bxzd/shirt.webp": {
+      "bytes": 32062,
+      "sha256": "0710bbcb46291444c38ce0f5f13fd9f1df673edda4be6dc59f626d739a27a816"
+    },
+    "template/outfits/r78b3bm4sf/outfit.json": {
+      "bytes": 114,
+      "sha256": "8d82fb1cce65fc08673b5d8830dbb2973035a7d3d6b724e464046709966dcbf1"
+    },
+    "template/outfits/r78b3bm4sf/pants.webp": {
+      "bytes": 35320,
+      "sha256": "2f5e3a00f4819ce9f556261c5cca018d8f414c382254d82b84be98e2ae5db6ba"
+    },
+    "template/outfits/r78b3bm4sf/shirt.webp": {
+      "bytes": 20636,
+      "sha256": "260abf671de523e0bc205e548a630ee30b9ad8ef0bc1aabcfde9d680cf4e06ba"
+    },
+    "template/outfits/rbct78dq7j/outfit.json": {
+      "bytes": 133,
+      "sha256": "ad50a090ef655dc5cc8fe352e12f78c9ba8f3953f72c684a367d8fdc1d4126f4"
+    },
+    "template/outfits/rbct78dq7j/pants.webp": {
+      "bytes": 30276,
+      "sha256": "d701cf7490fc73427f4ebcfa46faf940e2a5f16aefc4ea0332badeb9a9742b3a"
+    },
+    "template/outfits/rbct78dq7j/shirt.webp": {
+      "bytes": 20506,
+      "sha256": "18973a95fe12303cd5042b77d6849221168b458421e7308ff244187785471574"
+    },
+    "template/outfits/rm87ztm565/outfit.json": {
+      "bytes": 118,
+      "sha256": "ba984572d299e8abcc770e2359ade705aa6e18ca4b4d046b9238339b22e59593"
+    },
+    "template/outfits/rm87ztm565/pants.webp": {
+      "bytes": 64748,
+      "sha256": "a8ebae8e8180b468b20dfba0d3005d3d476f1c6c68c6b7731178ea301ca90370"
+    },
+    "template/outfits/rm87ztm565/shirt.webp": {
+      "bytes": 70294,
+      "sha256": "76925e7bccae16d44adf7ed5616b233336f290361abf65ecb501e1d2c93c50b3"
+    },
+    "template/outfits/rx2325hwvf/outfit.json": {
+      "bytes": 139,
+      "sha256": "90de110f195e8f5e3d4a53912b0f17d4c2cbc11406624398582311354e668d7c"
+    },
+    "template/outfits/rx2325hwvf/pants.webp": {
+      "bytes": 6526,
+      "sha256": "1276005da875f20155e68ab4429c2b939a70f346463286b955f79395edd051ba"
+    },
+    "template/outfits/rx2325hwvf/shirt.webp": {
+      "bytes": 7704,
+      "sha256": "517ba96f324c5c2f11ec01d31dd9b80f08881dc91ea8312471f88e059da5b802"
+    },
+    "template/outfits/s8nt6rr2h4/outfit.json": {
+      "bytes": 125,
+      "sha256": "279e1b816c13194d2c3eeed253e5b2d5efaf6d8e268b182ab4573aa061dfb5f1"
+    },
+    "template/outfits/s8nt6rr2h4/pants.webp": {
+      "bytes": 42222,
+      "sha256": "01a5cdbf90e834555dfa271c55e1c05128c9e2a99ae181eeade35b09366c5ac3"
+    },
+    "template/outfits/s8nt6rr2h4/shirt.webp": {
+      "bytes": 26386,
+      "sha256": "92db5ef40ff06fd92bf1effb0da6db9e7765a733f132cb45df94ccdd0c7848fe"
+    },
+    "template/outfits/saffron/outfit.json": {
+      "bytes": 171,
+      "sha256": "56930cba79d420f115ed48d102bbdbd2fa9a637f066302179eb2ce02a0ea7600"
+    },
+    "template/outfits/saffron/pants.webp": {
+      "bytes": 70008,
+      "sha256": "1bd90e93f0bd7a436bce39fac76681fa1f8b443cb0d9788c2ffb05d8a65e5e72"
+    },
+    "template/outfits/saffron/shirt.webp": {
+      "bytes": 116152,
+      "sha256": "80164594d20921eb8b999e54857d3dd49be8697b3f48eb2ffa34ab583958223c"
+    },
+    "template/outfits/scv5hhg6hm/outfit.json": {
+      "bytes": 116,
+      "sha256": "ab20d3156e974e0da278ffd74ce6ef77f6e1000596005225f46364de76edbcc2"
+    },
+    "template/outfits/scv5hhg6hm/pants.webp": {
+      "bytes": 53990,
+      "sha256": "93b39acd8e005de3a4f2fa7298372f46b9bbd2210bfd34fa98fb2a5a1c845af0"
+    },
+    "template/outfits/scv5hhg6hm/shirt.webp": {
+      "bytes": 49054,
+      "sha256": "ea9f7066b4c32c9809ef2ce6810c4c0b86b4238d48f56b9dbd8123edaec35e83"
+    },
+    "template/outfits/sea/outfit.json": {
+      "bytes": 166,
+      "sha256": "1d3a186877147f3650c32c6b92c667732415867c207cc8f08750e2ca629b8835"
+    },
+    "template/outfits/sea/pants.webp": {
+      "bytes": 70404,
+      "sha256": "593b2dfdf1443098ff079c1d810e1a1a80424d4a6cf469db1497a34b275cd632"
+    },
+    "template/outfits/sea/shirt.webp": {
+      "bytes": 143826,
+      "sha256": "200b7301e04c1e70695ef33e6058fa4e1e696f2c72f11246c51924659a85ea29"
+    },
+    "template/outfits/sgds3xw4gw/outfit.json": {
+      "bytes": 122,
+      "sha256": "7de4107522a8b0d479dac938736c5ef2df277eb43a84a527752c73457279b4d6"
+    },
+    "template/outfits/sgds3xw4gw/pants.webp": {
+      "bytes": 35562,
+      "sha256": "97e3e8e7a2cd5b8b7102a6eb4d78a9e49529c5f6f37d4ae08d2b7307feaf7fa4"
+    },
+    "template/outfits/sgds3xw4gw/shirt.webp": {
+      "bytes": 43614,
+      "sha256": "eb7b030ee85a361484b44c3ee2fdb2f0882de558b807ad980311383a9df8ab10"
+    },
+    "template/outfits/spq6mdz5tj/outfit.json": {
+      "bytes": 122,
+      "sha256": "14f0d09a79ca8248bee508fe8ee95473383d92ef84bb975292a2a1d3b4470997"
+    },
+    "template/outfits/spq6mdz5tj/pants.webp": {
+      "bytes": 23774,
+      "sha256": "5e0663672f56ce4edcf38cbbbdbfd3b311531cc1fa8374c5f79645e0ef9df8e2"
+    },
+    "template/outfits/spq6mdz5tj/shirt.webp": {
+      "bytes": 21296,
+      "sha256": "2e1e9c2bf31c18bf8b20ece0ca1eb18854d3b9b2d0a8088c0fe347d9b4571fba"
+    },
+    "template/outfits/tchkdtjh52/outfit.json": {
+      "bytes": 130,
+      "sha256": "5574e80ad3af537d53e8886a7533975a9241760cae62a00fcbfe653f2ade7220"
+    },
+    "template/outfits/tchkdtjh52/pants.webp": {
+      "bytes": 21188,
+      "sha256": "1a0903cbf974220fe197c85a27717850b05c5c2e4bf1d2aa19b468bed8657131"
+    },
+    "template/outfits/tchkdtjh52/shirt.webp": {
+      "bytes": 32172,
+      "sha256": "19e2a1a646c3826ff54a9c3e5df2bb0b8825c7518516120993634b5b177c9891"
+    },
+    "template/outfits/tdnjf6p34s/outfit.json": {
+      "bytes": 113,
+      "sha256": "96a4cf392c10b5860141fecd7e111d9c797dd8e4f221bed9a589663cddbe5bad"
+    },
+    "template/outfits/tdnjf6p34s/pants.webp": {
+      "bytes": 11884,
+      "sha256": "6e5b240047a927dcfe852144076a44cb7452f0009c878b009eb65159f7ff6889"
+    },
+    "template/outfits/tdnjf6p34s/shirt.webp": {
+      "bytes": 10242,
+      "sha256": "1da6d5a08c49cc21a449db4af257bcb556a42f9e1e7e1fd32ab84b0edf701938"
+    },
+    "template/outfits/tide/outfit.json": {
+      "bytes": 165,
+      "sha256": "0bdb3c83d5a8457ca96c3cf821988d505d6f15fe50e8b06c5ea1c865844f8204"
+    },
+    "template/outfits/tide/pants.webp": {
+      "bytes": 80072,
+      "sha256": "eb4da4616bd3d2e233dfa24b47371270769a8e4e411c01dc29eaaf7e57da2f00"
+    },
+    "template/outfits/tide/shirt.webp": {
+      "bytes": 107142,
+      "sha256": "f7a19b3be2d35a81966cfba1fb3ef4d6878121f98e28dea6ef97ea8e5d68fcab"
+    },
+    "template/outfits/ttftk7rj8j/outfit.json": {
+      "bytes": 128,
+      "sha256": "6716e522c81df072f44e696955210c57862f25fed17abff98160a61cc31e9cdb"
+    },
+    "template/outfits/ttftk7rj8j/pants.webp": {
+      "bytes": 26690,
+      "sha256": "48ac4eeb78b1a02953b4cad56f0a039038ce4c103b11fad862991fb515ec9e02"
+    },
+    "template/outfits/ttftk7rj8j/shirt.webp": {
+      "bytes": 38076,
+      "sha256": "2c0a163054912b4a319893363265e67aced2f56c716eff89621a8c084717a4f7"
+    },
+    "template/outfits/txz9vh9rsr/outfit.json": {
+      "bytes": 144,
+      "sha256": "7a6e35eae6d4a4a3c1525710693e3da6701531a9f0daaa791a1a1821bc07526a"
+    },
+    "template/outfits/txz9vh9rsr/pants.webp": {
+      "bytes": 6814,
+      "sha256": "f03e11a496e41d30a6a4821333f67138f06cb17c1223a5c41d8acfb6e1406c4e"
+    },
+    "template/outfits/txz9vh9rsr/shirt.webp": {
+      "bytes": 13694,
+      "sha256": "ab0a1abcdfa2f14caf0838aaa5c50ad542051778cd5969cd838ed2ea066bcd7a"
+    },
+    "template/outfits/v475hfc7cx/outfit.json": {
+      "bytes": 133,
+      "sha256": "f048e17ecfd4a11b6895293e0b8ba3a8a7fdb02120e5921b031792194d92fc9d"
+    },
+    "template/outfits/v475hfc7cx/pants.webp": {
+      "bytes": 2554,
+      "sha256": "44fc8392140bc2188ba0fa921cc1a344e8801316aa859b0b9f379c5a9f4c0119"
+    },
+    "template/outfits/v475hfc7cx/shirt.webp": {
+      "bytes": 6022,
+      "sha256": "8d30c034b568ab6ef9cf129e64e7f4628a459a26fed7ddf9d7d26008d8e51b72"
+    },
+    "template/outfits/vjq539zsj8/outfit.json": {
+      "bytes": 190,
+      "sha256": "c03c9f70c679dd8af492a1795fb2d27f2972e26752838d74a82f0ce0251c613d"
+    },
+    "template/outfits/vjq539zsj8/pants.webp": {
+      "bytes": 35656,
+      "sha256": "73a10d585b858d7ac26b6e318ecc98c48584b3b1495aac955c1c17a01fdeaf99"
+    },
+    "template/outfits/vjq539zsj8/shirt.webp": {
+      "bytes": 19648,
+      "sha256": "267d653429c898a9b1896dd7e29c16fcb43d12665166534880c2c1b785f1639c"
+    },
+    "template/outfits/vz6gbmgq5t/outfit.json": {
+      "bytes": 133,
+      "sha256": "2c613bbf019a57bfc7aca9ab7aed613d4de1fe87f3cd8cdf8e7a017ed93e40fc"
+    },
+    "template/outfits/vz6gbmgq5t/pants.webp": {
+      "bytes": 7736,
+      "sha256": "8b1fe76bfadfd8e565b52e3b2e862b500e4523a4dde6cfa6abc51c199425b8cf"
+    },
+    "template/outfits/vz6gbmgq5t/shirt.webp": {
+      "bytes": 9132,
+      "sha256": "62de00c243226f2d80e605861a0a79eda661b26df04f96e1091e8ed156b848ab"
+    },
+    "template/outfits/wjx88c224b/outfit.json": {
+      "bytes": 115,
+      "sha256": "ec5b777110715fb03008f7581db756abca07186e44aeb0ad80d1043a70f95ed5"
+    },
+    "template/outfits/wjx88c224b/pants.webp": {
+      "bytes": 900,
+      "sha256": "7dd33ec2d77ad955c09b54e80eb8839023911d5de7c6ca84f05fb7e77232bad6"
+    },
+    "template/outfits/wjx88c224b/shirt.webp": {
+      "bytes": 4770,
+      "sha256": "38d85d6aa58e2ed4eae1b06fdbaeaceb4c092ec656e59fb4e8dc56eea469ed45"
+    },
+    "template/outfits/x4m7bp4k92/outfit.json": {
+      "bytes": 143,
+      "sha256": "3de103ddb87c2a1a2be5f9996ce72eb1bd5275929f25bf4b7b96b74966b9cdcc"
+    },
+    "template/outfits/x4m7bp4k92/pants.webp": {
+      "bytes": 2786,
+      "sha256": "09669089f50163dca77d3feb31a52397c93b57cf2fc5abcf699b4eab63b80a36"
+    },
+    "template/outfits/x4m7bp4k92/shirt.webp": {
+      "bytes": 4958,
+      "sha256": "6f96cd104501ac94020b90c355828fec3aaeb458ee28937f72cf85ea21365c8a"
+    },
+    "template/outfits/xdbz9xpxkp/outfit.json": {
+      "bytes": 115,
+      "sha256": "a455e27dfe8c0dac87a4ab566cf0105f9da7cf757c30858064b23baf172b2cc4"
+    },
+    "template/outfits/xdbz9xpxkp/pants.webp": {
+      "bytes": 29016,
+      "sha256": "cf6b739011addf78647cab62533422a2e5173eaf3a359ff9cdcc51441cd8e838"
+    },
+    "template/outfits/xdbz9xpxkp/shirt.webp": {
+      "bytes": 23710,
+      "sha256": "04b9021b4e664d34183fb1812c2170f25491afc69e8089dc71128cbd02c134de"
+    },
+    "template/outfits/xg47fq5h7b/outfit.json": {
+      "bytes": 114,
+      "sha256": "465a82b5026a6ac9293a5b3e8e29d35120f4ea2885a7a56622dd87b36acc3d27"
+    },
+    "template/outfits/xg47fq5h7b/pants.webp": {
+      "bytes": 23586,
+      "sha256": "744461fb1fc463dc3479c105df6016b933818692cb87aed512b508d1de7d750e"
+    },
+    "template/outfits/xg47fq5h7b/shirt.webp": {
+      "bytes": 13942,
+      "sha256": "37b83fc6219954416021206d1ffe535135f66ad41bf13e24f4c44eb36cb69528"
+    },
+    "template/outfits/xv2sj2qfbn/outfit.json": {
+      "bytes": 125,
+      "sha256": "ca45d0071265d6d9a7811e167a675d8c0eb6105314e5776da3b03d78972c3ef4"
+    },
+    "template/outfits/xv2sj2qfbn/pants.webp": {
+      "bytes": 45954,
+      "sha256": "55249420308fce802c53e4f6cce8b7ed9237b851fd35683aac8544dab32ec89d"
+    },
+    "template/outfits/xv2sj2qfbn/shirt.webp": {
+      "bytes": 48000,
+      "sha256": "e1e5a8c78c653bf6f0a7b3437a69e3ab561b523a185b782198c6d9c1e9581d7a"
+    },
+    "template/outfits/z7zbcrjkz9/outfit.json": {
+      "bytes": 113,
+      "sha256": "7cb137c9613e8611c425512659c2ef9500f070a24998a05e3ada4fce0909f110"
+    },
+    "template/outfits/z7zbcrjkz9/pants.webp": {
+      "bytes": 29932,
+      "sha256": "abaeff638577d1abbcd37a76ae53d9b9b829efa6a62075179c7d0e5eed0b2d25"
+    },
+    "template/outfits/z7zbcrjkz9/shirt.webp": {
+      "bytes": 23710,
+      "sha256": "04b9021b4e664d34183fb1812c2170f25491afc69e8089dc71128cbd02c134de"
+    },
+    "template/outfits/zc2x7gxwjs/outfit.json": {
+      "bytes": 138,
+      "sha256": "88040ea1c572621bf9cda1d5542ec6999cd02eef5f938d553e8387a32e845dbd"
+    },
+    "template/outfits/zc2x7gxwjs/pants.webp": {
+      "bytes": 7798,
+      "sha256": "e18d0886affc86d0d030ff1b81af16fe7c7c4f08da944d2876c217b847302e79"
+    },
+    "template/outfits/zc2x7gxwjs/shirt.webp": {
+      "bytes": 18080,
+      "sha256": "277a3fdd5759d250c6039adc9a8117ba6ac388fa944181b06a018df3cadc27e2"
+    },
+    "template/outfits/zxbr6zf2dq/outfit.json": {
+      "bytes": 136,
+      "sha256": "3d64e5f3c22edb082dee06ccbdfcacb381fcbe0d5f856cf5a826b48726de28cd"
+    },
+    "template/outfits/zxbr6zf2dq/pants.webp": {
+      "bytes": 43888,
+      "sha256": "83f2c1ce8ef613f4af2a7cee61ad2e67032b2efb91a9ce8f70b95b62823d6764"
+    },
+    "template/outfits/zxbr6zf2dq/shirt.webp": {
+      "bytes": 25818,
+      "sha256": "36e642a93f3f1b8bb28bc51203f20e24f48e78fdcc42f01aad6ce1f457397807"
+    },
+    "template/performance.py": {
+      "bytes": 18222,
+      "sha256": "bbba52245a9dd203c9fc472cf951579302c0cf64f23717dc940de02c16707517"
+    },
+    "template/preview_colab.py": {
+      "bytes": 4019,
+      "sha256": "4bf9fe55dd6ef6448aae892d0cbf786ba50af25103fb67daeff765f0c8524a32"
+    },
+    "template/roles.py": {
+      "bytes": 5287,
+      "sha256": "1c5c8c2bbc03807a741e87bfb16fa9b129c977383ff35967deded6ef24b5c477"
+    },
+    "template/screening.py": {
+      "bytes": 5539,
+      "sha256": "01cd46493565aead1a875d266d154bdbd18adbb621efee6d45a83d4146d9849a"
+    },
+    "template/skeleton.py": {
+      "bytes": 8622,
+      "sha256": "a7b980255d54fc02834c748c2934ec94a9b1c2332bc1c81a22a925cd9bbd22fc"
+    },
+    "template/slate.py": {
+      "bytes": 4510,
+      "sha256": "181d63b019d1c495dfbc52605ab4b55c44518a06aa3b63f99d965c2a2f745fd9"
+    },
+    "template/space.py": {
+      "bytes": 5128,
+      "sha256": "a1677f69d07eef88d6265fcc4ea2152c539b89478428d351a7d2c19eadc19454"
+    },
+    "template/speech.py": {
+      "bytes": 4618,
+      "sha256": "c37571aa5ad7bcb63f11d9bcca6b1658a1db2d950c428116f5769688fd8a58c7"
+    },
+    "template/stage.py": {
+      "bytes": 18598,
+      "sha256": "19fc6bb00d37f48405c706005216d412a1cb367513f6b720ddb468dd24b4bc75"
+    },
+    "template/story.json": {
+      "bytes": 2350,
+      "sha256": "c1354dcbd980c778413d2e58eba2db1b1db7f4fa583818a82276a7307920385e"
+    },
+    "template/studies.py": {
+      "bytes": 12964,
+      "sha256": "3a19c3e6756b2137b6bead169c2fb59f0428f6d364500330bdf4e495a0930dca"
+    },
+    "template/studio.py": {
+      "bytes": 12620,
+      "sha256": "7afc8d1bd36ff1b8ea1e1a998f434b945731acb7a84561bdefbeaf019240c879"
+    },
+    "template/textures/LICENSE.txt": {
+      "bytes": 402,
+      "sha256": "59c7c64249c0f4b00aba9610f4d3644e0120ce3f39731593b0bb5bf66b82fea1"
+    },
+    "template/textures/asphalt.jpg": {
+      "bytes": 85598,
+      "sha256": "fc5bd4d517ff079f88acccb872ecd8ab270e45f122c41851ee37c7fc1c5f47c1"
+    },
+    "template/textures/asphalt_n.jpg": {
+      "bytes": 272635,
+      "sha256": "db1563d076fd77d53eadf869c0bc5cf6b8e1bdbe13c9f69cc4797b72f65a7b41"
+    },
+    "template/textures/brick.jpg": {
+      "bytes": 60135,
+      "sha256": "66d06927c9a2d97ec31fd7572f3622f467db9d916c38b4fc8c33a29a785b3362"
+    },
+    "template/textures/brick_n.jpg": {
+      "bytes": 169932,
+      "sha256": "5e12044da5c57ed8801104cfe9a3df2d5071792f92e04209471834f7c78e5fe1"
+    },
+    "template/textures/cobble.jpg": {
+      "bytes": 75097,
+      "sha256": "d70097b249d6498dcb2cfa39e357c5c6fd04a6c31461d0e9a71d61421ebfb440"
+    },
+    "template/textures/cobble_n.jpg": {
+      "bytes": 200622,
+      "sha256": "c2bfdf244b4993ed2b8a50d496ddc3ed8f2295efd2bd7ab9238c2721c366c633"
+    },
+    "template/textures/concrete.jpg": {
+      "bytes": 27840,
+      "sha256": "547bb61286ad8367948c9e360f9170cab3eb1523f72853733bc281c38da5db41"
+    },
+    "template/textures/concrete_n.jpg": {
+      "bytes": 24310,
+      "sha256": "4a723e12648b6c8236d8501e9dfee1ba4589caa5b3363cdb459ea5a1510a5318"
+    },
+    "template/textures/fabric.jpg": {
+      "bytes": 77446,
+      "sha256": "d7e928f050faae555962e953b5a0acf2fe4b32bc80cf19d35fca9884f12bf81a"
+    },
+    "template/textures/fabric_n.jpg": {
+      "bytes": 143676,
+      "sha256": "4505857cf680896773ee225fe1019bec32ebc2de6bf63652478985906b8487a5"
+    },
+    "template/textures/grass.jpg": {
+      "bytes": 133002,
+      "sha256": "bb21b8d845413f514ce1c908e617c73121db3649f0488b91c4c5407e9302c906"
+    },
+    "template/textures/grass_n.jpg": {
+      "bytes": 254119,
+      "sha256": "0c35d8eecb5c1dae6da0fe762e299083782ab789dc3058a7950b6d5f16aac4ce"
+    },
+    "template/textures/planks.jpg": {
+      "bytes": 51643,
+      "sha256": "770ba0d29578f722d88f9f95315849e619efaac45dd54a9cc049b80ff01cc065"
+    },
+    "template/textures/planks_n.jpg": {
+      "bytes": 1912,
+      "sha256": "5c08c829f46e566a70f61711d9bef04421209d5d05c8e9a0eaf6a2d7c2cf9e07"
+    },
+    "template/textures/sand.jpg": {
+      "bytes": 66595,
+      "sha256": "014bc1860cd6ea7a539bc703078fc1f98a538324762ec5073b6106cd5393beac"
+    },
+    "template/textures/sand_n.jpg": {
+      "bytes": 71170,
+      "sha256": "bcbef094b72c63c145290a88777b23b4b4f78e76f1a4962f632681e39e2454c3"
+    },
+    "template/textures/shingle.jpg": {
+      "bytes": 47594,
+      "sha256": "6400556dc81068e9ada6c977225ae3418f0f3faa97a172b35dc019c120618e19"
+    },
+    "template/textures/shingle_n.jpg": {
+      "bytes": 112842,
+      "sha256": "97a8bcb2ec7d40416d6d6532261eaa853d9575e6350a378e124722c9cf03f7d0"
+    },
+    "template/textures/sky/day.hdr": {
+      "bytes": 5451493,
+      "sha256": "5244534e9cf5b606f2ff513aa00ddb161b0a4826ffd88a0d3bd03ac29247d198"
+    },
+    "template/textures/snow.jpg": {
+      "bytes": 41642,
+      "sha256": "0fe2b809ae54f7def3d2cd3b7fc0cdd8703cf62f97d5b27f4fc6de6fd70f97d6"
+    },
+    "template/textures/snow_n.jpg": {
+      "bytes": 129366,
+      "sha256": "7c4a853a19edf31acb3e503182975a79fcceb2c2a25433ed84ff6f097ef17378"
+    },
+    "template/textures/stone.jpg": {
+      "bytes": 59187,
+      "sha256": "2c66cd2a5fe3e542ff0902d1790f6ca54381c1d0cfc5a14386fe60e2c1ba63d3"
+    },
+    "template/textures/stone_n.jpg": {
+      "bytes": 58962,
+      "sha256": "38d316d9773a0c655002fa2a98b38b06a404aa2ae8630d9c5e731d1175cc0936"
+    },
+    "template/textures/tiles.jpg": {
+      "bytes": 71440,
+      "sha256": "815ac504590b635d36a0945c6dd595d083b087cd78503c8c7a9fbe57c6ed6971"
+    },
+    "template/textures/tiles_n.jpg": {
+      "bytes": 77581,
+      "sha256": "8095cb96c6824f0cd597626882b690c1bcd7e9c606a8beec9b3eab1e7f982adb"
+    },
+    "template/textures/wood.jpg": {
+      "bytes": 87157,
+      "sha256": "7343feacd01921d507d90c482bd13f161b8a137b300986892870c72218a1e9e2"
+    },
+    "template/textures/wood_n.jpg": {
+      "bytes": 84578,
+      "sha256": "5c512885df5ef12322269035f26bce90a9beef597d322b022ff7fae19611f581"
+    },
+    "template/vehicles/LICENSE.txt": {
+      "bytes": 194,
+      "sha256": "f0cf3edbdcf23bb453b1c57cae33d267c75f85f7cde2498ba20d59ba99850c6c"
+    },
+    "template/vehicles/car.glb": {
+      "bytes": 619264,
+      "sha256": "697672a989130ce4bde31cd31185c1c4edae816920cb6e61b4705ace99b28422"
+    },
+    "template/vehicles/kenney/License.txt": {
+      "bytes": 696,
+      "sha256": "c33b7f6453d134deae7b1b8493717d9ccfa754c25ab97f6de89b88f8fda19b00"
+    },
+    "template/vehicles/kenney/Textures/colormap.png": {
+      "bytes": 12371,
+      "sha256": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5"
+    },
+    "template/vehicles/kenney/ambulance.glb": {
+      "bytes": 233612,
+      "sha256": "9e429e2b6202c0d78d0c38b2adbaae6b77716bb2a0f6fbb2811556e1fb31edba"
+    },
+    "template/vehicles/kenney/delivery.glb": {
+      "bytes": 240264,
+      "sha256": "426a3e3a2c242c05c889b1445ba02ef95b2c8b7cd6f597e1275ef736a826014b"
+    },
+    "template/vehicles/kenney/firetruck.glb": {
+      "bytes": 232448,
+      "sha256": "c0c0a22809316536468da7e9c7f57b8ec1a8e387ec3a1cde032976c6d8a6c7a4"
+    },
+    "template/vehicles/kenney/garbage-truck.glb": {
+      "bytes": 268224,
+      "sha256": "6f2943e0ba4c6d86eb69a9243224259d6e0f169f474228439cda0579d49d3509"
+    },
+    "template/vehicles/kenney/suv.glb": {
+      "bytes": 207572,
+      "sha256": "9df31f6e89e927a8176fc792aa125f0b19dc1ba29d2025bfef7c4f4d6ab1778a"
+    },
+    "template/vehicles/kenney/tractor.glb": {
+      "bytes": 175960,
+      "sha256": "48b30b3e4bb0adb48378c473dc27ee5ae4d9296ec758c85816f17121a3ce8371"
+    },
+    "template/vehicles/kenney/truck.glb": {
+      "bytes": 176360,
+      "sha256": "5e1bc66c343501dd7d5734b57e672dd949bf95d7abdce680c6508cef99d374f8"
+    },
+    "template/vehicles/kenney/van.glb": {
+      "bytes": 175664,
+      "sha256": "ed4ed56e8e5ed98db050af09ed2062b3b6bb7b93eab1e563cb6774b387b233a1"
+    },
+    "template/voice/timing.json": {
+      "bytes": 775,
+      "sha256": "736f8766102b9ec2f8662641889470e33f5d94acc4169faf7cefaf1e13ce519a"
+    },
+    "template/voice.py": {
+      "bytes": 4547,
+      "sha256": "5384a1338659b51cdaac2071ac50b7debd1c9585c87423a363abb6bef6336a36"
+    },
+    "template/wardrobe.py": {
+      "bytes": 7594,
+      "sha256": "59e0b855e44aee2c3165bc8d4872c0bf4aed4ac42f2a5c82d7bbcf2ef8597e55"
+    },
+    "template/workers.py": {
+      "bytes": 2607,
+      "sha256": "b062899b0e1f38bf569daacd5e094187587909dfc333e15a48a53c767e4b0b4c"
+    },
+    "template/worlds.py": {
+      "bytes": 15811,
+      "sha256": "7af76aac9e77beb231ea413add2e217bdbf0001d9d3add5e55b5e880e3908f4f"
+    },
+    "tests/blender_lab.py": {
+      "bytes": 16904,
+      "sha256": "7a842839e1f912e4843f3dbb55aa62f313a919cb24dc0172392f83ef8b1ceee5"
+    },
+    "tests/features_lab.py": {
+      "bytes": 3307,
+      "sha256": "29d7f481732852aded010755a959b2ee9e67f2e91ea7d0001e4353dfebda3499"
+    },
+    "tests/hero_lab.py": {
+      "bytes": 4912,
+      "sha256": "e8d49936f6d41e9a7cd724457bd3e75ff770f0dfa64de2f1d158d307895d9e72"
+    },
+    "tests/motion_lab.py": {
+      "bytes": 6442,
+      "sha256": "d478edd927de9b89e8f933e681f3209bf64c2b4fe8dfd7770d509c1d34e2f89f"
+    },
+    "tests/natural_lab.py": {
+      "bytes": 6379,
+      "sha256": "9c3bb34624438fd7825cfaef899cd2e93d38f2ebe537179702dedf88fb26b797"
+    },
+    "tests/npc_lab.py": {
+      "bytes": 4689,
+      "sha256": "95d01d61399d3e70e12dd3902386b06fec333ebb03297d61d3bf66f72cc45b42"
+    },
+    "tests/release-checks.json": {
+      "bytes": 21016,
+      "sha256": "0e512df1e82c4d0269af540f472a94d0c2569c79d0808275eca6b1eedabb92f4"
+    },
+    "tests/rig_lab.py": {
+      "bytes": 3999,
+      "sha256": "0bc8b38b215658f90526faa566aec18c81cde400064e84867226673e1d6b07a1"
+    },
+    "tests/story_bank.py": {
+      "bytes": 5424,
+      "sha256": "84ddd33deb556b744620edde7efcf2f725a8cd3f5ffe62225a3e3f54fc9e29c0"
+    },
+    "tests/test_deepu.py": {
+      "bytes": 1488,
+      "sha256": "bdf8e76365da1d174835fc9e59f84b37b0a7aa99e68119ae448f2b515d320d98"
+    },
+    "tests/test_directing.py": {
+      "bytes": 4531,
+      "sha256": "6af7b6205713b671e67d14699ceada4cac2c1b959e3d3ac60241c65970519119"
+    },
+    "tests/test_motion_fx.py": {
+      "bytes": 9805,
+      "sha256": "26fb8e13554016f1c957162788fb7ebe0235e8ec17283b1c5c3374e675643288"
+    },
+    "tests/test_natural.py": {
+      "bytes": 8268,
+      "sha256": "af4183ff55cb1a8a8444aee00aefb4b5753f719ca0616a23539e249a968726c3"
+    },
+    "tests/test_npc.py": {
+      "bytes": 2849,
+      "sha256": "2f14229cfd1eeeb7959775868d97d680d5acae48881f2295d97d5ca27d4a9e87"
+    },
+    "tests/test_studio6.py": {
+      "bytes": 10082,
+      "sha256": "0c7d2d898bbdbbe31d56a785706d0758dc5fc8c91134462c1af93179af27ed2e"
+    },
+    "tests/test_studio61.py": {
+      "bytes": 14159,
+      "sha256": "53c8f0772576414c80ecbf6fe839f11576a71729e2e16d581904d339f35901a4"
+    },
+    "tests/test_studio62.py": {
+      "bytes": 16159,
+      "sha256": "6dfe1b5f7d47502ceaca449783da65ac109b1ece2370fdad995cb08e10c2cae9"
+    },
+    "tools/check_blender.py": {
+      "bytes": 1153,
+      "sha256": "795eb137d5c431fe41f776aba47b90c9315669c89609c34f38c46bb1c836a3df"
+    },
+    "tools/gallery.py": {
+      "bytes": 6001,
+      "sha256": "7682c1a71d9a8b043c5738f1f65286cc2992d0c6d8a489bd30aa0980d58df9b4"
+    },
+    "tools/package_demo.py": {
+      "bytes": 1844,
+      "sha256": "70588cf169ccd540d1abf23f7ef516278527c30ae6e9a113a03408a3ef63e9e1"
+    },
+    "tools/part_refs.py": {
+      "bytes": 2775,
+      "sha256": "90fb68c809dd5342cf5a5ff209afe0fe17978de31695d6eff5d5fdf7c7386c6b"
+    },
+    "tools/phone_gallery.py": {
+      "bytes": 5922,
+      "sha256": "c178c9e7013342ffe551517647a3ebfe1ab1c41a379ad2a98e4806655cb40a10"
+    },
+    "tools/sew.py": {
+      "bytes": 5765,
+      "sha256": "b7fd02aceef9b5c3d7fc5ecdd7b5b157d2131b1bc5663506c3ab251fe9a29f0d"
+    },
+    "tools/verify_release.py": {
+      "bytes": 1756,
+      "sha256": "c3ed54b61dc8cba1ec794a7ffd5dac4e0dfe6465cac29d05d3e7178cafb69db4"
+    },
+    "town-story-examples.md": {
+      "bytes": 5353,
+      "sha256": "582d7e64a84e0ff714c946f201486ca0d1b2dcb2ebe84a2c00213e585b701691"
+    },
+    "town-story.md": {
+      "bytes": 6616,
+      "sha256": "131c2d9af600ce08821962d6c449e8d0ec8ad0c61503d2033b727bfd6ec48372"
+    }
+  }
+}

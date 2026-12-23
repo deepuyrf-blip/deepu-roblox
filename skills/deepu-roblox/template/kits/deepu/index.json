@@ -1,0 +1,197 @@
+{
+  "avatars": {
+    "deepu-teal": {
+      "file": "kits/deepu/deepu-teal.blend",
+      "title": "Lagoon / zip bomber",
+      "sha256": "ff5c7abce365104de1c10c2b0483ab2de889c46edd39177753ac23f06c0089f9"
+    },
+    "deepu-varsity": {
+      "file": "kits/deepu/deepu-varsity.blend",
+      "title": "Cherry / varsity 07",
+      "sha256": "a603baa94c7f2ad7504ac7c2c4085b0a0f7c5f1625cc5e0bd3bb551abf30a996"
+    },
+    "deepu-street": {
+      "file": "kits/deepu/deepu-street.blend",
+      "title": "Mango / pullover",
+      "sha256": "3d217ee59497c9fc3499475614e1434040e7df330bf8eeb47486c889f5b26fd3"
+    },
+    "deepu-racer": {
+      "file": "kits/deepu/deepu-racer.blend",
+      "title": "Velocity / racing suit",
+      "sha256": "d8e659c1574d88af0b0ecacbf8c992e5227ed7b779902f46d6c96456c09ba9c2"
+    },
+    "deepu-royal": {
+      "file": "kits/deepu/deepu-royal.blend",
+      "title": "Jamun / sherwani",
+      "sha256": "948448791c414c3161d80caf6574d8aed564431cddfd71f28ada6f74c6935a13"
+    }
+  },
+  "rig": {
+    "armature": "Deepu.D",
+    "bones": {
+      "body": {
+        "name": "body",
+        "axis": [
+          -90.0000025,
+          -0.0,
+          0.0
+        ]
+      },
+      "head": {
+        "name": "head",
+        "axis": [
+          -90.0000025,
+          -0.0,
+          0.0
+        ]
+      },
+      "right": {
+        "name": "right",
+        "axis": [
+          88.5588189,
+          23.8990471,
+          -24.4897133
+        ]
+      },
+      "elbowR": {
+        "name": "elbowR",
+        "axis": [
+          88.5588053,
+          23.8990436,
+          -24.489715
+        ]
+      },
+      "wristR": {
+        "name": "wristR",
+        "axis": [
+          93.7795765,
+          17.2734852,
+          -16.18511
+        ]
+      },
+      "legR": {
+        "name": "legR",
+        "axis": [
+          90.4270396,
+          8.3408878,
+          -8.2790934
+        ]
+      },
+      "kneeR": {
+        "name": "kneeR",
+        "axis": [
+          87.2605434,
+          7.8849061,
+          -8.2698692
+        ]
+      },
+      "ankleR": {
+        "name": "ankleR",
+        "axis": [
+          144.9818574,
+          0.5457234,
+          -0.1721381
+        ]
+      },
+      "left": {
+        "name": "left",
+        "axis": [
+          88.5588189,
+          -23.8990471,
+          24.4897133
+        ]
+      },
+      "elbowL": {
+        "name": "elbowL",
+        "axis": [
+          88.5588053,
+          -23.8990436,
+          24.489715
+        ]
+      },
+      "wristL": {
+        "name": "wristL",
+        "axis": [
+          93.7795765,
+          -17.2734852,
+          16.18511
+        ]
+      },
+      "legL": {
+        "name": "legL",
+        "axis": [
+          90.4270396,
+          -8.3408878,
+          8.2790934
+        ]
+      },
+      "kneeL": {
+        "name": "kneeL",
+        "axis": [
+          87.2605434,
+          -7.8849061,
+          8.2698692
+        ]
+      },
+      "ankleL": {
+        "name": "ankleL",
+        "axis": [
+          144.9818574,
+          -0.5457234,
+          0.1721381
+        ]
+      }
+    },
+    "grips": {
+      "right": {
+        "at": [
+          -0.010667961090803146,
+          0.3553479015827179,
+          -0.04714098200201988
+        ],
+        "pole": [
+          -0.35,
+          0.24,
+          -1
+        ]
+      },
+      "left": {
+        "at": [
+          0.010667961090803146,
+          0.3553479015827179,
+          -0.04714098200201988
+        ],
+        "pole": [
+          0.35,
+          0.24,
+          -1
+        ]
+      }
+    },
+    "morphs": {
+      "mouth": "Open",
+      "blink": "Blink",
+      "brow": "Lift",
+      "lookL": "Look.L",
+      "lookR": "Look.R",
+      "wide": "Wide",
+      "relax": "Relax",
+      "worry": "Worry",
+      "furrow": "Furrow",
+      "rest": "Rest",
+      "closed": "Closed",
+      "e": "E",
+      "i": "I",
+      "o": "O",
+      "u": "U",
+      "f": "F",
+      "r": "R",
+      "teeth": "Teeth",
+      "kiss": "Kiss",
+      "frown": "Frown",
+      "smirk": "Smirk",
+      "laugh": "Laugh",
+      "shout": "Shout"
+    }
+  }
+}

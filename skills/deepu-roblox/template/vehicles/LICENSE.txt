@@ -1,0 +1,1 @@
+car.glb: the car from Sketchbook (github.com/swift502/Sketchbook, via manuelhintermayr/sketchbook-rapier), MIT License, Copyright (c) 2020 swift502. Recoloured at load (paint, interior, tyres).

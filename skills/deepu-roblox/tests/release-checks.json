@@ -1,0 +1,971 @@
+{
+  "version": "6.3.0-blender",
+  "scope": "Headless Blender scene builds, saved geometry, animation keys, lens and lighting data. The planner runs use synthetic scripts. No new GPU imagery, voice review or final film.",
+  "blender": "4.5.9 LTS",
+  "unit_tests": 75,
+  "stories": {
+    "scope": "Synthetic multilingual scripts: 20 plots x 10 lead names x 5 setting variants; silent planner and frame rows only.",
+    "distinct_scripts": 1000,
+    "compiled": 1000,
+    "totals": {
+      "lines": 4000,
+      "shots": 4150,
+      "words": 10750,
+      "frames": 288000
+    },
+    "locations": 20,
+    "failed": 0,
+    "examples": [],
+    "needs_direction": {},
+    "distinct_combined": 1000,
+    "distinct": {
+      "hero_look": 5,
+      "lead_role": 10,
+      "cast": 255,
+      "clothes": 53,
+      "hair": 11,
+      "set": 20,
+      "locations": 20,
+      "light": 3,
+      "palette": 8,
+      "opening": 10,
+      "sequence": 970,
+      "acting": 721,
+      "blocking": 325,
+      "weather": 1,
+      "dressing": 4,
+      "crowd": 7
+    },
+    "adjacent_repeated_openings": 0
+  },
+  "motion_totals": {
+    "cases": 39,
+    "frames": 4137,
+    "contacts": 64
+  },
+  "lead_checks": {
+    "seat-deepu-teal": {
+      "frames": 123,
+      "contacts": 0,
+      "worst_error_mm": 0,
+      "seat_gap_mm": 1.269
+    },
+    "seat-deepu-varsity": {
+      "frames": 123,
+      "contacts": 0,
+      "worst_error_mm": 0,
+      "seat_gap_mm": 1.269
+    },
+    "seat-deepu-street": {
+      "frames": 123,
+      "contacts": 0,
+      "worst_error_mm": 0,
+      "seat_gap_mm": 1.048
+    },
+    "seat-deepu-racer": {
+      "frames": 123,
+      "contacts": 0,
+      "worst_error_mm": 0,
+      "seat_gap_mm": 1.269
+    },
+    "seat-deepu-royal": {
+      "frames": 123,
+      "contacts": 0,
+      "worst_error_mm": 0,
+      "seat_gap_mm": 0.447
+    },
+    "applause-deepu-teal": {
+      "frames": 67,
+      "contacts": 3,
+      "worst_error_mm": 0.0006332993828383376,
+      "hits": [
+        19,
+        35,
+        50
+      ],
+      "clap_mm": [
+        -0.0005,
+        -0.0006,
+        -0.0005
+      ],
+      "reopen_mm": 506.0
+    },
+    "applause-deepu-varsity": {
+      "frames": 67,
+      "contacts": 3,
+      "worst_error_mm": 0.0006332993828383376,
+      "hits": [
+        19,
+        35,
+        50
+      ],
+      "clap_mm": [
+        -0.0005,
+        -0.0006,
+        -0.0005
+      ],
+      "reopen_mm": 506.0
+    },
+    "applause-deepu-street": {
+      "frames": 67,
+      "contacts": 3,
+      "worst_error_mm": 0.0006332993828383376,
+      "hits": [
+        19,
+        35,
+        50
+      ],
+      "clap_mm": [
+        -0.0005,
+        -0.0006,
+        -0.0005
+      ],
+      "reopen_mm": 506.0
+    },
+    "applause-deepu-racer": {
+      "frames": 67,
+      "contacts": 3,
+      "worst_error_mm": 0.0006332993828383376,
+      "hits": [
+        19,
+        35,
+        50
+      ],
+      "clap_mm": [
+        -0.0005,
+        -0.0006,
+        -0.0005
+      ],
+      "reopen_mm": 506.0
+    },
+    "applause-deepu-royal": {
+      "frames": 67,
+      "contacts": 3,
+      "worst_error_mm": 0.0006332993828383376,
+      "hits": [
+        19,
+        35,
+        50
+      ],
+      "clap_mm": [
+        -0.0005,
+        -0.0006,
+        -0.0005
+      ],
+      "reopen_mm": 506.0
+    },
+    "transfer-deepu-teal": {
+      "frames": 134,
+      "contacts": 3,
+      "worst_error_mm": 0.00016049041769309352
+    },
+    "relay-deepu-street": {
+      "frames": 81,
+      "contacts": 2,
+      "worst_error_mm": 0.00013328003749250113
+    },
+    "journey-deepu-racer": {
+      "frames": 237,
+      "contacts": 4,
+      "worst_error_mm": 0.00013328003749250113
+    },
+    "greeting-deepu-royal": {
+      "frames": 78,
+      "contacts": 2,
+      "worst_error_mm": 0.00015269146510898468
+    }
+  },
+  "npc_checks": {
+    "transfer": {
+      "frames": 134,
+      "extras": 3,
+      "contacts": 3,
+      "max_error_m": 1.228781230931777e-07
+    },
+    "seat": {
+      "frames": 123,
+      "extras": 2,
+      "contacts": 0,
+      "max_error_m": 0.0
+    },
+    "paths": {
+      "frames": 134,
+      "extras": 10,
+      "contacts": 0,
+      "max_error_m": 0.0
+    },
+    "traffic": {
+      "frames": 75,
+      "extras": 16,
+      "contacts": 0,
+      "max_error_m": 0.0
+    },
+    "door": {
+      "frames": 78,
+      "extras": 3,
+      "contacts": 1,
+      "max_error_m": 2.384185791015625e-07
+    },
+    "greeting": {
+      "frames": 78,
+      "extras": 8,
+      "contacts": 2,
+      "max_error_m": 1.341104507446289e-07
+    },
+    "cups": {
+      "frames": 101,
+      "extras": 0,
+      "contacts": 2,
+      "max_error_m": 2.5636927089222153e-07
+    },
+    "mystery": {
+      "frames": 100,
+      "extras": 0,
+      "contacts": 1,
+      "max_error_m": 0.0
+    },
+    "snack": {
+      "frames": 98,
+      "extras": 4,
+      "contacts": 1,
+      "max_error_m": 1.7881393432617188e-07
+    },
+    "relay": {
+      "frames": 81,
+      "extras": 12,
+      "contacts": 2,
+      "max_error_m": 1.3328003749250113e-07
+    },
+    "applause": {
+      "frames": 67,
+      "extras": 3,
+      "contacts": 3,
+      "max_error_m": 2.384185791015625e-07
+    },
+    "journey": {
+      "frames": 237,
+      "extras": 0,
+      "contacts": 4,
+      "max_error_m": 6.664001874625056e-08
+    },
+    "mixed": {
+      "frames": 45,
+      "extras": 8,
+      "contacts": 0,
+      "max_error_m": 0.0
+    }
+  },
+  "study_checks": {
+    "transfer": {
+      "frames": 134,
+      "objects": 342,
+      "shots": 3,
+      "contacts": 3,
+      "max_error_mm": 0.00012,
+      "review": [],
+      "needs_direction": [],
+      "ownership": [
+        null,
+        [
+          "Dev",
+          "right"
+        ],
+        [
+          "Tara",
+          "left"
+        ]
+      ],
+      "peak_motion_m": 0.06168,
+      "cut_motion_m": 0.00844,
+      "support_penetration_frames": 0,
+      "clearance_after_9_frames_mm": 170.99,
+      "contact_window": [
+        38,
+        89
+      ]
+    },
+    "seat": {
+      "frames": 123,
+      "objects": 793,
+      "shots": 3,
+      "contacts": 0,
+      "max_error_mm": 0,
+      "review": [],
+      "needs_direction": [],
+      "seat_surface": "ShortLeg.L",
+      "seat_gap_mm": 0.78
+    },
+    "paths": {
+      "frames": 134,
+      "objects": 1741,
+      "shots": 2,
+      "contacts": 0,
+      "max_error_mm": 0,
+      "review": [
+        "Line 1: routed around obstacle via 2 waypoints"
+      ],
+      "needs_direction": [],
+      "route": [
+        [
+          -1.75,
+          0.18
+        ],
+        [
+          -2.695,
+          -0.6100000000000001
+        ],
+        [
+          -2.695,
+          -2.4699999999999998
+        ],
+        [
+          -1.75,
+          -3.22
+        ]
+      ]
+    },
+    "traffic": {
+      "frames": 75,
+      "objects": 2204,
+      "shots": 1,
+      "contacts": 0,
+      "max_error_mm": 0,
+      "review": [],
+      "needs_direction": [],
+      "tyre_centres_z": [
+        0.382,
+        0.382,
+        0.382,
+        0.382
+      ]
+    },
+    "door": {
+      "frames": 78,
+      "objects": 263,
+      "shots": 2,
+      "contacts": 1,
+      "max_error_mm": 0.00024,
+      "review": [],
+      "needs_direction": []
+    },
+    "greeting": {
+      "frames": 78,
+      "objects": 625,
+      "shots": 2,
+      "contacts": 2,
+      "max_error_mm": 0.00013,
+      "review": [
+        "Shot 2: boundary jump; apex moved to 59 for takeoff and landing"
+      ],
+      "needs_direction": []
+    },
+    "cups": {
+      "frames": 101,
+      "objects": 155,
+      "shots": 2,
+      "contacts": 2,
+      "max_error_mm": 0.00026,
+      "review": [],
+      "needs_direction": [],
+      "quantity": 2
+    },
+    "mystery": {
+      "frames": 100,
+      "objects": 395,
+      "shots": 2,
+      "contacts": 1,
+      "max_error_mm": 0.0,
+      "review": [],
+      "needs_direction": []
+    },
+    "snack": {
+      "frames": 98,
+      "objects": 350,
+      "shots": 2,
+      "contacts": 1,
+      "max_error_mm": 0.00018,
+      "review": [],
+      "needs_direction": [],
+      "apple_center_to_lips_m": 0.1646
+    },
+    "relay": {
+      "frames": 81,
+      "objects": 774,
+      "shots": 2,
+      "contacts": 2,
+      "max_error_mm": 0.00013,
+      "review": [],
+      "needs_direction": [],
+      "airborne_frames": 43,
+      "flight_end_change_m": 0.078,
+      "watched_sample_count": 44
+    },
+    "applause": {
+      "frames": 67,
+      "objects": 393,
+      "shots": 1,
+      "contacts": 3,
+      "max_error_mm": 0.00024,
+      "review": [],
+      "needs_direction": [],
+      "palms_meet": [
+        19,
+        35,
+        50
+      ],
+      "reopen_mm": 506.0,
+      "max_palm_gap_mm": 0.00025
+    },
+    "journey": {
+      "frames": 237,
+      "objects": 1767,
+      "shots": 6,
+      "contacts": 4,
+      "max_error_mm": 7e-05,
+      "review": [],
+      "needs_direction": [],
+      "transitions": [
+        {
+          "frame": 86,
+          "shot": 3,
+          "key": "parcel",
+          "previous": "set",
+          "place": "hall",
+          "owner": [
+            "Dev",
+            "right"
+          ]
+        },
+        {
+          "frame": 136,
+          "shot": 4,
+          "key": "parcel",
+          "previous": "hall",
+          "place": "set",
+          "owner": [
+            "Tara",
+            "left"
+          ]
+        }
+      ],
+      "frames_with_one_replica": 237,
+      "placed_at": 183
+    }
+  },
+  "world_builds": {
+    "city": 1424,
+    "downtown": 1440,
+    "oldtown": 1334,
+    "market": 1459,
+    "suburb": 1308,
+    "meadow": 281,
+    "plaza": 1303,
+    "forest": 1262,
+    "hills": 281,
+    "beach": 122,
+    "sports": 90,
+    "park": 1164,
+    "campus": 1300,
+    "space": 102,
+    "street": 1179,
+    "living": 66,
+    "classroom": 56,
+    "diner": 79,
+    "library": 629,
+    "bedroom": 48,
+    "kitchen": 91,
+    "hallway": 49,
+    "cafeteria": 79,
+    "bathroom": 117,
+    "office": 330,
+    "school": 190,
+    "studio": 10,
+    "custom": 12
+  },
+  "feet": {
+    "walk": {
+      "frames": 72,
+      "penetration_over_1cm": 0,
+      "peak_sole_error_mm": 8.9e-05,
+      "max_tilt_deg": 0.0,
+      "planted_displacement_mm": 0.000478
+    },
+    "run": {
+      "frames": 30,
+      "penetration_over_1cm": 0,
+      "peak_sole_error_mm": 8.7e-05,
+      "max_tilt_deg": 0.0,
+      "planted_displacement_mm": 0.000246
+    }
+  },
+  "crowd": {
+    "people": 120,
+    "objects": 7304,
+    "samples": [
+      {
+        "frame": 1,
+        "heads_inside_buildings": 0,
+        "airborne": 0
+      },
+      {
+        "frame": 15,
+        "heads_inside_buildings": 0,
+        "airborne": 0
+      },
+      {
+        "frame": 41,
+        "heads_inside_buildings": 0,
+        "airborne": 0
+      },
+      {
+        "frame": 62,
+        "heads_inside_buildings": 0,
+        "airborne": 0
+      },
+      {
+        "frame": 84,
+        "heads_inside_buildings": 0,
+        "airborne": 0
+      },
+      {
+        "frame": 108,
+        "heads_inside_buildings": 0,
+        "airborne": 0
+      },
+      {
+        "frame": 120,
+        "heads_inside_buildings": 0,
+        "airborne": 120
+      },
+      {
+        "frame": 132,
+        "heads_inside_buildings": 0,
+        "airborne": 0
+      },
+      {
+        "frame": 144,
+        "heads_inside_buildings": 0,
+        "airborne": 0
+      }
+    ]
+  },
+  "rig": {
+    "blender": "4.5.9 LTS",
+    "scope": "Reopened generated two-link skinned fixture, both deformed palms, translated set, scaled and rotated actor.",
+    "contacts": 6,
+    "frames": [
+      5,
+      8,
+      13
+    ],
+    "peak_error_mm": 0.00162
+  },
+  "features": {
+    "blender": "4.5.9 LTS",
+    "bones": 15,
+    "skin_vertex_motion_m": 1.0593,
+    "mouth_keys": [
+      0.0,
+      0.67
+    ],
+    "effects": [
+      "burst",
+      "impact",
+      "question",
+      "surprise",
+      "heart",
+      "arrow",
+      "check",
+      "cross",
+      "sparkle",
+      "ring",
+      "count",
+      "idea"
+    ],
+    "mouth_meshes": 10,
+    "scope": "Generated fixture, bone movement, morph weights, effect scale keys and rigged mouth controls."
+  },
+  "example": {
+    "frames": 144,
+    "cameras": 4,
+    "missing_images": [],
+    "packed_images": 27,
+    "objects": 3203,
+    "f41_leftmost_hand_px": 37.8,
+    "minimum_sole_mm": -0.000443,
+    "f41_42_largest_hand_change_cm": 5.1,
+    "pia_blink_frames": [
+      79,
+      80,
+      81
+    ]
+  },
+  "asset_checks": {
+    "preview_pngs": 92,
+    "glbs": 16,
+    "editable_blends": 85,
+    "standalone_parts_reopened": 65,
+    "source_photos": 27,
+    "contextual_crops": 65,
+    "wardrobes": 111,
+    "outfits": 5,
+    "identity": "8b2cc86b2d537ab8223562d5b7fcbc87ac5aa1b96268c3905334deb04908d489",
+    "necklace": "aa5a335c4350ecf4f693c8bc92f9ac842617b95bf8638079aa757de820466c02"
+  },
+  "motion_fx": {
+    "scope": "Blender keys, in-camera projection and visibility flags. No pixel rendering.",
+    "blender": "4.5.9 LTS",
+    "frames": 150,
+    "cameras": 5,
+    "events": 9,
+    "kinds": [
+      "speed_lines",
+      "trail",
+      "dust",
+      "shockwave",
+      "sparks",
+      "punch_zoom",
+      "shake"
+    ],
+    "elements": 39,
+    "packed_images": 7,
+    "frames_with_geometry": 83,
+    "trail_frames": 28,
+    "peak": {
+      "zoom_pct": 6.052,
+      "shake_mm": 26.6017,
+      "speed_lines_px": 212.2588,
+      "dust_height_m": 0.2028,
+      "trail_px": 186.6634
+    },
+    "max_trail_error_mm": 0.0,
+    "max_clap_gap_mm": 0.0008,
+    "max_spark_error_mm": 0.000119
+  },
+  "natural": {
+    "sites": {
+      "clear": {
+        "key_size_m": 2.45,
+        "power_w": 5750.0,
+        "focus_error_mm": [
+          0.00119,
+          0.00072
+        ],
+        "wet": false,
+        "light": "DISK"
+      },
+      "rain": {
+        "key_size_m": 6.468,
+        "power_w": 3910.0,
+        "focus_error_mm": [
+          0.00381,
+          0.00095
+        ],
+        "wet": true,
+        "light": "DISK"
+      },
+      "dusk": {
+        "key_size_m": 3.3,
+        "power_w": 910.0,
+        "focus_error_mm": [],
+        "wet": false,
+        "light": "RECTANGLE"
+      },
+      "night": {
+        "key_size_m": 8.58,
+        "power_w": 538.65,
+        "focus_error_mm": [
+          0.00262,
+          0.00095
+        ],
+        "wet": false,
+        "light": "DISK"
+      }
+    },
+    "frames": 82,
+    "printed_clothing": true,
+    "neutral_master": true,
+    "rigid_import": true,
+    "blender": "4.5.9 LTS"
+  },
+  "examples": {
+    "group-63": {
+      "look": "natural",
+      "revision": "7bb0c2c5893348caa771",
+      "transform": "AgX",
+      "contrast": "AgX - Medium High Contrast",
+      "exposure": -0.18,
+      "shutter": 0.22,
+      "sets": {
+        "square": {
+          "time": "day",
+          "weather": "clear",
+          "sky": [
+            [
+              0.32,
+              0.4,
+              0.55
+            ],
+            [
+              1.19,
+              1.58,
+              2.04
+            ],
+            [
+              0.115,
+              0.45,
+              1.19
+            ],
+            0.22
+          ],
+          "lights": [
+            {
+              "role": "edge",
+              "type": "AREA",
+              "power": 655.0,
+              "position": [
+                2.299999952316284,
+                3.9000000953674316,
+                5.099999904632568
+              ],
+              "color": [
+                1.0,
+                0.9200000166893005,
+                0.7799999713897705
+              ],
+              "shadow": true
+            },
+            {
+              "role": "key",
+              "type": "AREA",
+              "power": 5750.0,
+              "position": [
+                -8.0,
+                -6.5,
+                10.300000190734863
+              ],
+              "color": [
+                1.0,
+                0.9190000295639038,
+                0.7960000038146973
+              ],
+              "shadow": true
+            },
+            {
+              "role": "bounce",
+              "type": "AREA",
+              "power": 124.0,
+              "position": [
+                0.6000000238418579,
+                -4.900000095367432,
+                1.0499999523162842
+              ],
+              "color": [
+                1.0,
+                0.8450000286102295,
+                0.6859999895095825
+              ],
+              "shadow": false
+            },
+            {
+              "role": "background",
+              "type": "AREA",
+              "power": 2040.0,
+              "position": [
+                -3.0,
+                1.399999976158142,
+                11.399999618530273
+              ],
+              "color": [
+                0.8799999952316284,
+                0.9399999976158142,
+                1.0
+              ],
+              "shadow": true
+            },
+            {
+              "role": "fill",
+              "type": "AREA",
+              "power": 380.0,
+              "position": [
+                4.849999904632568,
+                -3.0,
+                4.849999904632568
+              ],
+              "color": [
+                0.6600000262260437,
+                0.8199999928474426,
+                1.0
+              ],
+              "shadow": true
+            }
+          ]
+        }
+      },
+      "cameras": [
+        {
+          "shot": 1,
+          "depth_of_field": false,
+          "fstop": 10.0
+        },
+        {
+          "shot": 2,
+          "depth_of_field": false,
+          "fstop": 10.0
+        },
+        {
+          "shot": 3,
+          "depth_of_field": true,
+          "fstop": 4.5
+        },
+        {
+          "shot": 4,
+          "depth_of_field": false,
+          "fstop": 10.0
+        }
+      ]
+    },
+    "motion-63": {
+      "look": "natural",
+      "revision": "68b5858aeec85324b23d",
+      "transform": "AgX",
+      "contrast": "AgX - Medium High Contrast",
+      "exposure": -0.18,
+      "shutter": 0.22,
+      "sets": {
+        "set": {
+          "time": "day",
+          "weather": "clear",
+          "sky": [
+            [
+              0.32,
+              0.4,
+              0.55
+            ],
+            [
+              1.19,
+              1.58,
+              2.04
+            ],
+            [
+              0.115,
+              0.45,
+              1.19
+            ],
+            0.22
+          ],
+          "lights": [
+            {
+              "role": "edge",
+              "type": "AREA",
+              "power": 655.0,
+              "position": [
+                2.299999952316284,
+                3.9000000953674316,
+                5.099999904632568
+              ],
+              "color": [
+                1.0,
+                0.9200000166893005,
+                0.7799999713897705
+              ],
+              "shadow": true
+            },
+            {
+              "role": "key",
+              "type": "AREA",
+              "power": 5750.0,
+              "position": [
+                -8.0,
+                -6.5,
+                10.300000190734863
+              ],
+              "color": [
+                1.0,
+                0.9190000295639038,
+                0.7960000038146973
+              ],
+              "shadow": true
+            },
+            {
+              "role": "bounce",
+              "type": "AREA",
+              "power": 124.0,
+              "position": [
+                0.6000000238418579,
+                -4.900000095367432,
+                1.0499999523162842
+              ],
+              "color": [
+                1.0,
+                0.8450000286102295,
+                0.6859999895095825
+              ],
+              "shadow": false
+            },
+            {
+              "role": "background",
+              "type": "AREA",
+              "power": 2040.0,
+              "position": [
+                -3.0,
+                1.399999976158142,
+                11.399999618530273
+              ],
+              "color": [
+                0.8799999952316284,
+                0.9399999976158142,
+                1.0
+              ],
+              "shadow": true
+            },
+            {
+              "role": "fill",
+              "type": "AREA",
+              "power": 380.0,
+              "position": [
+                4.849999904632568,
+                -3.0,
+                4.849999904632568
+              ],
+              "color": [
+                0.6600000262260437,
+                0.8199999928474426,
+                1.0
+              ],
+              "shadow": true
+            }
+          ]
+        }
+      },
+      "cameras": [
+        {
+          "shot": 1,
+          "depth_of_field": true,
+          "fstop": 7.1
+        },
+        {
+          "shot": 2,
+          "depth_of_field": true,
+          "fstop": 7.1
+        },
+        {
+          "shot": 3,
+          "depth_of_field": false,
+          "fstop": 10.0
+        },
+        {
+          "shot": 4,
+          "depth_of_field": false,
+          "fstop": 10.0
+        },
+        {
+          "shot": 5,
+          "depth_of_field": false,
+          "fstop": 8.0
+        }
+      ]
+    }
+  },
+  "qa_note": "The original photographs identify models and parts. A fresh GPU preview is required for lighting, final colours, motion blur, focus and picture approval."
+}

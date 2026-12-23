@@ -1,0 +1,895 @@
+{
+  "file": "kits/npc/NPC-Parts.blend",
+  "sha256": "1a427d647580742555aa84bae94778e0d3123e27534e9d88899a911c5ba0b5b6",
+  "parts": {
+    "Hair.01": {
+      "vertices": 22702,
+      "polygons": 21538,
+      "channels": [
+        "Hair",
+        "Locks",
+        "Streak"
+      ],
+      "shapes": []
+    },
+    "Hair.02": {
+      "vertices": 20322,
+      "polygons": 19430,
+      "channels": [
+        "Hair",
+        "Locks"
+      ],
+      "shapes": []
+    },
+    "Hair.03": {
+      "vertices": 34112,
+      "polygons": 32506,
+      "channels": [
+        "Hair",
+        "Locks"
+      ],
+      "shapes": []
+    },
+    "Hair.04": {
+      "vertices": 24156,
+      "polygons": 23162,
+      "channels": [
+        "Hair",
+        "Locks"
+      ],
+      "shapes": []
+    },
+    "Hair.05": {
+      "vertices": 23934,
+      "polygons": 22940,
+      "channels": [
+        "Hair",
+        "Locks"
+      ],
+      "shapes": []
+    },
+    "Hair.06": {
+      "vertices": 30046,
+      "polygons": 29064,
+      "channels": [
+        "Hair",
+        "Locks",
+        "Tie"
+      ],
+      "shapes": []
+    },
+    "Hair.07": {
+      "vertices": 42248,
+      "polygons": 40728,
+      "channels": [
+        "Hair",
+        "Locks"
+      ],
+      "shapes": []
+    },
+    "Hair.08": {
+      "vertices": 48102,
+      "polygons": 46820,
+      "channels": [
+        "Hair",
+        "Locks"
+      ],
+      "shapes": []
+    },
+    "Hair.09": {
+      "vertices": 39432,
+      "polygons": 38036,
+      "channels": [
+        "Hair",
+        "Locks"
+      ],
+      "shapes": []
+    },
+    "Hair.10": {
+      "vertices": 24324,
+      "polygons": 23532,
+      "channels": [
+        "Hair",
+        "Locks",
+        "Tie"
+      ],
+      "shapes": []
+    },
+    "Eyes.01": {
+      "vertices": 5294,
+      "polygons": 4862,
+      "channels": [
+        "Sclera",
+        "Rim",
+        "Iris",
+        "Pupil",
+        "Glint",
+        "Brows"
+      ],
+      "shapes": [
+        "Gaze.L",
+        "Gaze.R",
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Eyes.02": {
+      "vertices": 5294,
+      "polygons": 4862,
+      "channels": [
+        "Sclera",
+        "Rim",
+        "Iris",
+        "Pupil",
+        "Glint",
+        "Brows"
+      ],
+      "shapes": [
+        "Gaze.L",
+        "Gaze.R",
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Eyes.03": {
+      "vertices": 5434,
+      "polygons": 4986,
+      "channels": [
+        "Sclera",
+        "Rim",
+        "Iris",
+        "Pupil",
+        "Glint",
+        "Brows"
+      ],
+      "shapes": [
+        "Gaze.L",
+        "Gaze.R",
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Eyes.04": {
+      "vertices": 5294,
+      "polygons": 4862,
+      "channels": [
+        "Sclera",
+        "Rim",
+        "Iris",
+        "Pupil",
+        "Glint",
+        "Brows"
+      ],
+      "shapes": [
+        "Gaze.L",
+        "Gaze.R",
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Eyes.05": {
+      "vertices": 5294,
+      "polygons": 4862,
+      "channels": [
+        "Sclera",
+        "Rim",
+        "Iris",
+        "Pupil",
+        "Glint",
+        "Brows"
+      ],
+      "shapes": [
+        "Gaze.L",
+        "Gaze.R",
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Eyes.06": {
+      "vertices": 5574,
+      "polygons": 5110,
+      "channels": [
+        "Sclera",
+        "Rim",
+        "Iris",
+        "Pupil",
+        "Glint",
+        "Brows"
+      ],
+      "shapes": [
+        "Gaze.L",
+        "Gaze.R",
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Eyes.07": {
+      "vertices": 1904,
+      "polygons": 1832,
+      "channels": [
+        "Rim",
+        "Brows"
+      ],
+      "shapes": [
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Eyes.08": {
+      "vertices": 5574,
+      "polygons": 5110,
+      "channels": [
+        "Sclera",
+        "Rim",
+        "Iris",
+        "Pupil",
+        "Glint",
+        "Brows"
+      ],
+      "shapes": [
+        "Gaze.L",
+        "Gaze.R",
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Eyes.09": {
+      "vertices": 5434,
+      "polygons": 4986,
+      "channels": [
+        "Sclera",
+        "Rim",
+        "Iris",
+        "Pupil",
+        "Glint",
+        "Brows"
+      ],
+      "shapes": [
+        "Gaze.L",
+        "Gaze.R",
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Eyes.10": {
+      "vertices": 5294,
+      "polygons": 4862,
+      "channels": [
+        "Sclera",
+        "Rim",
+        "Iris",
+        "Pupil",
+        "Glint",
+        "Brows"
+      ],
+      "shapes": [
+        "Gaze.L",
+        "Gaze.R",
+        "Blink",
+        "Wink.R",
+        "Wide",
+        "Lift",
+        "Angry",
+        "Worried"
+      ]
+    },
+    "Nose.01": {
+      "vertices": 928,
+      "polygons": 870,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Nose.02": {
+      "vertices": 928,
+      "polygons": 870,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Nose.03": {
+      "vertices": 1448,
+      "polygons": 1354,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Nose.04": {
+      "vertices": 1448,
+      "polygons": 1354,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Nose.05": {
+      "vertices": 1448,
+      "polygons": 1354,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Nose.06": {
+      "vertices": 1448,
+      "polygons": 1354,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Nose.07": {
+      "vertices": 1448,
+      "polygons": 1354,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Nose.08": {
+      "vertices": 1448,
+      "polygons": 1354,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Nose.09": {
+      "vertices": 1448,
+      "polygons": 1354,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Nose.10": {
+      "vertices": 2216,
+      "polygons": 2042,
+      "channels": [
+        "Skin",
+        "Shadow",
+        "Freckles"
+      ],
+      "shapes": []
+    },
+    "Mouth.01": {
+      "vertices": 765,
+      "polygons": 672,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Mouth.02": {
+      "vertices": 765,
+      "polygons": 672,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Mouth.03": {
+      "vertices": 765,
+      "polygons": 672,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Mouth.04": {
+      "vertices": 765,
+      "polygons": 672,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue",
+        "Shadow"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Mouth.05": {
+      "vertices": 765,
+      "polygons": 672,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Mouth.06": {
+      "vertices": 1413,
+      "polygons": 1244,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue",
+        "Shadow",
+        "Metal"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Mouth.07": {
+      "vertices": 765,
+      "polygons": 672,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue",
+        "Shadow"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Mouth.08": {
+      "vertices": 765,
+      "polygons": 672,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Mouth.09": {
+      "vertices": 765,
+      "polygons": 672,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue",
+        "Shadow"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Mouth.10": {
+      "vertices": 765,
+      "polygons": 672,
+      "channels": [
+        "Lip",
+        "Cavity",
+        "Tooth",
+        "Tongue",
+        "Shadow"
+      ],
+      "shapes": [
+        "Rest",
+        "Closed",
+        "A",
+        "E",
+        "I",
+        "O",
+        "U",
+        "F",
+        "R",
+        "Teeth",
+        "Kiss",
+        "Smile",
+        "Laugh",
+        "Sad",
+        "Fear"
+      ]
+    },
+    "Head": {
+      "vertices": 4080,
+      "polygons": 4002,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Ear.R": {
+      "vertices": 2010,
+      "polygons": 1924,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Ear.L": {
+      "vertices": 2010,
+      "polygons": 1924,
+      "channels": [
+        "Skin",
+        "Shadow"
+      ],
+      "shapes": []
+    },
+    "Neck": {
+      "vertices": 760,
+      "polygons": 722,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Waist": {
+      "vertices": 760,
+      "polygons": 722,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Shoulder": {
+      "vertices": 570,
+      "polygons": 542,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Elbow": {
+      "vertices": 570,
+      "polygons": 542,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Wrist": {
+      "vertices": 570,
+      "polygons": 542,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Knee": {
+      "vertices": 570,
+      "polygons": 542,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "UpperArm": {
+      "vertices": 760,
+      "polygons": 722,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Forearm": {
+      "vertices": 760,
+      "polygons": 722,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Thigh": {
+      "vertices": 760,
+      "polygons": 722,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Shin": {
+      "vertices": 760,
+      "polygons": 722,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Torso": {
+      "vertices": 6808,
+      "polygons": 6612,
+      "channels": [
+        "Shirt",
+        "Seam",
+        "Thread"
+      ],
+      "shapes": []
+    },
+    "Shorts": {
+      "vertices": 3900,
+      "polygons": 3556,
+      "channels": [
+        "Shorts",
+        "Pocket",
+        "Metal",
+        "Thread"
+      ],
+      "shapes": []
+    },
+    "ShortLeg.R": {
+      "vertices": 2310,
+      "polygons": 2118,
+      "channels": [
+        "Shorts",
+        "Pocket",
+        "Thread"
+      ],
+      "shapes": []
+    },
+    "Foot.R": {
+      "vertices": 2428,
+      "polygons": 2290,
+      "channels": [
+        "Shoe",
+        "Sole",
+        "Accent"
+      ],
+      "shapes": []
+    },
+    "ShortLeg.L": {
+      "vertices": 2310,
+      "polygons": 2118,
+      "channels": [
+        "Shorts",
+        "Pocket",
+        "Thread"
+      ],
+      "shapes": []
+    },
+    "Foot.L": {
+      "vertices": 2428,
+      "polygons": 2290,
+      "channels": [
+        "Shoe",
+        "Sole",
+        "Accent"
+      ],
+      "shapes": []
+    },
+    "Hand.Open.R": {
+      "vertices": 13266,
+      "polygons": 13264,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Hand.Fist.R": {
+      "vertices": 13294,
+      "polygons": 13292,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Hand.Point.R": {
+      "vertices": 14132,
+      "polygons": 14132,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Hand.Open.L": {
+      "vertices": 13266,
+      "polygons": 13264,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Hand.Fist.L": {
+      "vertices": 13294,
+      "polygons": 13292,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    },
+    "Hand.Point.L": {
+      "vertices": 14132,
+      "polygons": 14132,
+      "channels": [
+        "Skin"
+      ],
+      "shapes": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "demo": true,
+  "title": "The group photo · silent blocking study",
+  "lang": "hi",
+  "engine": "eevee",
+  "look": "natural",
+  "motion_fx": "auto",
+  "motion_strength": 0.7,
+  "lead": "Kabir",
+  "samples": 24,
+  "seed": 731,
+  "captions": true,
+  "cast": {
+    "Kabir": {"identity":"Deepu", "avatar":"deepu-teal", "at": [-1.02, -0.26], "yaw": 12},
+    "Pia": {"npc":{"hair":6,"eyes":3,"nose":2,"mouth":6,"seed":875}, "at":[1.02,0.14], "yaw":-19, "shirt":"bc3452", "skin":"cf885c", "size":0.94}
+  },
+  "places": {"square": {"set": "plaza", "time": "day", "npcs": 36,"extras":["saffron","pine","orchid","cobalt","mint","ember","sea","fx88mpvt28","s8nt6rr2h4"]}},
+  "beats": [
+    {"line": "Ruko, ruko, ruko!", "place": "square", "who": "Kabir", "listener": "Pia",
+     "shots": [{"on": 1, "hit": 2, "action": "stop", "face": "worried", "reaction": "squint", "speed": 0.9}],
+     "cues": [
+       {"job": "First stop signal; raise one arm", "pose": {"right": 83, "left": 3, "turn": 8}},
+       {"job": "Second accent; the other arm takes over", "pose": {"right": 32, "left": 106, "turn": 17}},
+       {"job": "Both palms out; hold for response", "pose": {"right": 105, "left": 114, "turn": 2}}
+     ]},
+    {"line": "Pia, idhar dekho!", "place": "square", "who": "Kabir", "listener": "Pia",
+     "shots": [{"on": 1, "hit": 3, "action": "point", "camera": "two", "move": "arc-right", "span":7.45, "az":-14, "face": "smirk", "reaction": "worried"}],
+     "cues": [{"job":"Call to Pia", "pose":{"turn":24}}, {"job":"Gaze leads to photo lens","pose":{"gaze":-0.7,"turn":2}}, {"job":"Point forward","pose":{"turn":-13,"gaze":0}}]},
+    {"line": "Kya?", "place": "square", "who": "Pia", "listener": "Kabir",
+     "shots": [{"on": 1, "action": "shock", "face": "surprise", "crowd": false, "speed": 0.55}],
+      "cues": [{"job":"Pia blinks and raises her eyebrows", "blink":true, "brow":0.85, "pose":{"tilt":6,"turn":8,"gaze":-0.5}}]},
+    {"line": "Ab sab koodo!", "place": "square", "who": "Kabir", "listener": "Pia",
+     "shots": [{"on": 1, "hit": 3, "action": "jump", "camera": "wide", "span":8.9, "az":8, "move": "crane-up", "ease":"ramp", "face":"laugh", "reaction":"happy","chorus":["Pia"],"crowd":true,"crowd_jump":true}],
+     "cues": ["Set feet", "Bend, both arms swing", {"job":"Jump apex; the crowd cheers in a ripple","sfx":"snap"}]}
+  ]
+}

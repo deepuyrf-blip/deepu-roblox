@@ -1,0 +1,27 @@
+[
+  {
+    "avatar": "deepu-teal",
+    "visemes": 11,
+    "max_residual_m": 2.2708998105120914e-07
+  },
+  {
+    "avatar": "deepu-varsity",
+    "visemes": 11,
+    "max_residual_m": 2.2708998105120914e-07
+  },
+  {
+    "avatar": "deepu-street",
+    "visemes": 11,
+    "max_residual_m": 2.2708998105120914e-07
+  },
+  {
+    "avatar": "deepu-racer",
+    "visemes": 11,
+    "max_residual_m": 4.76837158203125e-07
+  },
+  {
+    "avatar": "deepu-royal",
+    "visemes": 11,
+    "max_residual_m": 4.76837158203125e-07
+  }
+]

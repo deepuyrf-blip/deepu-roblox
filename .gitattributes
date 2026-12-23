@@ -1,0 +1,15 @@
+# Keep the byte-level release manifest valid on Windows checkouts too.
+* -text
+*.py diff=python
+*.md diff
+*.json diff
+*.blend binary
+*.glb binary
+*.bin binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.hdr binary
+*.ttf binary
+*.wav binary
+*.mp3 binary

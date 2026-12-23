@@ -1,0 +1,1 @@
+Deepu aur Ira ek hi gali mein hain. Din mein Ira Deepu ko dekhti hai. Baarish shuru hoti hai aur camera ka focus Ira se Deepu par jata hai. Raat mein usi jagah halki dhund hai. Ira ki orchid shirt aur uske baal har shot mein same rakho. Silent Blender study banao, abhi render mat karna.

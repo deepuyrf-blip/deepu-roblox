@@ -1,0 +1,782 @@
+{
+  "Hair.01": {
+    "source": "PNG/F01.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.01.png",
+    "mesh": "Parts/Hair.01.blend"
+  },
+  "Hair.02": {
+    "source": "PNG/F02.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.02.png",
+    "mesh": "Parts/Hair.02.blend"
+  },
+  "Hair.03": {
+    "source": "PNG/F03.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.03.png",
+    "mesh": "Parts/Hair.03.blend"
+  },
+  "Hair.04": {
+    "source": "PNG/F04.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.04.png",
+    "mesh": "Parts/Hair.04.blend"
+  },
+  "Hair.05": {
+    "source": "PNG/F05.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.05.png",
+    "mesh": "Parts/Hair.05.blend"
+  },
+  "Hair.06": {
+    "source": "PNG/F06.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.06.png",
+    "mesh": "Parts/Hair.06.blend"
+  },
+  "Hair.07": {
+    "source": "PNG/F07.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.07.png",
+    "mesh": "Parts/Hair.07.blend"
+  },
+  "Hair.08": {
+    "source": "PNG/F08.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.08.png",
+    "mesh": "Parts/Hair.08.blend"
+  },
+  "Hair.09": {
+    "source": "PNG/F09.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.09.png",
+    "mesh": "Parts/Hair.09.blend"
+  },
+  "Hair.10": {
+    "source": "PNG/F10.png",
+    "crop_pixels": [
+      0,
+      0,
+      1080,
+      1080
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hair.10.png",
+    "mesh": "Parts/Hair.10.blend"
+  },
+  "Eyes.01": {
+    "source": "PNG/F01.png",
+    "crop_pixels": [
+      236,
+      403,
+      787,
+      641
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.01.png",
+    "mesh": "Parts/Eyes.01.blend"
+  },
+  "Eyes.02": {
+    "source": "PNG/F02.png",
+    "crop_pixels": [
+      311,
+      403,
+      862,
+      641
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.02.png",
+    "mesh": "Parts/Eyes.02.blend"
+  },
+  "Eyes.03": {
+    "source": "PNG/F03.png",
+    "crop_pixels": [
+      239,
+      400,
+      790,
+      637
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.03.png",
+    "mesh": "Parts/Eyes.03.blend"
+  },
+  "Eyes.04": {
+    "source": "PNG/F04.png",
+    "crop_pixels": [
+      304,
+      407,
+      855,
+      644
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.04.png",
+    "mesh": "Parts/Eyes.04.blend"
+  },
+  "Eyes.05": {
+    "source": "PNG/F05.png",
+    "crop_pixels": [
+      236,
+      410,
+      787,
+      648
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.05.png",
+    "mesh": "Parts/Eyes.05.blend"
+  },
+  "Eyes.06": {
+    "source": "PNG/F06.png",
+    "crop_pixels": [
+      470,
+      407,
+      1021,
+      644
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.06.png",
+    "mesh": "Parts/Eyes.06.blend"
+  },
+  "Eyes.07": {
+    "source": "PNG/F07.png",
+    "crop_pixels": [
+      239,
+      364,
+      790,
+      601
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.07.png",
+    "mesh": "Parts/Eyes.07.blend"
+  },
+  "Eyes.08": {
+    "source": "PNG/F08.png",
+    "crop_pixels": [
+      308,
+      400,
+      859,
+      637
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.08.png",
+    "mesh": "Parts/Eyes.08.blend"
+  },
+  "Eyes.09": {
+    "source": "PNG/F09.png",
+    "crop_pixels": [
+      239,
+      396,
+      790,
+      634
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.09.png",
+    "mesh": "Parts/Eyes.09.blend"
+  },
+  "Eyes.10": {
+    "source": "PNG/F10.png",
+    "crop_pixels": [
+      272,
+      403,
+      823,
+      641
+    ],
+    "mirrored": false,
+    "preview": "Parts/Eyes.10.png",
+    "mesh": "Parts/Eyes.10.blend"
+  },
+  "Nose.01": {
+    "source": "PNG/F01.png",
+    "crop_pixels": [
+      423,
+      558,
+      614,
+      695
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.01.png",
+    "mesh": "Parts/Nose.01.blend"
+  },
+  "Nose.02": {
+    "source": "PNG/F02.png",
+    "crop_pixels": [
+      491,
+      580,
+      682,
+      716
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.02.png",
+    "mesh": "Parts/Nose.02.blend"
+  },
+  "Nose.03": {
+    "source": "PNG/F03.png",
+    "crop_pixels": [
+      416,
+      565,
+      607,
+      702
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.03.png",
+    "mesh": "Parts/Nose.03.blend"
+  },
+  "Nose.04": {
+    "source": "PNG/F04.png",
+    "crop_pixels": [
+      491,
+      569,
+      682,
+      706
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.04.png",
+    "mesh": "Parts/Nose.04.blend"
+  },
+  "Nose.05": {
+    "source": "PNG/F05.png",
+    "crop_pixels": [
+      416,
+      572,
+      607,
+      709
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.05.png",
+    "mesh": "Parts/Nose.05.blend"
+  },
+  "Nose.06": {
+    "source": "PNG/F06.png",
+    "crop_pixels": [
+      653,
+      558,
+      844,
+      695
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.06.png",
+    "mesh": "Parts/Nose.06.blend"
+  },
+  "Nose.07": {
+    "source": "PNG/F07.png",
+    "crop_pixels": [
+      412,
+      533,
+      603,
+      670
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.07.png",
+    "mesh": "Parts/Nose.07.blend"
+  },
+  "Nose.08": {
+    "source": "PNG/F08.png",
+    "crop_pixels": [
+      488,
+      572,
+      679,
+      709
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.08.png",
+    "mesh": "Parts/Nose.08.blend"
+  },
+  "Nose.09": {
+    "source": "PNG/F09.png",
+    "crop_pixels": [
+      423,
+      554,
+      614,
+      691
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.09.png",
+    "mesh": "Parts/Nose.09.blend"
+  },
+  "Nose.10": {
+    "source": "PNG/F10.png",
+    "crop_pixels": [
+      455,
+      572,
+      646,
+      709
+    ],
+    "mirrored": false,
+    "preview": "Parts/Nose.10.png",
+    "mesh": "Parts/Nose.10.blend"
+  },
+  "Mouth.01": {
+    "source": "PNG/F01.png",
+    "crop_pixels": [
+      349,
+      634,
+      680,
+      799
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.01.png",
+    "mesh": "Parts/Mouth.01.blend"
+  },
+  "Mouth.02": {
+    "source": "PNG/F02.png",
+    "crop_pixels": [
+      418,
+      652,
+      749,
+      817
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.02.png",
+    "mesh": "Parts/Mouth.02.blend"
+  },
+  "Mouth.03": {
+    "source": "PNG/F03.png",
+    "crop_pixels": [
+      342,
+      641,
+      673,
+      806
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.03.png",
+    "mesh": "Parts/Mouth.03.blend"
+  },
+  "Mouth.04": {
+    "source": "PNG/F04.png",
+    "crop_pixels": [
+      425,
+      666,
+      756,
+      832
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.04.png",
+    "mesh": "Parts/Mouth.04.blend"
+  },
+  "Mouth.05": {
+    "source": "PNG/F05.png",
+    "crop_pixels": [
+      342,
+      652,
+      673,
+      817
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.05.png",
+    "mesh": "Parts/Mouth.05.blend"
+  },
+  "Mouth.06": {
+    "source": "PNG/F06.png",
+    "crop_pixels": [
+      576,
+      623,
+      907,
+      788
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.06.png",
+    "mesh": "Parts/Mouth.06.blend"
+  },
+  "Mouth.07": {
+    "source": "PNG/F07.png",
+    "crop_pixels": [
+      335,
+      616,
+      666,
+      781
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.07.png",
+    "mesh": "Parts/Mouth.07.blend"
+  },
+  "Mouth.08": {
+    "source": "PNG/F08.png",
+    "crop_pixels": [
+      425,
+      652,
+      756,
+      817
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.08.png",
+    "mesh": "Parts/Mouth.08.blend"
+  },
+  "Mouth.09": {
+    "source": "PNG/F09.png",
+    "crop_pixels": [
+      364,
+      648,
+      695,
+      814
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.09.png",
+    "mesh": "Parts/Mouth.09.blend"
+  },
+  "Mouth.10": {
+    "source": "PNG/F10.png",
+    "crop_pixels": [
+      385,
+      662,
+      716,
+      828
+    ],
+    "mirrored": false,
+    "preview": "Parts/Mouth.10.png",
+    "mesh": "Parts/Mouth.10.blend"
+  },
+  "Head": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      259,
+      138,
+      778,
+      657
+    ],
+    "mirrored": false,
+    "preview": "Parts/Head.png",
+    "mesh": "Parts/Head.blend"
+  },
+  "Ear.R": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      278,
+      349,
+      414,
+      485
+    ],
+    "mirrored": false,
+    "preview": "Parts/Ear.R.png",
+    "mesh": "Parts/Ear.R.blend"
+  },
+  "Ear.L": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      660,
+      325,
+      796,
+      461
+    ],
+    "mirrored": false,
+    "preview": "Parts/Ear.L.png",
+    "mesh": "Parts/Ear.L.blend"
+  },
+  "Neck": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      419,
+      445,
+      648,
+      674
+    ],
+    "mirrored": false,
+    "preview": "Parts/Neck.png",
+    "mesh": "Parts/Neck.blend"
+  },
+  "Waist": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      383,
+      835,
+      684,
+      1135
+    ],
+    "mirrored": false,
+    "preview": "Parts/Waist.png",
+    "mesh": "Parts/Waist.blend"
+  },
+  "Shoulder": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      139,
+      504,
+      366,
+      731
+    ],
+    "mirrored": false,
+    "preview": "Parts/Shoulder.png",
+    "mesh": "Parts/Shoulder.blend"
+  },
+  "Elbow": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      126,
+      720,
+      323,
+      917
+    ],
+    "mirrored": false,
+    "preview": "Parts/Elbow.png",
+    "mesh": "Parts/Elbow.blend"
+  },
+  "Wrist": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      103,
+      876,
+      291,
+      1064
+    ],
+    "mirrored": false,
+    "preview": "Parts/Wrist.png",
+    "mesh": "Parts/Wrist.blend"
+  },
+  "Knee": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      300,
+      1091,
+      546,
+      1337
+    ],
+    "mirrored": false,
+    "preview": "Parts/Knee.png",
+    "mesh": "Parts/Knee.blend"
+  },
+  "UpperArm": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      111,
+      580,
+      368,
+      837
+    ],
+    "mirrored": false,
+    "preview": "Parts/UpperArm.png",
+    "mesh": "Parts/UpperArm.blend"
+  },
+  "Forearm": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      105,
+      787,
+      314,
+      997
+    ],
+    "mirrored": false,
+    "preview": "Parts/Forearm.png",
+    "mesh": "Parts/Forearm.blend"
+  },
+  "Thigh": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      282,
+      1014,
+      565,
+      1297
+    ],
+    "mirrored": false,
+    "preview": "Parts/Thigh.png",
+    "mesh": "Parts/Thigh.blend"
+  },
+  "Shin": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      305,
+      1169,
+      546,
+      1410
+    ],
+    "mirrored": false,
+    "preview": "Parts/Shin.png",
+    "mesh": "Parts/Shin.blend"
+  },
+  "Torso": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      279,
+      518,
+      793,
+      1032
+    ],
+    "mirrored": false,
+    "preview": "Parts/Torso.png",
+    "mesh": "Parts/Torso.blend"
+  },
+  "Shorts": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      300,
+      801,
+      780,
+      1281
+    ],
+    "mirrored": false,
+    "preview": "Parts/Shorts.png",
+    "mesh": "Parts/Shorts.blend"
+  },
+  "ShortLeg.R": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      273,
+      964,
+      548,
+      1239
+    ],
+    "mirrored": false,
+    "preview": "Parts/ShortLeg.R.png",
+    "mesh": "Parts/ShortLeg.R.blend"
+  },
+  "Foot.R": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      254,
+      1260,
+      550,
+      1556
+    ],
+    "mirrored": false,
+    "preview": "Parts/Foot.R.png",
+    "mesh": "Parts/Foot.R.blend"
+  },
+  "ShortLeg.L": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      513,
+      964,
+      787,
+      1239
+    ],
+    "mirrored": false,
+    "preview": "Parts/ShortLeg.L.png",
+    "mesh": "Parts/ShortLeg.L.blend"
+  },
+  "Foot.L": {
+    "source": "PNG/N01.png",
+    "crop_pixels": [
+      509,
+      1260,
+      805,
+      1556
+    ],
+    "mirrored": false,
+    "preview": "Parts/Foot.L.png",
+    "mesh": "Parts/Foot.L.blend"
+  },
+  "Hand.Open.R": {
+    "source": "PNG/palms.png",
+    "crop_pixels": [
+      46,
+      22,
+      802,
+      778
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hand.Open.R.png",
+    "mesh": "Parts/Hand.Open.R.blend"
+  },
+  "Hand.Fist.R": {
+    "source": "PNG/palms.png",
+    "crop_pixels": [
+      854,
+      22,
+      1610,
+      778
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hand.Fist.R.png",
+    "mesh": "Parts/Hand.Fist.R.blend"
+  },
+  "Hand.Point.R": {
+    "source": "PNG/palms.png",
+    "crop_pixels": [
+      1638,
+      22,
+      2394,
+      778
+    ],
+    "mirrored": false,
+    "preview": "Parts/Hand.Point.R.png",
+    "mesh": "Parts/Hand.Point.R.blend"
+  },
+  "Hand.Open.L": {
+    "source": "PNG/palms.png",
+    "crop_pixels": [
+      46,
+      22,
+      802,
+      778
+    ],
+    "mirrored": true,
+    "preview": "Parts/Hand.Open.L.png",
+    "mesh": "Parts/Hand.Open.L.blend"
+  },
+  "Hand.Fist.L": {
+    "source": "PNG/palms.png",
+    "crop_pixels": [
+      854,
+      22,
+      1610,
+      778
+    ],
+    "mirrored": true,
+    "preview": "Parts/Hand.Fist.L.png",
+    "mesh": "Parts/Hand.Fist.L.blend"
+  },
+  "Hand.Point.L": {
+    "source": "PNG/palms.png",
+    "crop_pixels": [
+      1638,
+      22,
+      2394,
+      778
+    ],
+    "mirrored": true,
+    "preview": "Parts/Hand.Point.L.png",
+    "mesh": "Parts/Hand.Point.L.blend"
+  }
+}

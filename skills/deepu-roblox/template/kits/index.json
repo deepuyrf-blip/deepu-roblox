@@ -1,0 +1,3062 @@
+{
+ "kk-armchair": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/armchair.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.296,
+   "y": 0.881,
+   "z": 1.152
+  },
+  "title": "armchair"
+ },
+ "kk-armchair_pillows": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/armchair_pillows.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.296,
+   "y": 0.881,
+   "z": 1.152
+  },
+  "title": "armchair pillows"
+ },
+ "kk-bed_double_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/bed_double_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.232,
+   "y": 0.72,
+   "z": 2.16
+  },
+  "title": "bed double A"
+ },
+ "kk-bed_double_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/bed_double_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.232,
+   "y": 0.72,
+   "z": 2.16
+  },
+  "title": "bed double B"
+ },
+ "kk-bed_single_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/bed_single_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.152,
+   "y": 0.72,
+   "z": 2.16
+  },
+  "title": "bed single A"
+ },
+ "kk-bed_single_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/bed_single_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.152,
+   "y": 0.72,
+   "z": 2.16
+  },
+  "title": "bed single B"
+ },
+ "kk-book_set": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/book_set.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.562,
+   "y": 0.36,
+   "z": 0.263
+  },
+  "title": "book set"
+ },
+ "kk-book_single": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/book_single.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.187,
+   "y": 0.36,
+   "z": 0.263
+  },
+  "title": "book single"
+ },
+ "kk-bowl": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/bowl.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.684,
+   "y": 0.216,
+   "z": 0.684
+  },
+  "title": "bowl"
+ },
+ "kk-bowl_dirty": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/bowl_dirty.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.684,
+   "y": 0.216,
+   "z": 0.684
+  },
+  "title": "bowl dirty"
+ },
+ "kk-bowl_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/bowl_small.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.216,
+   "z": 0.54
+  },
+  "title": "bowl small"
+ },
+ "kk-cabinet_medium": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/cabinet_medium.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.72,
+   "z": 0.721
+  },
+  "title": "cabinet medium"
+ },
+ "kk-cabinet_medium_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/cabinet_medium_decorated.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.47,
+   "y": 1.315,
+   "z": 0.721
+  },
+  "title": "cabinet medium decorated"
+ },
+ "kk-cabinet_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/cabinet_small.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.72,
+   "z": 0.721
+  },
+  "title": "cabinet small"
+ },
+ "kk-cabinet_small_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/cabinet_small_decorated.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.754,
+   "y": 1.165,
+   "z": 0.795
+  },
+  "title": "cabinet small decorated"
+ },
+ "kk-cactus_medium_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/cactus_medium_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.634,
+   "y": 0.596,
+   "z": 0.603
+  },
+  "title": "cactus medium A"
+ },
+ "kk-cactus_medium_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/cactus_medium_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.634,
+   "y": 0.596,
+   "z": 0.603
+  },
+  "title": "cactus medium B"
+ },
+ "kk-cactus_small_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/cactus_small_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.397,
+   "z": 0.36
+  },
+  "title": "cactus small A"
+ },
+ "kk-cactus_small_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/cactus_small_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.397,
+   "z": 0.36
+  },
+  "title": "cactus small B"
+ },
+ "kk-chair_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/chair_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.906,
+   "z": 0.608
+  },
+  "title": "chair A"
+ },
+ "kk-chair_A_wood": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/chair_A_wood.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.906,
+   "z": 0.608
+  },
+  "title": "chair A wood"
+ },
+ "kk-chair_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/chair_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.906,
+   "z": 0.608
+  },
+  "title": "chair B"
+ },
+ "kk-chair_B_wood": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/chair_B_wood.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.906,
+   "z": 0.608
+  },
+  "title": "chair B wood"
+ },
+ "kk-chair_C": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/chair_C.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.866,
+   "z": 0.674
+  },
+  "title": "chair C"
+ },
+ "kk-chair_stool": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/chair_stool.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.36,
+   "z": 0.54
+  },
+  "title": "chair stool"
+ },
+ "kk-chair_stool_wood": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/chair_stool_wood.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.36,
+   "z": 0.54
+  },
+  "title": "chair stool wood"
+ },
+ "kk-couch": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/couch.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.881,
+   "z": 1.152
+  },
+  "title": "couch"
+ },
+ "kk-couch_pillows": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/couch_pillows.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.881,
+   "z": 1.152
+  },
+  "title": "couch pillows"
+ },
+ "kk-crate": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.576,
+   "z": 1.44
+  },
+  "title": "crate"
+ },
+ "kk-crate_buns": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_buns.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.578,
+   "z": 1.44
+  },
+  "title": "crate buns"
+ },
+ "kk-crate_carrots": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_carrots.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.679,
+   "z": 1.44
+  },
+  "title": "crate carrots"
+ },
+ "kk-crate_cheese": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_cheese.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.681,
+   "z": 1.44
+  },
+  "title": "crate cheese"
+ },
+ "kk-crate_ham": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_ham.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.643,
+   "z": 1.44
+  },
+  "title": "crate ham"
+ },
+ "kk-crate_lettuce": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_lettuce.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.719,
+   "z": 1.44
+  },
+  "title": "crate lettuce"
+ },
+ "kk-crate_lid": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_lid.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.144,
+   "z": 1.44
+  },
+  "title": "crate lid"
+ },
+ "kk-crate_onions": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_onions.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.665,
+   "z": 1.44
+  },
+  "title": "crate onions"
+ },
+ "kk-crate_potatoes": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_potatoes.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.695,
+   "z": 1.44
+  },
+  "title": "crate potatoes"
+ },
+ "kk-crate_steak": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_steak.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.631,
+   "z": 1.44
+  },
+  "title": "crate steak"
+ },
+ "kk-crate_tomatoes": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/crate_tomatoes.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.665,
+   "z": 1.44
+  },
+  "title": "crate tomatoes"
+ },
+ "kk-cuttingboard": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/cuttingboard.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.08,
+   "y": 0.108,
+   "z": 0.72
+  },
+  "title": "cuttingboard"
+ },
+ "kk-dishrack": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/dishrack.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.864,
+   "y": 0.432,
+   "z": 0.864
+  },
+  "title": "dishrack"
+ },
+ "kk-dishrack_plates": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/dishrack_plates.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.864,
+   "y": 0.789,
+   "z": 0.864
+  },
+  "title": "dishrack plates"
+ },
+ "kk-door_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/door_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.152,
+   "y": 2.016,
+   "z": 0.555
+  },
+  "title": "door A"
+ },
+ "kk-door_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/door_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.152,
+   "y": 2.016,
+   "z": 0.555
+  },
+  "title": "door B"
+ },
+ "kk-extractorhood": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/extractorhood.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.44,
+   "z": 1.158
+  },
+  "title": "extractorhood"
+ },
+ "kk-floor_kitchen": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/floor_kitchen.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.88,
+   "y": 0.36,
+   "z": 2.88
+  },
+  "title": "floor kitchen"
+ },
+ "kk-floor_kitchen_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/floor_kitchen_small.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.36,
+   "z": 1.44
+  },
+  "title": "floor kitchen small"
+ },
+ "kk-food_burger": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_burger.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.684,
+   "y": 0.617,
+   "z": 0.684
+  },
+  "title": "food burger"
+ },
+ "kk-food_dinner": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_dinner.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.747,
+   "y": 0.654,
+   "z": 0.684
+  },
+  "title": "food dinner"
+ },
+ "kk-food_ingredient_bun": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_bun.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.504,
+   "y": 0.365,
+   "z": 0.504
+  },
+  "title": "food ingredient bun"
+ },
+ "kk-food_ingredient_bun_bottom": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_bun_bottom.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.5,
+   "y": 0.144,
+   "z": 0.5
+  },
+  "title": "food ingredient bun bottom"
+ },
+ "kk-food_ingredient_bun_top": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_bun_top.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.504,
+   "y": 0.221,
+   "z": 0.504
+  },
+  "title": "food ingredient bun top"
+ },
+ "kk-food_ingredient_burger_cooked": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_burger_cooked.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.504,
+   "y": 0.144,
+   "z": 0.504
+  },
+  "title": "food ingredient burger cooked"
+ },
+ "kk-food_ingredient_burger_trash": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_burger_trash.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.504,
+   "y": 0.144,
+   "z": 0.504
+  },
+  "title": "food ingredient burger trash"
+ },
+ "kk-food_ingredient_burger_uncooked": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_burger_uncooked.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.504,
+   "y": 0.144,
+   "z": 0.504
+  },
+  "title": "food ingredient burger uncooked"
+ },
+ "kk-food_ingredient_carrot": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_carrot.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.403,
+   "y": 0.914,
+   "z": 0.398
+  },
+  "title": "food ingredient carrot"
+ },
+ "kk-food_ingredient_carrot_chopped": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_carrot_chopped.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.959,
+   "y": 0.402,
+   "z": 0.408
+  },
+  "title": "food ingredient carrot chopped"
+ },
+ "kk-food_ingredient_carrot_pieces": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_carrot_pieces.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.391,
+   "y": 0.232,
+   "z": 0.518
+  },
+  "title": "food ingredient carrot pieces"
+ },
+ "kk-food_ingredient_cheese": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_cheese.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.703,
+   "y": 0.36,
+   "z": 0.52
+  },
+  "title": "food ingredient cheese"
+ },
+ "kk-food_ingredient_cheese_chopped": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_cheese_chopped.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.735,
+   "y": 0.36,
+   "z": 0.52
+  },
+  "title": "food ingredient cheese chopped"
+ },
+ "kk-food_ingredient_cheese_slice": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_cheese_slice.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.594,
+   "y": 0.076,
+   "z": 0.594
+  },
+  "title": "food ingredient cheese slice"
+ },
+ "kk-food_ingredient_ham": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_ham.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.002,
+   "y": 0.598,
+   "z": 0.598
+  },
+  "title": "food ingredient ham"
+ },
+ "kk-food_ingredient_ham_cooked": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_ham_cooked.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.002,
+   "y": 0.598,
+   "z": 0.598
+  },
+  "title": "food ingredient ham cooked"
+ },
+ "kk-food_ingredient_ham_trash": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_ham_trash.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.002,
+   "y": 0.598,
+   "z": 0.598
+  },
+  "title": "food ingredient ham trash"
+ },
+ "kk-food_ingredient_lettuce": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_lettuce.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.795,
+   "y": 0.591,
+   "z": 0.816
+  },
+  "title": "food ingredient lettuce"
+ },
+ "kk-food_ingredient_lettuce_chopped": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_lettuce_chopped.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.295,
+   "y": 0.582,
+   "z": 0.872
+  },
+  "title": "food ingredient lettuce chopped"
+ },
+ "kk-food_ingredient_lettuce_slice": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_lettuce_slice.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.581,
+   "y": 0.063,
+   "z": 0.581
+  },
+  "title": "food ingredient lettuce slice"
+ },
+ "kk-food_ingredient_onion": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_onion.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.621,
+   "z": 0.54
+  },
+  "title": "food ingredient onion"
+ },
+ "kk-food_ingredient_onion_chopped": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_onion_chopped.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.882,
+   "y": 0.54,
+   "z": 0.54
+  },
+  "title": "food ingredient onion chopped"
+ },
+ "kk-food_ingredient_onion_rings": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_onion_rings.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.559,
+   "y": 0.077,
+   "z": 0.525
+  },
+  "title": "food ingredient onion rings"
+ },
+ "kk-food_ingredient_potato": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_potato.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.432,
+   "y": 0.562,
+   "z": 0.49
+  },
+  "title": "food ingredient potato"
+ },
+ "kk-food_ingredient_potato_chopped": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_potato_chopped.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.754,
+   "y": 0.432,
+   "z": 0.504
+  },
+  "title": "food ingredient potato chopped"
+ },
+ "kk-food_ingredient_potato_mashed": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_potato_mashed.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.434,
+   "y": 0.152,
+   "z": 0.458
+  },
+  "title": "food ingredient potato mashed"
+ },
+ "kk-food_ingredient_steak": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_steak.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.757,
+   "y": 0.204,
+   "z": 0.65
+  },
+  "title": "food ingredient steak"
+ },
+ "kk-food_ingredient_steak_pieces": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_steak_pieces.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.466,
+   "y": 0.313,
+   "z": 0.448
+  },
+  "title": "food ingredient steak pieces"
+ },
+ "kk-food_ingredient_tomato": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_tomato.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.504,
+   "z": 0.54
+  },
+  "title": "food ingredient tomato"
+ },
+ "kk-food_ingredient_tomato_slice": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_tomato_slice.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.468,
+   "y": 0.072,
+   "z": 0.468
+  },
+  "title": "food ingredient tomato slice"
+ },
+ "kk-food_ingredient_tomato_slices": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_tomato_slices.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.547,
+   "y": 0.216,
+   "z": 0.468
+  },
+  "title": "food ingredient tomato slices"
+ },
+ "kk-food_ingredient_vegetableburger_cooked": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_vegetableburger_cooked.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.524,
+   "y": 0.156,
+   "z": 0.516
+  },
+  "title": "food ingredient vegetableburger cooked"
+ },
+ "kk-food_ingredient_vegetableburger_uncooked": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_ingredient_vegetableburger_uncooked.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.524,
+   "y": 0.156,
+   "z": 0.516
+  },
+  "title": "food ingredient vegetableburger uncooked"
+ },
+ "kk-food_stew": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_stew.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.684,
+   "y": 0.266,
+   "z": 0.684
+  },
+  "title": "food stew"
+ },
+ "kk-food_vegetableburger": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/food_vegetableburger.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.684,
+   "y": 0.617,
+   "z": 0.684
+  },
+  "title": "food vegetableburger"
+ },
+ "kk-fridge_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/fridge_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.8,
+   "z": 1.613
+  },
+  "title": "fridge A"
+ },
+ "kk-fridge_A_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/fridge_A_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.8,
+   "z": 1.613
+  },
+  "title": "fridge A decorated"
+ },
+ "kk-fridge_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/fridge_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.8,
+   "z": 1.613
+  },
+  "title": "fridge B"
+ },
+ "kk-jar_A_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_A_large.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.54,
+   "z": 0.36
+  },
+  "title": "jar A large"
+ },
+ "kk-jar_A_medium": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_A_medium.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.468,
+   "z": 0.36
+  },
+  "title": "jar A medium"
+ },
+ "kk-jar_A_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_A_small.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.408,
+   "y": 0.396,
+   "z": 0.408
+  },
+  "title": "jar A small"
+ },
+ "kk-jar_B_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_B_large.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.54,
+   "z": 0.36
+  },
+  "title": "jar B large"
+ },
+ "kk-jar_B_medium": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_B_medium.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.468,
+   "z": 0.36
+  },
+  "title": "jar B medium"
+ },
+ "kk-jar_B_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_B_small.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.408,
+   "y": 0.396,
+   "z": 0.408
+  },
+  "title": "jar B small"
+ },
+ "kk-jar_C_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_C_large.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.54,
+   "z": 0.36
+  },
+  "title": "jar C large"
+ },
+ "kk-jar_C_medium": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_C_medium.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.468,
+   "z": 0.36
+  },
+  "title": "jar C medium"
+ },
+ "kk-jar_C_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_C_small.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.408,
+   "y": 0.396,
+   "z": 0.408
+  },
+  "title": "jar C small"
+ },
+ "kk-jar_D_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_D_large.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.54,
+   "z": 0.36
+  },
+  "title": "jar D large"
+ },
+ "kk-jar_D_medium": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_D_medium.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.468,
+   "z": 0.36
+  },
+  "title": "jar D medium"
+ },
+ "kk-jar_D_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/jar_D_small.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.408,
+   "y": 0.396,
+   "z": 0.408
+  },
+  "title": "jar D small"
+ },
+ "kk-kaykit-restaurant-chair_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/chair_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.87,
+   "z": 0.573
+  },
+  "title": "chair A"
+ },
+ "kk-kaykit-restaurant-chair_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/chair_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.87,
+   "z": 0.573
+  },
+  "title": "chair B"
+ },
+ "kk-kaykit-restaurant-chair_stool": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/chair_stool.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.36,
+   "z": 0.54
+  },
+  "title": "chair stool"
+ },
+ "kk-ketchup": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/ketchup.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.216,
+   "y": 0.561,
+   "z": 0.216
+  },
+  "title": "ketchup"
+ },
+ "kk-kitchencabinet": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencabinet.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.44,
+   "z": 0.75
+  },
+  "title": "kitchencabinet"
+ },
+ "kk-kitchencabinet_corner": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencabinet_corner.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.44,
+   "z": 1.44
+  },
+  "title": "kitchencabinet corner"
+ },
+ "kk-kitchencabinet_corner_half": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencabinet_corner_half.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.72,
+   "z": 1.44
+  },
+  "title": "kitchencabinet corner half"
+ },
+ "kk-kitchencabinet_half": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencabinet_half.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.72,
+   "z": 0.75
+  },
+  "title": "kitchencabinet half"
+ },
+ "kk-kitchencounter_innercorner": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_innercorner.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.72,
+   "z": 1.44
+  },
+  "title": "kitchencounter innercorner"
+ },
+ "kk-kitchencounter_innercorner_backsplash": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_innercorner_backsplash.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.864,
+   "z": 1.44
+  },
+  "title": "kitchencounter innercorner backsplash"
+ },
+ "kk-kitchencounter_outercorner": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_outercorner.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.72,
+   "z": 1.44
+  },
+  "title": "kitchencounter outercorner"
+ },
+ "kk-kitchencounter_outercorner_backsplash": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_outercorner_backsplash.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.864,
+   "z": 1.44
+  },
+  "title": "kitchencounter outercorner backsplash"
+ },
+ "kk-kitchencounter_sink": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_sink.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.297,
+   "z": 1.47
+  },
+  "title": "kitchencounter sink"
+ },
+ "kk-kitchencounter_sink_backsplash": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_sink_backsplash.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.297,
+   "z": 1.47
+  },
+  "title": "kitchencounter sink backsplash"
+ },
+ "kk-kitchencounter_straight_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_straight_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.72,
+   "z": 1.47
+  },
+  "title": "kitchencounter straight A"
+ },
+ "kk-kitchencounter_straight_A_backsplash": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_straight_A_backsplash.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.864,
+   "z": 1.47
+  },
+  "title": "kitchencounter straight A backsplash"
+ },
+ "kk-kitchencounter_straight_A_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_straight_A_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.444,
+   "y": 1.509,
+   "z": 1.63
+  },
+  "title": "kitchencounter straight A decorated"
+ },
+ "kk-kitchencounter_straight_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_straight_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.72,
+   "z": 1.47
+  },
+  "title": "kitchencounter straight B"
+ },
+ "kk-kitchencounter_straight_B_backsplash": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_straight_B_backsplash.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.864,
+   "z": 1.47
+  },
+  "title": "kitchencounter straight B backsplash"
+ },
+ "kk-kitchencounter_straight_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchencounter_straight_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.378,
+   "z": 1.47
+  },
+  "title": "kitchencounter straight decorated"
+ },
+ "kk-kitchentable_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchentable_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.723,
+   "z": 1.44
+  },
+  "title": "kitchentable A"
+ },
+ "kk-kitchentable_A_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchentable_A_large.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.723,
+   "z": 1.44
+  },
+  "title": "kitchentable A large"
+ },
+ "kk-kitchentable_A_large_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchentable_A_large_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.16,
+   "y": 1.388,
+   "z": 1.44
+  },
+  "title": "kitchentable A large decorated"
+ },
+ "kk-kitchentable_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchentable_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.723,
+   "z": 1.44
+  },
+  "title": "kitchentable B"
+ },
+ "kk-kitchentable_B_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchentable_B_large.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.723,
+   "z": 1.44
+  },
+  "title": "kitchentable B large"
+ },
+ "kk-kitchentable_sink": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchentable_sink.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.3,
+   "z": 1.44
+  },
+  "title": "kitchentable sink"
+ },
+ "kk-kitchentable_sink_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchentable_sink_large.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.16,
+   "y": 1.297,
+   "z": 1.44
+  },
+  "title": "kitchentable sink large"
+ },
+ "kk-kitchentable_sink_large_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/kitchentable_sink_large_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.16,
+   "y": 1.402,
+   "z": 1.44
+  },
+  "title": "kitchentable sink large decorated"
+ },
+ "kk-knife": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/knife.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.18,
+   "y": 0.828,
+   "z": 0.072
+  },
+  "title": "knife"
+ },
+ "kk-lamp_standing": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/lamp_standing.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.72,
+   "y": 1.814,
+   "z": 0.72
+  },
+  "title": "lamp standing"
+ },
+ "kk-lamp_table": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/lamp_table.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.736,
+   "z": 0.72
+  },
+  "title": "lamp table"
+ },
+ "kk-lid_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/lid_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.144,
+   "z": 0.72
+  },
+  "title": "lid A"
+ },
+ "kk-lid_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/lid_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.144,
+   "z": 0.72
+  },
+  "title": "lid B"
+ },
+ "kk-lid_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/lid_large.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.08,
+   "y": 0.216,
+   "z": 0.864
+  },
+  "title": "lid large"
+ },
+ "kk-menu": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/menu.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.576,
+   "z": 0.216
+  },
+  "title": "menu"
+ },
+ "kk-mustard": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/mustard.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.216,
+   "y": 0.561,
+   "z": 0.216
+  },
+  "title": "mustard"
+ },
+ "kk-oven": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/oven.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.454,
+   "z": 1.69
+  },
+  "title": "oven"
+ },
+ "kk-pan_006": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pan_006.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.252,
+   "z": 0.918
+  },
+  "title": "pan 006"
+ },
+ "kk-pan_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pan_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.18,
+   "z": 1.08
+  },
+  "title": "pan A"
+ },
+ "kk-pan_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pan_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.18,
+   "z": 1.08
+  },
+  "title": "pan B"
+ },
+ "kk-papertowel": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/papertowel.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.658,
+   "z": 0.36
+  },
+  "title": "papertowel"
+ },
+ "kk-pictureframe_large_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pictureframe_large_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.727,
+   "y": 0.864,
+   "z": 0.144
+  },
+  "title": "pictureframe large A"
+ },
+ "kk-pictureframe_large_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pictureframe_large_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.864,
+   "z": 0.144
+  },
+  "title": "pictureframe large B"
+ },
+ "kk-pictureframe_medium": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pictureframe_medium.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.504,
+   "y": 0.648,
+   "z": 0.144
+  },
+  "title": "pictureframe medium"
+ },
+ "kk-pictureframe_small_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pictureframe_small_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.432,
+   "z": 0.144
+  },
+  "title": "pictureframe small A"
+ },
+ "kk-pictureframe_small_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pictureframe_small_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.504,
+   "y": 0.317,
+   "z": 0.144
+  },
+  "title": "pictureframe small B"
+ },
+ "kk-pictureframe_small_C": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pictureframe_small_C.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.36,
+   "z": 0.144
+  },
+  "title": "pictureframe small C"
+ },
+ "kk-pictureframe_standing_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pictureframe_standing_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.36,
+   "y": 0.445,
+   "z": 0.273
+  },
+  "title": "pictureframe standing A"
+ },
+ "kk-pictureframe_standing_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pictureframe_standing_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.504,
+   "y": 0.337,
+   "z": 0.257
+  },
+  "title": "pictureframe standing B"
+ },
+ "kk-pillar_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pillar_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.432,
+   "y": 2.952,
+   "z": 0.432
+  },
+  "title": "pillar A"
+ },
+ "kk-pillar_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pillar_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.72,
+   "y": 2.952,
+   "z": 0.72
+  },
+  "title": "pillar B"
+ },
+ "kk-pillow_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pillow_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.468,
+   "y": 0.144,
+   "z": 0.36
+  },
+  "title": "pillow A"
+ },
+ "kk-pillow_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/pillow_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.468,
+   "y": 0.144,
+   "z": 0.36
+  },
+  "title": "pillow B"
+ },
+ "kk-plate": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/plate.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.684,
+   "y": 0.072,
+   "z": 0.684
+  },
+  "title": "plate"
+ },
+ "kk-plate_dirty": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/plate_dirty.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.684,
+   "y": 0.072,
+   "z": 0.684
+  },
+  "title": "plate dirty"
+ },
+ "kk-plate_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/plate_small.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.54,
+   "y": 0.072,
+   "z": 0.54
+  },
+  "title": "plate small"
+ },
+ "kk-pot_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pot_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.008,
+   "y": 0.36,
+   "z": 0.72
+  },
+  "title": "pot A"
+ },
+ "kk-pot_A_stew": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pot_A_stew.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.008,
+   "y": 0.371,
+   "z": 0.72
+  },
+  "title": "pot A stew"
+ },
+ "kk-pot_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pot_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.008,
+   "y": 0.36,
+   "z": 0.72
+  },
+  "title": "pot B"
+ },
+ "kk-pot_B_stew": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pot_B_stew.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.008,
+   "y": 0.371,
+   "z": 0.72
+  },
+  "title": "pot B stew"
+ },
+ "kk-pot_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/pot_large.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.54,
+   "z": 0.864
+  },
+  "title": "pot large"
+ },
+ "kk-rug_oval_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/rug_oval_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.072,
+   "z": 1.44
+  },
+  "title": "rug oval A"
+ },
+ "kk-rug_oval_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/rug_oval_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.072,
+   "z": 1.44
+  },
+  "title": "rug oval B"
+ },
+ "kk-rug_rectangle_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/rug_rectangle_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.072,
+   "z": 1.44
+  },
+  "title": "rug rectangle A"
+ },
+ "kk-rug_rectangle_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/rug_rectangle_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.072,
+   "z": 1.44
+  },
+  "title": "rug rectangle B"
+ },
+ "kk-rug_rectangle_stripes_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/rug_rectangle_stripes_A.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.072,
+   "z": 1.44
+  },
+  "title": "rug rectangle stripes A"
+ },
+ "kk-rug_rectangle_stripes_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/rug_rectangle_stripes_B.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.072,
+   "z": 1.44
+  },
+  "title": "rug rectangle stripes B"
+ },
+ "kk-shelf_A_big": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/shelf_A_big.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.288,
+   "z": 0.36
+  },
+  "title": "shelf A big"
+ },
+ "kk-shelf_A_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/shelf_A_small.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.288,
+   "z": 0.36
+  },
+  "title": "shelf A small"
+ },
+ "kk-shelf_B_large": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/shelf_B_large.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.288,
+   "z": 0.36
+  },
+  "title": "shelf B large"
+ },
+ "kk-shelf_B_large_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/shelf_B_large_decorated.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.589,
+   "z": 0.36
+  },
+  "title": "shelf B large decorated"
+ },
+ "kk-shelf_B_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/shelf_B_small.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.288,
+   "z": 0.36
+  },
+  "title": "shelf B small"
+ },
+ "kk-shelf_B_small_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/shelf_B_small_decorated.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.728,
+   "z": 0.411
+  },
+  "title": "shelf B small decorated"
+ },
+ "kk-shelf_papertowel": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/shelf_papertowel.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.763,
+   "z": 0.432
+  },
+  "title": "shelf papertowel"
+ },
+ "kk-shelf_papertowel_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/shelf_papertowel_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 1.231,
+   "z": 0.451
+  },
+  "title": "shelf papertowel decorated"
+ },
+ "kk-stew_bowl": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/stew_bowl.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.566,
+   "y": 0.18,
+   "z": 0.566
+  },
+  "title": "stew bowl"
+ },
+ "kk-stew_pot": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/stew_pot.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 0.531,
+   "y": 0.18,
+   "z": 0.531
+  },
+  "title": "stew pot"
+ },
+ "kk-stove_multi": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/stove_multi.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.864,
+   "z": 1.647
+  },
+  "title": "stove multi"
+ },
+ "kk-stove_multi_countertop": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/stove_multi_countertop.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.257,
+   "y": 0.194,
+   "z": 1.257
+  },
+  "title": "stove multi countertop"
+ },
+ "kk-stove_multi_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/stove_multi_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.584,
+   "y": 1.235,
+   "z": 1.647
+  },
+  "title": "stove multi decorated"
+ },
+ "kk-stove_single": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/stove_single.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.87,
+   "z": 1.647
+  },
+  "title": "stove single"
+ },
+ "kk-stove_single_countertop": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/stove_single_countertop.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.257,
+   "y": 0.2,
+   "z": 1.257
+  },
+  "title": "stove single countertop"
+ },
+ "kk-table_low": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/table_low.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.728,
+   "y": 0.36,
+   "z": 1.08
+  },
+  "title": "table low"
+ },
+ "kk-table_medium": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/table_medium.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 1.44,
+   "y": 0.72,
+   "z": 1.44
+  },
+  "title": "table medium"
+ },
+ "kk-table_medium_long": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/table_medium_long.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.72,
+   "z": 1.44
+  },
+  "title": "table medium long"
+ },
+ "kk-table_round_A": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/table_round_A.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.72,
+   "z": 2.16
+  },
+  "title": "table round A"
+ },
+ "kk-table_round_A_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/table_round_A_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.16,
+   "y": 1.337,
+   "z": 2.16
+  },
+  "title": "table round A decorated"
+ },
+ "kk-table_round_A_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/table_round_A_small.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.08,
+   "y": 0.72,
+   "z": 1.08
+  },
+  "title": "table round A small"
+ },
+ "kk-table_round_A_small_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/table_round_A_small_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.08,
+   "y": 1.296,
+   "z": 1.08
+  },
+  "title": "table round A small decorated"
+ },
+ "kk-table_round_B": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/table_round_B.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.16,
+   "y": 0.72,
+   "z": 2.16
+  },
+  "title": "table round B"
+ },
+ "kk-table_small": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-furniture/table_small.gltf",
+  "kit": "kaykit-kaykit-furniture",
+  "size_m": {
+   "x": 0.72,
+   "y": 0.72,
+   "z": 0.72
+  },
+  "title": "table small"
+ },
+ "kk-towelrail": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/towelrail.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.152,
+   "y": 0.42,
+   "z": 0.334
+  },
+  "title": "towelrail"
+ },
+ "kk-wall": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/wall.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.88,
+   "y": 2.88,
+   "z": 0.36
+  },
+  "title": "wall"
+ },
+ "kk-wall_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/wall_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.884,
+   "y": 2.88,
+   "z": 2.096
+  },
+  "title": "wall decorated"
+ },
+ "kk-wall_doorway": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/wall_doorway.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.88,
+   "y": 2.88,
+   "z": 0.36
+  },
+  "title": "wall doorway"
+ },
+ "kk-wall_half": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/wall_half.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 1.44,
+   "y": 2.88,
+   "z": 0.36
+  },
+  "title": "wall half"
+ },
+ "kk-wall_orderwindow": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/wall_orderwindow.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.88,
+   "y": 2.88,
+   "z": 0.648
+  },
+  "title": "wall orderwindow"
+ },
+ "kk-wall_orderwindow_decorated": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/wall_orderwindow_decorated.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.88,
+   "y": 2.88,
+   "z": 0.648
+  },
+  "title": "wall orderwindow decorated"
+ },
+ "kk-wall_window_closed": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/wall_window_closed.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.88,
+   "y": 2.88,
+   "z": 0.36
+  },
+  "title": "wall window closed"
+ },
+ "kk-wall_window_open": {
+  "class": "prop",
+  "credit": "KayKit by Kay Lousberg (CC0)",
+  "file": "kits/kaykit-restaurant/wall_window_open.gltf",
+  "kit": "kaykit-kaykit-restaurant",
+  "size_m": {
+   "x": 2.88,
+   "y": 2.88,
+   "z": 0.36
+  },
+  "title": "wall window open"
+ },
+ "sty-barchair": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/barchair.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.339,
+   "y": 0.976,
+   "z": 0.336
+  },
+  "title": "barchair"
+ },
+ "sty-barchair2": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/barchair2.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.339,
+   "y": 0.976,
+   "z": 0.336
+  },
+  "title": "barchair2"
+ },
+ "sty-barchair3": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/barchair3.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.339,
+   "y": 0.976,
+   "z": 0.336
+  },
+  "title": "barchair3"
+ },
+ "sty-barchair4": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/barchair4.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.339,
+   "y": 0.976,
+   "z": 0.336
+  },
+  "title": "barchair4"
+ },
+ "sty-bartable": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/bartable.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.92,
+   "y": 1.285,
+   "z": 2.385
+  },
+  "title": "bartable"
+ },
+ "sty-chair1": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/chair1.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.444,
+   "y": 0.928,
+   "z": 0.476
+  },
+  "title": "chair1"
+ },
+ "sty-chair2": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/chair2.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.647,
+   "y": 0.928,
+   "z": 0.641
+  },
+  "title": "chair2"
+ },
+ "sty-chair3": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/chair3.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.444,
+   "y": 0.928,
+   "z": 0.476
+  },
+  "title": "chair3"
+ },
+ "sty-fork": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/fork.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.073,
+   "y": 0.019,
+   "z": 0.29
+  },
+  "title": "fork"
+ },
+ "sty-fridge": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/fridge.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.606,
+   "y": 1.603,
+   "z": 0.779
+  },
+  "title": "fridge"
+ },
+ "sty-fridgeletter": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/fridgeletter.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.009,
+   "y": 0.807,
+   "z": 0.807
+  },
+  "title": "fridgeletter"
+ },
+ "sty-gazini_re": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/gazini_re.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.755,
+   "y": 0.991,
+   "z": 0.726
+  },
+  "title": "gazini re"
+ },
+ "sty-glasslong": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/glasslong.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.113,
+   "y": 0.223,
+   "z": 0.113
+  },
+  "title": "glasslong"
+ },
+ "sty-glassmartini": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/glassmartini.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.113,
+   "y": 0.128,
+   "z": 0.113
+  },
+  "title": "glassmartini"
+ },
+ "sty-glassnormal": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/glassnormal.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.126,
+   "y": 0.144,
+   "z": 0.126
+  },
+  "title": "glassnormal"
+ },
+ "sty-hote": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/hote.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.707,
+   "y": 0.979,
+   "z": 0.899
+  },
+  "title": "hote"
+ },
+ "sty-jar": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/jar.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.132,
+   "y": 0.131,
+   "z": 0.132
+  },
+  "title": "jar"
+ },
+ "sty-jar_001": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/jar_001.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.132,
+   "y": 0.131,
+   "z": 0.132
+  },
+  "title": "jar 001"
+ },
+ "sty-jar_002": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/jar_002.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.132,
+   "y": 0.131,
+   "z": 0.132
+  },
+  "title": "jar 002"
+ },
+ "sty-lamp": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/lamp.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.399,
+   "y": 0.858,
+   "z": 0.399
+  },
+  "title": "lamp"
+ },
+ "sty-lamp_001": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/lamp_001.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.399,
+   "y": 0.858,
+   "z": 0.399
+  },
+  "title": "lamp 001"
+ },
+ "sty-lamp_002": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/lamp_002.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.399,
+   "y": 0.858,
+   "z": 0.399
+  },
+  "title": "lamp 002"
+ },
+ "sty-plate": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/plate.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.452,
+   "y": 0.028,
+   "z": 0.452
+  },
+  "title": "plate"
+ },
+ "sty-poele": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/poele.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.33,
+   "y": 0.033,
+   "z": 0.611
+  },
+  "title": "poele"
+ },
+ "sty-poseustensils": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/poseustensils.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.137,
+   "y": 0.063,
+   "z": 0.761
+  },
+  "title": "poseustensils"
+ },
+ "sty-postit": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/postit.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.008,
+   "y": 0.094,
+   "z": 0.094
+  },
+  "title": "postit"
+ },
+ "sty-pot": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/pot.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.253,
+   "y": 0.167,
+   "z": 0.448
+  },
+  "title": "pot"
+ },
+ "sty-robinet": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/robinet.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.298,
+   "y": 0.403,
+   "z": 0.089
+  },
+  "title": "robinet"
+ },
+ "sty-shelf": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/shelf.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.335,
+   "y": 0.656,
+   "z": 1.799
+  },
+  "title": "shelf"
+ },
+ "sty-shelftockage": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/shelftockage.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.395,
+   "y": 0.58,
+   "z": 1.194
+  },
+  "title": "shelftockage"
+ },
+ "sty-soubik1": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/soubik1.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.319,
+   "y": 0.161,
+   "z": 0.319
+  },
+  "title": "soubik1"
+ },
+ "sty-soubik2": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/soubik2.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.411,
+   "y": 0.227,
+   "z": 0.411
+  },
+  "title": "soubik2"
+ },
+ "sty-spoon": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/spoon.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.06,
+   "y": 0.025,
+   "z": 0.287
+  },
+  "title": "spoon"
+ },
+ "sty-strainergreen": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/strainergreen.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.158,
+   "y": 0.067,
+   "z": 0.395
+  },
+  "title": "strainergreen"
+ },
+ "sty-strainerred": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/strainerred.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.158,
+   "y": 0.067,
+   "z": 0.395
+  },
+  "title": "strainerred"
+ },
+ "sty-table": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/table.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.87,
+   "y": 0.84,
+   "z": 1.301
+  },
+  "title": "table"
+ },
+ "sty-tapetteamouche": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/tapetteamouche.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.012,
+   "y": 0.626,
+   "z": 0.08
+  },
+  "title": "tapetteamouche"
+ },
+ "sty-tile1": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/tile1.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 2.029,
+   "y": 2.029,
+   "z": 0.033
+  },
+  "title": "tile1"
+ },
+ "sty-tile2": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/tile2.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 2.029,
+   "y": 2.029,
+   "z": 0.033
+  },
+  "title": "tile2"
+ },
+ "sty-tile3": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/tile3.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.033,
+   "y": 2.029,
+   "z": 2.029
+  },
+  "title": "tile3"
+ },
+ "sty-tile4": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/tile4.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.033,
+   "y": 2.029,
+   "z": 2.029
+  },
+  "title": "tile4"
+ },
+ "sty-tile5": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/tile5.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.033,
+   "y": 2.029,
+   "z": 2.029
+  },
+  "title": "tile5"
+ },
+ "sty-trash": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/trash.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.359,
+   "y": 0.475,
+   "z": 0.359
+  },
+  "title": "trash"
+ },
+ "sty-ustensiliron": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/ustensiliron.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.01,
+   "y": 0.601,
+   "z": 0.202
+  },
+  "title": "ustensiliron"
+ },
+ "sty-ustensilwood": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/ustensilwood.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.101,
+   "y": 0.544,
+   "z": 0.073
+  },
+  "title": "ustensilwood"
+ },
+ "sty-ustensilwood_001": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/ustensilwood_001.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.01,
+   "y": 0.601,
+   "z": 0.202
+  },
+  "title": "ustensilwood 001"
+ },
+ "sty-ustensilwood_002": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/ustensilwood_002.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.02,
+   "y": 0.544,
+   "z": 0.154
+  },
+  "title": "ustensilwood 002"
+ },
+ "sty-ustensilwood_003": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/ustensilwood_003.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.02,
+   "y": 0.544,
+   "z": 0.154
+  },
+  "title": "ustensilwood 003"
+ },
+ "sty-ustensilwood_004": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/ustensilwood_004.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.085,
+   "y": 0.544,
+   "z": 0.092
+  },
+  "title": "ustensilwood 004"
+ },
+ "sty-ustensilwood_005": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/ustensilwood_005.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.02,
+   "y": 0.544,
+   "z": 0.154
+  },
+  "title": "ustensilwood 005"
+ },
+ "sty-ustensilwood_006": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/ustensilwood_006.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.237,
+   "y": 0.262,
+   "z": 0.237
+  },
+  "title": "ustensilwood 006"
+ },
+ "sty-wallsandfloor": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/wallsandfloor.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 6.58,
+   "y": 2.881,
+   "z": 6.58
+  },
+  "title": "wallsandfloor"
+ },
+ "sty-whashing_machine": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/whashing_machine.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 0.764,
+   "y": 0.934,
+   "z": 0.751
+  },
+  "title": "whashing machine"
+ },
+ "sty-window": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/window.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 1.124,
+   "y": 1.427,
+   "z": 0.136
+  },
+  "title": "window"
+ },
+ "sty-workplan": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/workplan.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 1.022,
+   "y": 0.934,
+   "z": 1.131
+  },
+  "title": "workplan"
+ },
+ "sty-workplan_001": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/workplan_001.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 1.952,
+   "y": 0.934,
+   "z": 1.925
+  },
+  "title": "workplan 001"
+ },
+ "sty-workplan_002": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/workplan_002.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 1.01,
+   "y": 0.934,
+   "z": 1.022
+  },
+  "title": "workplan 002"
+ },
+ "sty-workplan_003": {
+  "class": "prop",
+  "credit": "Free Kitchen Asset Pack by styloo (CC0)",
+  "file": "kits/styloo-kitchen/workplan_003.glb",
+  "kit": "styloo-kitchen",
+  "size_m": {
+   "x": 1.01,
+   "y": 0.949,
+   "z": 1.022
+  },
+  "title": "workplan 003"
+ }
+}

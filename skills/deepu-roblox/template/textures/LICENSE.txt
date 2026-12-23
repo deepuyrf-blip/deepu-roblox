@@ -1,0 +1,6 @@
+AST surface textures. Colour maps are grey so a part's own colour tints them; *_n.jpg are the normal maps.
+
+The public distribution excludes the rock, slate, ground, mud, leafygrass and
+glacier terrain maps and their normals from MaximumADHD/Roblox-Materials.
+They had no stated redistribution licence. Blender builds these six finishes
+procedurally in stage.py. No download of those maps is required.

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="hi-Latn"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deepu D · AST Studio 6.3</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:66px}
+body{margin:0;background:#0c121d;color:#f7fbff;font:16px/1.5 system-ui,sans-serif}
+main,header,nav,footer{max-width:1100px;margin:auto;padding:0 4vw}header{padding-top:26px}
+header b,small{color:#65e7da;letter-spacing:1.7px;font-size:12px;font-weight:750}
+h1,h2{line-height:1.15;letter-spacing:-.04em;margin:.3em 0}h1{font-size:clamp(38px,6vw,72px)}
+h2{font-size:clamp(24px,3vw,36px);margin-top:32px}em{color:#ffc658;font-style:normal}
+p{margin:8px 0 18px;color:#c3cede;max-width:69ch}a{color:#87eee2;text-underline-offset:3px}
+nav{display:flex;gap:22px;overflow:auto;white-space:nowrap;background:#0c121dfa;position:sticky;top:0;z-index:2;
+border-block:1px solid #2b3b4e;scrollbar-width:thin}nav a{padding:12px 0;font-weight:650;text-decoration:none}
+article{min-width:0;background:#192231;border-radius:13px;overflow:hidden;padding-bottom:8px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(5,minmax(0,1fr));margin:18px 0}
+img{width:100%;display:block;aspect-ratio:1;object-fit:contain;background:#e1e1e1}
+.hero img{aspect-ratio:9/16}.actor img{aspect-ratio:27/40}
+article b{display:block;padding:8px 10px 0;font-size:15px;overflow-wrap:anywhere}
+article small{display:block;padding:2px 10px 0;font-size:11px;letter-spacing:.4px;font-weight:500;color:#b5c5d8}
+article div{display:flex;flex-wrap:wrap}article div a{padding:7px 8px 4px 10px;font-size:14px}
+footer{padding-block:25px}a:focus-visible{outline:2px solid #ffc658;outline-offset:-2px}
+@media(max-width:840px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:530px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+</style><body id="top"><header>
+<b>AST BLENDER STUDIO &nbsp; / &nbsp; 6.3 NATURAL</b><h1>Deepu <em>D</em></h1>
+<p>Model reference photos · Natural lighting aur materials dono Blender demos mein hain.</p>
+<p>5 looks · 10 NPCs · 65 parts<br>Photo pe tap karke zoom karo. Blender ke liye BLEND, phone ke 3D viewer ke liye GLB kholo.</p>
+<p><a href="Motion-6.3.blend">Motion FX · 5 sec · BLEND</a> &nbsp; <a href="Studio-6.3.blend">Group photo · BLEND</a><br>
+<a href="Deepu-6.3-Phone.html">Phone photos</a> &nbsp; <a href="README.md">Asset guide</a></p></header>
+<nav><a href="#hero">Deepu</a><a href="#cast">NPCs</a><a href="#hair">Hair</a><a href="#eyes">Eyes</a>
+<a href="#nose">Nose</a><a href="#mouth">Mouth</a><a href="#body">Body</a><a href="#hand">Hands</a></nav>
+<main><h2 id="hero">Deepu ke 5 looks</h2>
+<p>Har nayi story mein agla outfit. Hair ki cyan streak aur gold D locket paanchon mein same hain.</p>
+<a href="Deepu/Deepu-D-Lineup.blend">5 looks · BLEND</a> &nbsp; <a href="Deepu/PNG/detail.png">Locket · PNG</a> &nbsp; <a href="Deepu/Deepu-5-Looks.jpg">Saath dekho</a>
+<section class="grid hero">
+<article><a href="Deepu/PNG/teal.png"><img loading="lazy" alt="01 · Teal bomber" src="Deepu/PNG/teal.png"></a><b>01 · Teal bomber</b><small>deepu-teal</small><div><a href="Deepu/Blender/deepu-teal.blend">BLEND</a><a href="Deepu/Mobile/deepu-teal.glb">GLB</a></div></article>
+<article><a href="Deepu/PNG/varsity.png"><img loading="lazy" alt="02 · Cherry varsity" src="Deepu/PNG/varsity.png"></a><b>02 · Cherry varsity</b><small>deepu-varsity</small><div><a href="Deepu/Blender/deepu-varsity.blend">BLEND</a><a href="Deepu/Mobile/deepu-varsity.glb">GLB</a></div></article>
+<article><a href="Deepu/PNG/street.png"><img loading="lazy" alt="03 · Mango hoodie" src="Deepu/PNG/street.png"></a><b>03 · Mango hoodie</b><small>deepu-street</small><div><a href="Deepu/Blender/deepu-street.blend">BLEND</a><a href="Deepu/Mobile/deepu-street.glb">GLB</a></div></article>
+<article><a href="Deepu/PNG/racer.png"><img loading="lazy" alt="04 · Cobalt racer" src="Deepu/PNG/racer.png"></a><b>04 · Cobalt racer</b><small>deepu-racer</small><div><a href="Deepu/Blender/deepu-racer.blend">BLEND</a><a href="Deepu/Mobile/deepu-racer.glb">GLB</a></div></article>
+<article><a href="Deepu/PNG/royal.png"><img loading="lazy" alt="05 · Royal sherwani" src="Deepu/PNG/royal.png"></a><b>05 · Royal sherwani</b><small>deepu-royal</small><div><a href="Deepu/Blender/deepu-royal.blend">BLEND</a><a href="Deepu/Mobile/deepu-royal.glb">GLB</a></div></article>
+</section><h2 id="cast">NPCs</h2>
+    <p>Master models grey hain. Scene banate waqt skin, hair aur clothes ko colour milta hai.</p>
+    <a href="NPC/NPC-Lineup.blend">10 rigs · BLEND</a> &nbsp; <a href="NPC/NPC-10-Mobile.glb">Phone lineup · GLB</a>
+    <p><a href="NPC/NPC-Full-Body.jpg">Saare NPCs</a> &nbsp; <a href="NPC/NPC-Faces.jpg">Faces</a></p>
+    <section class="grid actor">
+<article><a href="NPC/PNG/N01.png"><img loading="lazy" alt="01 · Spikes" src="NPC/PNG/N01.png"></a><b>01 · Spikes</b><small>npc: 1</small><div><a href="NPC/PNG/F01.png">Face</a><a href="NPC/Characters/NPC-01.blend">BLEND</a><a href="NPC/Mobile/NPC-01.glb">GLB</a></div></article>
+<article><a href="NPC/PNG/N02.png"><img loading="lazy" alt="02 · Side sweep" src="NPC/PNG/N02.png"></a><b>02 · Side sweep</b><small>npc: 2</small><div><a href="NPC/PNG/F02.png">Face</a><a href="NPC/Characters/NPC-02.blend">BLEND</a><a href="NPC/Mobile/NPC-02.glb">GLB</a></div></article>
+<article><a href="NPC/PNG/N03.png"><img loading="lazy" alt="03 · Coils" src="NPC/PNG/N03.png"></a><b>03 · Coils</b><small>npc: 3</small><div><a href="NPC/PNG/F03.png">Face</a><a href="NPC/Characters/NPC-03.blend">BLEND</a><a href="NPC/Mobile/NPC-03.glb">GLB</a></div></article>
+<article><a href="NPC/PNG/N04.png"><img loading="lazy" alt="04 · Curtains" src="NPC/PNG/N04.png"></a><b>04 · Curtains</b><small>npc: 4</small><div><a href="NPC/PNG/F04.png">Face</a><a href="NPC/Characters/NPC-04.blend">BLEND</a><a href="NPC/Mobile/NPC-04.glb">GLB</a></div></article>
+<article><a href="NPC/PNG/N05.png"><img loading="lazy" alt="05 · Quiff" src="NPC/PNG/N05.png"></a><b>05 · Quiff</b><small>npc: 5</small><div><a href="NPC/PNG/F05.png">Face</a><a href="NPC/Characters/NPC-05.blend">BLEND</a><a href="NPC/Mobile/NPC-05.glb">GLB</a></div></article>
+<article><a href="NPC/PNG/N06.png"><img loading="lazy" alt="06 · High pony" src="NPC/PNG/N06.png"></a><b>06 · High pony</b><small>npc: 6</small><div><a href="NPC/PNG/F06.png">Face</a><a href="NPC/Characters/NPC-06.blend">BLEND</a><a href="NPC/Mobile/NPC-06.glb">GLB</a></div></article>
+<article><a href="NPC/PNG/N07.png"><img loading="lazy" alt="07 · Bob" src="NPC/PNG/N07.png"></a><b>07 · Bob</b><small>npc: 7</small><div><a href="NPC/PNG/F07.png">Face</a><a href="NPC/Characters/NPC-07.blend">BLEND</a><a href="NPC/Mobile/NPC-07.glb">GLB</a></div></article>
+<article><a href="NPC/PNG/N08.png"><img loading="lazy" alt="08 · Waves" src="NPC/PNG/N08.png"></a><b>08 · Waves</b><small>npc: 8</small><div><a href="NPC/PNG/F08.png">Face</a><a href="NPC/Characters/NPC-08.blend">BLEND</a><a href="NPC/Mobile/NPC-08.glb">GLB</a></div></article>
+<article><a href="NPC/PNG/N09.png"><img loading="lazy" alt="09 · Twin buns" src="NPC/PNG/N09.png"></a><b>09 · Twin buns</b><small>npc: 9</small><div><a href="NPC/PNG/F09.png">Face</a><a href="NPC/Characters/NPC-09.blend">BLEND</a><a href="NPC/Mobile/NPC-09.glb">GLB</a></div></article>
+<article><a href="NPC/PNG/N10.png"><img loading="lazy" alt="10 · Braid" src="NPC/PNG/N10.png"></a><b>10 · Braid</b><small>npc: 10</small><div><a href="NPC/PNG/F10.png">Face</a><a href="NPC/Characters/NPC-10.blend">BLEND</a><a href="NPC/Mobile/NPC-10.glb">GLB</a></div></article>
+</section><h2>65 interchangeable parts</h2>
+    <p>PNG mein original photo ka close-up hai. Kapdon ke andar wale joint ki jagah dikhayi hai.
+    Left hand ki photo mirror ki gayi hai. Har BLEND mein ek alag editable mesh hai.</p>
+    <a href="NPC/NPC-Parts.blend">Saare parts · BLEND</a> &nbsp; <a href="NPC/PNG/palms.png">Hand poses · PNG</a>
+<h2 id="hair">Hair <em>· 10</em></h2><section class="grid">
+<article><a href="NPC/Parts/Hair.01.png"><img loading="lazy" alt="Hair.01" src="NPC/Parts/Hair.01.png"></a><b>Hair.01</b><small>22,702 vertices</small><div><a href="NPC/Parts/Hair.01.png">PNG</a><a href="NPC/Parts/Hair.01.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hair.02.png"><img loading="lazy" alt="Hair.02" src="NPC/Parts/Hair.02.png"></a><b>Hair.02</b><small>20,322 vertices</small><div><a href="NPC/Parts/Hair.02.png">PNG</a><a href="NPC/Parts/Hair.02.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hair.03.png"><img loading="lazy" alt="Hair.03" src="NPC/Parts/Hair.03.png"></a><b>Hair.03</b><small>34,112 vertices</small><div><a href="NPC/Parts/Hair.03.png">PNG</a><a href="NPC/Parts/Hair.03.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hair.04.png"><img loading="lazy" alt="Hair.04" src="NPC/Parts/Hair.04.png"></a><b>Hair.04</b><small>24,156 vertices</small><div><a href="NPC/Parts/Hair.04.png">PNG</a><a href="NPC/Parts/Hair.04.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hair.05.png"><img loading="lazy" alt="Hair.05" src="NPC/Parts/Hair.05.png"></a><b>Hair.05</b><small>23,934 vertices</small><div><a href="NPC/Parts/Hair.05.png">PNG</a><a href="NPC/Parts/Hair.05.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hair.06.png"><img loading="lazy" alt="Hair.06" src="NPC/Parts/Hair.06.png"></a><b>Hair.06</b><small>30,046 vertices</small><div><a href="NPC/Parts/Hair.06.png">PNG</a><a href="NPC/Parts/Hair.06.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hair.07.png"><img loading="lazy" alt="Hair.07" src="NPC/Parts/Hair.07.png"></a><b>Hair.07</b><small>42,248 vertices</small><div><a href="NPC/Parts/Hair.07.png">PNG</a><a href="NPC/Parts/Hair.07.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hair.08.png"><img loading="lazy" alt="Hair.08" src="NPC/Parts/Hair.08.png"></a><b>Hair.08</b><small>48,102 vertices</small><div><a href="NPC/Parts/Hair.08.png">PNG</a><a href="NPC/Parts/Hair.08.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hair.09.png"><img loading="lazy" alt="Hair.09" src="NPC/Parts/Hair.09.png"></a><b>Hair.09</b><small>39,432 vertices</small><div><a href="NPC/Parts/Hair.09.png">PNG</a><a href="NPC/Parts/Hair.09.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hair.10.png"><img loading="lazy" alt="Hair.10" src="NPC/Parts/Hair.10.png"></a><b>Hair.10</b><small>24,324 vertices</small><div><a href="NPC/Parts/Hair.10.png">PNG</a><a href="NPC/Parts/Hair.10.blend">BLEND</a></div></article>
+</section>
+<h2 id="eyes">Eyes + brows <em>· 10</em></h2><section class="grid">
+<article><a href="NPC/Parts/Eyes.01.png"><img loading="lazy" alt="Eyes.01" src="NPC/Parts/Eyes.01.png"></a><b>Eyes.01</b><small>5,294 vertices</small><div><a href="NPC/Parts/Eyes.01.png">PNG</a><a href="NPC/Parts/Eyes.01.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Eyes.02.png"><img loading="lazy" alt="Eyes.02" src="NPC/Parts/Eyes.02.png"></a><b>Eyes.02</b><small>5,294 vertices</small><div><a href="NPC/Parts/Eyes.02.png">PNG</a><a href="NPC/Parts/Eyes.02.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Eyes.03.png"><img loading="lazy" alt="Eyes.03" src="NPC/Parts/Eyes.03.png"></a><b>Eyes.03</b><small>5,434 vertices</small><div><a href="NPC/Parts/Eyes.03.png">PNG</a><a href="NPC/Parts/Eyes.03.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Eyes.04.png"><img loading="lazy" alt="Eyes.04" src="NPC/Parts/Eyes.04.png"></a><b>Eyes.04</b><small>5,294 vertices</small><div><a href="NPC/Parts/Eyes.04.png">PNG</a><a href="NPC/Parts/Eyes.04.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Eyes.05.png"><img loading="lazy" alt="Eyes.05" src="NPC/Parts/Eyes.05.png"></a><b>Eyes.05</b><small>5,294 vertices</small><div><a href="NPC/Parts/Eyes.05.png">PNG</a><a href="NPC/Parts/Eyes.05.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Eyes.06.png"><img loading="lazy" alt="Eyes.06" src="NPC/Parts/Eyes.06.png"></a><b>Eyes.06</b><small>5,574 vertices</small><div><a href="NPC/Parts/Eyes.06.png">PNG</a><a href="NPC/Parts/Eyes.06.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Eyes.07.png"><img loading="lazy" alt="Eyes.07" src="NPC/Parts/Eyes.07.png"></a><b>Eyes.07</b><small>1,904 vertices</small><div><a href="NPC/Parts/Eyes.07.png">PNG</a><a href="NPC/Parts/Eyes.07.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Eyes.08.png"><img loading="lazy" alt="Eyes.08" src="NPC/Parts/Eyes.08.png"></a><b>Eyes.08</b><small>5,574 vertices</small><div><a href="NPC/Parts/Eyes.08.png">PNG</a><a href="NPC/Parts/Eyes.08.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Eyes.09.png"><img loading="lazy" alt="Eyes.09" src="NPC/Parts/Eyes.09.png"></a><b>Eyes.09</b><small>5,434 vertices</small><div><a href="NPC/Parts/Eyes.09.png">PNG</a><a href="NPC/Parts/Eyes.09.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Eyes.10.png"><img loading="lazy" alt="Eyes.10" src="NPC/Parts/Eyes.10.png"></a><b>Eyes.10</b><small>5,294 vertices</small><div><a href="NPC/Parts/Eyes.10.png">PNG</a><a href="NPC/Parts/Eyes.10.blend">BLEND</a></div></article>
+</section>
+<h2 id="nose">Nose <em>· 10</em></h2><section class="grid">
+<article><a href="NPC/Parts/Nose.01.png"><img loading="lazy" alt="Nose.01" src="NPC/Parts/Nose.01.png"></a><b>Nose.01</b><small>928 vertices</small><div><a href="NPC/Parts/Nose.01.png">PNG</a><a href="NPC/Parts/Nose.01.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Nose.02.png"><img loading="lazy" alt="Nose.02" src="NPC/Parts/Nose.02.png"></a><b>Nose.02</b><small>928 vertices</small><div><a href="NPC/Parts/Nose.02.png">PNG</a><a href="NPC/Parts/Nose.02.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Nose.03.png"><img loading="lazy" alt="Nose.03" src="NPC/Parts/Nose.03.png"></a><b>Nose.03</b><small>1,448 vertices</small><div><a href="NPC/Parts/Nose.03.png">PNG</a><a href="NPC/Parts/Nose.03.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Nose.04.png"><img loading="lazy" alt="Nose.04" src="NPC/Parts/Nose.04.png"></a><b>Nose.04</b><small>1,448 vertices</small><div><a href="NPC/Parts/Nose.04.png">PNG</a><a href="NPC/Parts/Nose.04.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Nose.05.png"><img loading="lazy" alt="Nose.05" src="NPC/Parts/Nose.05.png"></a><b>Nose.05</b><small>1,448 vertices</small><div><a href="NPC/Parts/Nose.05.png">PNG</a><a href="NPC/Parts/Nose.05.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Nose.06.png"><img loading="lazy" alt="Nose.06" src="NPC/Parts/Nose.06.png"></a><b>Nose.06</b><small>1,448 vertices</small><div><a href="NPC/Parts/Nose.06.png">PNG</a><a href="NPC/Parts/Nose.06.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Nose.07.png"><img loading="lazy" alt="Nose.07" src="NPC/Parts/Nose.07.png"></a><b>Nose.07</b><small>1,448 vertices</small><div><a href="NPC/Parts/Nose.07.png">PNG</a><a href="NPC/Parts/Nose.07.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Nose.08.png"><img loading="lazy" alt="Nose.08" src="NPC/Parts/Nose.08.png"></a><b>Nose.08</b><small>1,448 vertices</small><div><a href="NPC/Parts/Nose.08.png">PNG</a><a href="NPC/Parts/Nose.08.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Nose.09.png"><img loading="lazy" alt="Nose.09" src="NPC/Parts/Nose.09.png"></a><b>Nose.09</b><small>1,448 vertices</small><div><a href="NPC/Parts/Nose.09.png">PNG</a><a href="NPC/Parts/Nose.09.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Nose.10.png"><img loading="lazy" alt="Nose.10" src="NPC/Parts/Nose.10.png"></a><b>Nose.10</b><small>2,216 vertices</small><div><a href="NPC/Parts/Nose.10.png">PNG</a><a href="NPC/Parts/Nose.10.blend">BLEND</a></div></article>
+</section>
+<h2 id="mouth">Mouth <em>· 10</em></h2><section class="grid">
+<article><a href="NPC/Parts/Mouth.01.png"><img loading="lazy" alt="Mouth.01" src="NPC/Parts/Mouth.01.png"></a><b>Mouth.01</b><small>765 vertices</small><div><a href="NPC/Parts/Mouth.01.png">PNG</a><a href="NPC/Parts/Mouth.01.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Mouth.02.png"><img loading="lazy" alt="Mouth.02" src="NPC/Parts/Mouth.02.png"></a><b>Mouth.02</b><small>765 vertices</small><div><a href="NPC/Parts/Mouth.02.png">PNG</a><a href="NPC/Parts/Mouth.02.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Mouth.03.png"><img loading="lazy" alt="Mouth.03" src="NPC/Parts/Mouth.03.png"></a><b>Mouth.03</b><small>765 vertices</small><div><a href="NPC/Parts/Mouth.03.png">PNG</a><a href="NPC/Parts/Mouth.03.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Mouth.04.png"><img loading="lazy" alt="Mouth.04" src="NPC/Parts/Mouth.04.png"></a><b>Mouth.04</b><small>765 vertices</small><div><a href="NPC/Parts/Mouth.04.png">PNG</a><a href="NPC/Parts/Mouth.04.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Mouth.05.png"><img loading="lazy" alt="Mouth.05" src="NPC/Parts/Mouth.05.png"></a><b>Mouth.05</b><small>765 vertices</small><div><a href="NPC/Parts/Mouth.05.png">PNG</a><a href="NPC/Parts/Mouth.05.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Mouth.06.png"><img loading="lazy" alt="Mouth.06" src="NPC/Parts/Mouth.06.png"></a><b>Mouth.06</b><small>1,413 vertices</small><div><a href="NPC/Parts/Mouth.06.png">PNG</a><a href="NPC/Parts/Mouth.06.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Mouth.07.png"><img loading="lazy" alt="Mouth.07" src="NPC/Parts/Mouth.07.png"></a><b>Mouth.07</b><small>765 vertices</small><div><a href="NPC/Parts/Mouth.07.png">PNG</a><a href="NPC/Parts/Mouth.07.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Mouth.08.png"><img loading="lazy" alt="Mouth.08" src="NPC/Parts/Mouth.08.png"></a><b>Mouth.08</b><small>765 vertices</small><div><a href="NPC/Parts/Mouth.08.png">PNG</a><a href="NPC/Parts/Mouth.08.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Mouth.09.png"><img loading="lazy" alt="Mouth.09" src="NPC/Parts/Mouth.09.png"></a><b>Mouth.09</b><small>765 vertices</small><div><a href="NPC/Parts/Mouth.09.png">PNG</a><a href="NPC/Parts/Mouth.09.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Mouth.10.png"><img loading="lazy" alt="Mouth.10" src="NPC/Parts/Mouth.10.png"></a><b>Mouth.10</b><small>765 vertices</small><div><a href="NPC/Parts/Mouth.10.png">PNG</a><a href="NPC/Parts/Mouth.10.blend">BLEND</a></div></article>
+</section>
+<h2 id="body">Body <em>· 19</em></h2><section class="grid">
+<article><a href="NPC/Parts/Head.png"><img loading="lazy" alt="Head" src="NPC/Parts/Head.png"></a><b>Head</b><small>4,080 vertices</small><div><a href="NPC/Parts/Head.png">PNG</a><a href="NPC/Parts/Head.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Ear.R.png"><img loading="lazy" alt="Ear.R" src="NPC/Parts/Ear.R.png"></a><b>Ear.R</b><small>2,010 vertices</small><div><a href="NPC/Parts/Ear.R.png">PNG</a><a href="NPC/Parts/Ear.R.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Ear.L.png"><img loading="lazy" alt="Ear.L" src="NPC/Parts/Ear.L.png"></a><b>Ear.L</b><small>2,010 vertices</small><div><a href="NPC/Parts/Ear.L.png">PNG</a><a href="NPC/Parts/Ear.L.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Neck.png"><img loading="lazy" alt="Neck" src="NPC/Parts/Neck.png"></a><b>Neck</b><small>760 vertices</small><div><a href="NPC/Parts/Neck.png">PNG</a><a href="NPC/Parts/Neck.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Waist.png"><img loading="lazy" alt="Waist" src="NPC/Parts/Waist.png"></a><b>Waist</b><small>760 vertices</small><div><a href="NPC/Parts/Waist.png">PNG</a><a href="NPC/Parts/Waist.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Shoulder.png"><img loading="lazy" alt="Shoulder" src="NPC/Parts/Shoulder.png"></a><b>Shoulder</b><small>570 vertices</small><div><a href="NPC/Parts/Shoulder.png">PNG</a><a href="NPC/Parts/Shoulder.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Elbow.png"><img loading="lazy" alt="Elbow" src="NPC/Parts/Elbow.png"></a><b>Elbow</b><small>570 vertices</small><div><a href="NPC/Parts/Elbow.png">PNG</a><a href="NPC/Parts/Elbow.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Wrist.png"><img loading="lazy" alt="Wrist" src="NPC/Parts/Wrist.png"></a><b>Wrist</b><small>570 vertices</small><div><a href="NPC/Parts/Wrist.png">PNG</a><a href="NPC/Parts/Wrist.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Knee.png"><img loading="lazy" alt="Knee" src="NPC/Parts/Knee.png"></a><b>Knee</b><small>570 vertices</small><div><a href="NPC/Parts/Knee.png">PNG</a><a href="NPC/Parts/Knee.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/UpperArm.png"><img loading="lazy" alt="UpperArm" src="NPC/Parts/UpperArm.png"></a><b>UpperArm</b><small>760 vertices</small><div><a href="NPC/Parts/UpperArm.png">PNG</a><a href="NPC/Parts/UpperArm.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Forearm.png"><img loading="lazy" alt="Forearm" src="NPC/Parts/Forearm.png"></a><b>Forearm</b><small>760 vertices</small><div><a href="NPC/Parts/Forearm.png">PNG</a><a href="NPC/Parts/Forearm.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Thigh.png"><img loading="lazy" alt="Thigh" src="NPC/Parts/Thigh.png"></a><b>Thigh</b><small>760 vertices</small><div><a href="NPC/Parts/Thigh.png">PNG</a><a href="NPC/Parts/Thigh.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Shin.png"><img loading="lazy" alt="Shin" src="NPC/Parts/Shin.png"></a><b>Shin</b><small>760 vertices</small><div><a href="NPC/Parts/Shin.png">PNG</a><a href="NPC/Parts/Shin.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Torso.png"><img loading="lazy" alt="Torso" src="NPC/Parts/Torso.png"></a><b>Torso</b><small>6,808 vertices</small><div><a href="NPC/Parts/Torso.png">PNG</a><a href="NPC/Parts/Torso.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Shorts.png"><img loading="lazy" alt="Shorts" src="NPC/Parts/Shorts.png"></a><b>Shorts</b><small>3,900 vertices</small><div><a href="NPC/Parts/Shorts.png">PNG</a><a href="NPC/Parts/Shorts.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/ShortLeg.R.png"><img loading="lazy" alt="ShortLeg.R" src="NPC/Parts/ShortLeg.R.png"></a><b>ShortLeg.R</b><small>2,310 vertices</small><div><a href="NPC/Parts/ShortLeg.R.png">PNG</a><a href="NPC/Parts/ShortLeg.R.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Foot.R.png"><img loading="lazy" alt="Foot.R" src="NPC/Parts/Foot.R.png"></a><b>Foot.R</b><small>2,428 vertices</small><div><a href="NPC/Parts/Foot.R.png">PNG</a><a href="NPC/Parts/Foot.R.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/ShortLeg.L.png"><img loading="lazy" alt="ShortLeg.L" src="NPC/Parts/ShortLeg.L.png"></a><b>ShortLeg.L</b><small>2,310 vertices</small><div><a href="NPC/Parts/ShortLeg.L.png">PNG</a><a href="NPC/Parts/ShortLeg.L.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Foot.L.png"><img loading="lazy" alt="Foot.L" src="NPC/Parts/Foot.L.png"></a><b>Foot.L</b><small>2,428 vertices</small><div><a href="NPC/Parts/Foot.L.png">PNG</a><a href="NPC/Parts/Foot.L.blend">BLEND</a></div></article>
+</section>
+<h2 id="hand">Hands <em>· 06</em></h2><section class="grid">
+<article><a href="NPC/Parts/Hand.Open.R.png"><img loading="lazy" alt="Hand.Open.R" src="NPC/Parts/Hand.Open.R.png"></a><b>Hand.Open.R</b><small>13,266 vertices</small><div><a href="NPC/Parts/Hand.Open.R.png">PNG</a><a href="NPC/Parts/Hand.Open.R.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hand.Fist.R.png"><img loading="lazy" alt="Hand.Fist.R" src="NPC/Parts/Hand.Fist.R.png"></a><b>Hand.Fist.R</b><small>13,294 vertices</small><div><a href="NPC/Parts/Hand.Fist.R.png">PNG</a><a href="NPC/Parts/Hand.Fist.R.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hand.Point.R.png"><img loading="lazy" alt="Hand.Point.R" src="NPC/Parts/Hand.Point.R.png"></a><b>Hand.Point.R</b><small>14,132 vertices</small><div><a href="NPC/Parts/Hand.Point.R.png">PNG</a><a href="NPC/Parts/Hand.Point.R.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hand.Open.L.png"><img loading="lazy" alt="Hand.Open.L" src="NPC/Parts/Hand.Open.L.png"></a><b>Hand.Open.L</b><small>13,266 vertices</small><div><a href="NPC/Parts/Hand.Open.L.png">PNG</a><a href="NPC/Parts/Hand.Open.L.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hand.Fist.L.png"><img loading="lazy" alt="Hand.Fist.L" src="NPC/Parts/Hand.Fist.L.png"></a><b>Hand.Fist.L</b><small>13,294 vertices</small><div><a href="NPC/Parts/Hand.Fist.L.png">PNG</a><a href="NPC/Parts/Hand.Fist.L.blend">BLEND</a></div></article>
+<article><a href="NPC/Parts/Hand.Point.L.png"><img loading="lazy" alt="Hand.Point.L" src="NPC/Parts/Hand.Point.L.png"></a><b>Hand.Point.L</b><small>14,132 vertices</small><div><a href="NPC/Parts/Hand.Point.L.png">PNG</a><a href="NPC/Parts/Hand.Point.L.blend">BLEND</a></div></article>
+</section>
+</main><footer><a href="#top">↑ Deepu D</a> &nbsp; <a href="../SKILL.md">SKILL.md</a></footer></body></html>

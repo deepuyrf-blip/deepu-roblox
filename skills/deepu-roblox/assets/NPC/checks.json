@@ -1,0 +1,97 @@
+{
+  "blender": "4.5.9 LTS",
+  "scope": "Geometry and rig checks only. No image or video rendered.",
+  "neutral_parts": 65,
+  "characters": [
+    {
+      "id": "NPC-01",
+      "hair": "Spikes",
+      "bones": 15,
+      "controls": 23,
+      "hand_poses": 3,
+      "vertices": 151517,
+      "floor_error_mm": 2e-05
+    },
+    {
+      "id": "NPC-02",
+      "hair": "Side sweep",
+      "bones": 15,
+      "controls": 23,
+      "hand_poses": 3,
+      "vertices": 149137,
+      "floor_error_mm": 2e-05
+    },
+    {
+      "id": "NPC-03",
+      "hair": "Coils",
+      "bones": 15,
+      "controls": 23,
+      "hand_poses": 3,
+      "vertices": 163587,
+      "floor_error_mm": 2e-05
+    },
+    {
+      "id": "NPC-04",
+      "hair": "Curtains",
+      "bones": 15,
+      "controls": 23,
+      "hand_poses": 3,
+      "vertices": 153491,
+      "floor_error_mm": 2e-05
+    },
+    {
+      "id": "NPC-05",
+      "hair": "Quiff",
+      "bones": 15,
+      "controls": 23,
+      "hand_poses": 3,
+      "vertices": 153269,
+      "floor_error_mm": 2e-05
+    },
+    {
+      "id": "NPC-06",
+      "hair": "High pony",
+      "bones": 15,
+      "controls": 23,
+      "hand_poses": 3,
+      "vertices": 160309,
+      "floor_error_mm": 2e-05
+    },
+    {
+      "id": "NPC-07",
+      "hair": "Bob",
+      "bones": 15,
+      "controls": 21,
+      "hand_poses": 3,
+      "vertices": 168193,
+      "floor_error_mm": 2e-05
+    },
+    {
+      "id": "NPC-08",
+      "hair": "Waves",
+      "bones": 15,
+      "controls": 23,
+      "hand_poses": 3,
+      "vertices": 177717,
+      "floor_error_mm": 2e-05
+    },
+    {
+      "id": "NPC-09",
+      "hair": "Twin buns",
+      "bones": 15,
+      "controls": 23,
+      "hand_poses": 3,
+      "vertices": 168907,
+      "floor_error_mm": 2e-05
+    },
+    {
+      "id": "NPC-10",
+      "hair": "Braid",
+      "bones": 15,
+      "controls": 23,
+      "hand_poses": 3,
+      "vertices": 154427,
+      "floor_error_mm": 2e-05
+    }
+  ]
+}
