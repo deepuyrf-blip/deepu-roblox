@@ -1,4 +1,8 @@
-# AST Roblox Shorts · Blender Studio 7.1 Natural
+# AST Roblox Shorts · Blender Studio 7.2.1 Natural
+
+**7.2.1 · [Mistakes and prevention](prevention.md)** — New voiced briefs use `camera_rhythm:"action"` with Khronos PBR Neutral. Each word retains its timing. The camera can follow a whole action and settle before contact. For older story JSON, set `camera_rhythm` explicitly; the per-word examples below describe `"word"` mode.
+
+Run `python3 tools/check_performance.py measurements.json` from the skill directory to check measured blink, mouth and reveal samples. The public kit keeps its original Deepu D and modular NPC rigs. `template/portrait.py` provides layered eyes, gaze and mouth geometry for compatible custom face prints. It does not replace the public rigs automatically. The private cast and film assets are excluded.
 
 **Pehle har scene ka prompt likho.** Read [scene-prompts.md](scene-prompts.md) before staging. Keep the original line intact. If it contains two or three actions, write two or three separate `shots[].prompt` directions. Include the location, light, motion, emotion, camera path and handoff. Run `python3 studio.py prompts` before alignment, then check the timed sheet after `plan`. Resolve missing directions before building.
 

@@ -1,5 +1,9 @@
 # Har word ka apna shot · AST 7.1
 
+**7.2.1 · [Mistakes and prevention](prevention.md)** — New voiced briefs use `camera_rhythm:"action"` with Khronos PBR Neutral. Each word retains its timing. The camera can follow a whole action and settle before contact. For older story JSON, set `camera_rhythm` explicitly; the per-word examples below describe `"word"` mode.
+
+Run `python3 tools/check_performance.py measurements.json` from the skill directory to check measured blink, mouth and reveal samples. The public kit keeps its original Deepu D and modular NPC rigs. `template/portrait.py` provides layered eyes, gaze and mouth geometry for compatible custom face prints. It does not replace the public rigs automatically. The private cast and film assets are excluded.
+
 **“Ruk, ruk, ruk!” = 3 spoken occurrences, 3 Blender cameras, 3 visible changes.** Start on the planted foot, cut to the raised palm and finish on the listener's stop. Keep the same action running through all three views. An extra camera name, crop, roll, focus pulse or caption change cannot carry a cut by itself.
 
 ## Direct the cut from the recording

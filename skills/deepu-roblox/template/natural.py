@@ -9,7 +9,14 @@ WIDE={'wide','extreme-wide','group','bird','top','drone','two'}
 LENSES={'wide':36,'full':41,'group':35,'two':46,'medium':50,'medium-close':56,
         'cowboy':47,'three-quarter':52,'close':64,'reaction':60,'eye':58}
 
+def transform(settings):
+    name=settings.get('transform','AgX')
+    if name not in ('AgX','Khronos PBR Neutral'):
+        raise ValueError('Choose AgX or Khronos PBR Neutral for the picture transform')
+    return name
+
 def validate(settings):
+    transform(settings)
     if settings.get('look',LOOK)!=LOOK:
         raise ValueError('Set look to "natural" or remove the look field.')
     for key,default,lo,hi in (('exposure',EXPOSURE,-8,8),('shutter',SHUTTER,0,1)):

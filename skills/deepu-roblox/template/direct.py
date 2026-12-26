@@ -59,7 +59,7 @@ MOVES = ("locked", "push", "pull", "truck-left", "truck-right", "pedestal-up",
          "lead", "zoom-in", "zoom-out", "dolly-zoom", "handheld", "rack", "whip", "impact",
          "drone-in", "drone-rise", "drone-pass")
 EASE = ("smooth", "linear", "in", "out", "sine", "ramp", "hold")
-POSE = ("left", "right", "spread", "turn", "tilt", "pitch", "lean", "lift", "gaze", "sway", "bend", "twist", "elbowR", "elbowL","spreadL","spreadR","brow","wristR","wristL","hips","roll")
+POSE = ("left", "right", "spread", "turn", "tilt", "pitch", "lean", "lift", "gaze", "look_z", "sway", "bend", "twist", "elbowR", "elbowL","spreadL","spreadR","brow","wristR","wristL","hips","roll")
 FACES=tuple(dict.fromkeys((*FACES,*EXPRESSIONS,*ALIASES)))
 
 
@@ -454,6 +454,7 @@ def compile_plan(story, timing):
             notes.append(f"Take {s['id']}: inspect fast action")
     result=dict(fps=FPS, frames=count, duration=T, words=words, shots=shots, sfx=sfx, review=notes,needs_direction=unresolved,cut_mode=edit)
     result.update(lead=story.get('lead'),look=natural.LOOK,engine=story.get('engine','eevee'),
+                  transform=natural.transform(story),
                   exposure=story.get('exposure',natural.EXPOSURE),shutter=story.get('shutter',natural.SHUTTER))
     if story.get('lead'):
         result['hero_look']=cast[story['lead']]['avatar']
@@ -493,6 +494,9 @@ def compile_plan(story, timing):
 
 def rack_progress(s,frame):
     """Let both focus marks land inside the actual camera's lifetime."""
+    if 'rail' in s:
+        a,b,h=s['rail']
+        s=dict(s,f=a,stop=b,hit=h)
     if 'take' not in s:
         return ease((frame-s['hit']+5)/10)
     # A word camera normally opens *on* its hit. Centring a ten-frame
@@ -505,6 +509,9 @@ def rack_progress(s,frame):
 
 def camera(s, points, sizes, frame):
     """Return a camera pose in set coordinates. +Y is away from the default camera."""
+    if 'rail' in s:
+        a,b,h=s['rail']
+        s=dict(s,f=a,stop=b,hit=h)
     angle = s["camera"]
     if s["move"]=="locked":
         points={k:[*xy,s.get("altitude",{}).get(k,0)+s.get("floor",{}).get(k,0)] for k,xy in s["positions"].items()}
@@ -552,6 +559,9 @@ def camera(s, points, sizes, frame):
         # frames so a three-frame preposition never runs a full-length camera move.
         length=s['stop']-s['f']
         u=.68*t+.32*ease(t,s["ease"]) if length>1 else .5
+        if 'rail' in s and move=='drone-in':
+            from glide import arrival
+            u=.86*arrival(t)+.14*t
         travel=min(1.32,(length-1)/14)**.82
         v=(u-.5)*travel*math.sqrt(s['speed'])
     else:

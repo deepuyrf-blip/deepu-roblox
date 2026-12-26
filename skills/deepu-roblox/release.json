@@ -1,18 +1,18 @@
 {
   "skill": "deepu-roblox",
-  "version": "7.1.0-blender",
+  "version": "7.2.1-blender",
   "files": {
     "LICENSE": {
       "bytes": 1415,
       "sha256": "ffb53ffeb3ed4455dd47bd58793414c094a0a5a76ccd6ac8b799f4e7a6358833"
     },
     "README.md": {
-      "bytes": 15864,
-      "sha256": "42daad629e5d4e59c0d11ba69d294a7419b4a6bf6a14c720a3714534ae76ade4"
+      "bytes": 16601,
+      "sha256": "47d0e043a603ecbd2181830ab48437f86a0d1ebb7116ffb2418433c7f2748f8f"
     },
     "SKILL.md": {
-      "bytes": 18337,
-      "sha256": "ef314e6f2ccea3d9906cecc25ee328f1345a285d506ed23c6434fc934212d23f"
+      "bytes": 18071,
+      "sha256": "5ffee08d2c3a303faa37e8d502079ea41ef743ad8a0eba80d7476a7a29596233"
     },
     "api.md": {
       "bytes": 23091,
@@ -1072,7 +1072,7 @@
     },
     "template/VERSION": {
       "bytes": 14,
-      "sha256": "f777eefa7a4e0bd77ec991c1eb04117b65ecdcc36d0b444cb4f2cdeabee23ff0"
+      "sha256": "b3884dc7ec3252b951c87a1d31051455aaef2f49bbf6dbc14f5fbb722bcc3480"
     },
     "template/appearance.py": {
       "bytes": 1825,
@@ -1163,16 +1163,16 @@
       "sha256": "dc09ccee1c0c01a27d3d444ce61fca630add7336f1652fb4494ee9172e6f7752"
     },
     "template/design.py": {
-      "bytes": 50567,
-      "sha256": "a22429f71faa85ea590615eebbb443d2aaf361ea6854221f03e1d1d02ac4d7ce"
+      "bytes": 50786,
+      "sha256": "ce01270fb1c61a5c7333b0b2ac0f2b3296eb7806bea08c5e63865ff5e3a5cf8e"
     },
     "template/direct.py": {
-      "bytes": 38766,
-      "sha256": "c128246446fa9261f14d67394052f661fa78946a00016623e60158c85135f247"
+      "bytes": 39106,
+      "sha256": "82b21413355c27044c0c79aae49e5742ea073bd2331b670916fdbf16e7b70b29"
     },
     "template/film.py": {
-      "bytes": 19232,
-      "sha256": "145c45a42c34e21850eccab057d00548bb6c155bf23a5fb3d91f5422c49ee4b7"
+      "bytes": 19347,
+      "sha256": "d020bc397f1ba5115e32cf9c12d3f4913a33a43d0f399463df30ea7fd6524786"
     },
     "template/fonts/LilitaOne-Regular.ttf": {
       "bytes": 28092,
@@ -1211,8 +1211,8 @@
       "sha256": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc"
     },
     "template/framing.py": {
-      "bytes": 16002,
-      "sha256": "90ace746b276b705a6eddf4aac1a84b90c067e24b5d2af129ba85b3e92a10c75"
+      "bytes": 17200,
+      "sha256": "31ad6b3b210a13c09e01d6b00633ac2f2bf3ec9926b131414fa595b85b91824b"
     },
     "template/gestures.py": {
       "bytes": 7218,
@@ -3119,12 +3119,12 @@
       "sha256": "ec8da08f0c07568d43c489b6d2bfb72d10fbbbc2c60b02e09d191b3cb17001c7"
     },
     "template/motion_fx_blender.py": {
-      "bytes": 14100,
-      "sha256": "eb37c81390bf589273d07a26614f349244c90e1a21b4943df7c10eb4d4d7e9fe"
+      "bytes": 14477,
+      "sha256": "da5b6034e74b89feb6ea3caebd2427ec6c1b5d7934ce25b9b5957e07c6ffda37"
     },
     "template/natural.py": {
-      "bytes": 2385,
-      "sha256": "67e144aea16ed9e2b331f0df3ccb3c9abe76e8ac1858c3cbf29905ce1f2d8b1c"
+      "bytes": 2630,
+      "sha256": "9bd88e0f218d47ceb855f636aa9dea34428c2ed0e63d3e8c5a05f42cce253b5c"
     },
     "template/natural_stage.py": {
       "bytes": 13681,
@@ -4447,8 +4447,8 @@
       "sha256": "36e642a93f3f1b8bb28bc51203f20e24f48e78fdcc42f01aad6ce1f457397807"
     },
     "template/pace.py": {
-      "bytes": 40650,
-      "sha256": "bdfef92606eb77867a290d77a47853488d10c6df13afbc97b9e3437b17994a61"
+      "bytes": 41415,
+      "sha256": "21a869b7c9b29d66db2cf6c6f01d10effdd3ff94a05fe6109b6a0412eaa5a937"
     },
     "template/performance.py": {
       "bytes": 24598,
@@ -4475,8 +4475,8 @@
       "sha256": "954e352945609a5784b4a5a8a5bf13c84c74c0e6d1fdd95e871770cec0401d8e"
     },
     "template/screening.py": {
-      "bytes": 14023,
-      "sha256": "a93653999ee8e278ab6d3fcf804d7858aee2f7d9a278e8bfb78c4bae875cdf52"
+      "bytes": 14053,
+      "sha256": "c3f3a11b8fd71d54c2de89aa1e011d37d550d730a278131223f4385ad5bdf3e5"
     },
     "template/sightlines.py": {
       "bytes": 6436,
@@ -4687,8 +4687,8 @@
       "sha256": "6d77c0248222f9f3668fcfbf0c7bc6331133e814d7789cfeee5c2ba2e0a90365"
     },
     "template/word_cuts.py": {
-      "bytes": 33687,
-      "sha256": "0b1897db30dc7a340d40d0ff7441c79fe2eae4fee0807a0edb4c6f7a0411bb4f"
+      "bytes": 34021,
+      "sha256": "b84a79a2513875fed61149690a5899d0be1132b90bf1238de819d850a259180a"
     },
     "template/workers.py": {
       "bytes": 3423,
@@ -4807,8 +4807,8 @@
       "sha256": "b7fd02aceef9b5c3d7fc5ecdd7b5b157d2131b1bc5663506c3ab251fe9a29f0d"
     },
     "tools/verify_release.py": {
-      "bytes": 2218,
-      "sha256": "b50ff63ab7af02fb17cd0c536c92aefaee6a14369bad7dd32ecd4dc64d5c2a36"
+      "bytes": 2306,
+      "sha256": "19c4e503d1c7d6e84c9f39acc85436f937398e76e77f6b965b813e0ee257335f"
     },
     "town-story-examples.md": {
       "bytes": 5353,
@@ -4819,8 +4819,32 @@
       "sha256": "eff16b39106e1c518891c3b512d18b8a5af408e6bdc2f45bd6bad64e7ce114f1"
     },
     "word-shots.md": {
-      "bytes": 9178,
-      "sha256": "5b7b94bf3a22c6833f52d7dd45587e0c161c59a18ec859657131e79561d7020a"
+      "bytes": 9913,
+      "sha256": "849ebe21c96f5507c77d7af1080939609410f10b948ef192667e47c4276dbd82"
+    },
+    "tests/test_portrait.py": {
+      "bytes": 6443,
+      "sha256": "f812300096ff73e837e58fd73a2a6db1160df8f90530473298356c8bc9160446"
+    },
+    "tests/test_prevention.py": {
+      "bytes": 1173,
+      "sha256": "b938834e8c0f143e73777d22dd80f21a18bdec7c5104b7bfce9ff8178ce6b1ce"
+    },
+    "template/glide.py": {
+      "bytes": 6719,
+      "sha256": "7f939a954b5d2f6d5566df1dd3085ac583c797d236d66ac13332d3a04e6eb2d0"
+    },
+    "template/portrait.py": {
+      "bytes": 10366,
+      "sha256": "63f22f760a0c49b1bf054580c71ac40124dd150501d79d6dc6da70e8a9590599"
+    },
+    "prevention.md": {
+      "bytes": 7790,
+      "sha256": "2a264d406d2d8c486658e7c0a11648ab76d4ebc10ed65118902c9209e6436be0"
+    },
+    "tools/check_performance.py": {
+      "bytes": 2294,
+      "sha256": "261888ddbbbcddb76f43efcbfdc752c69706d2343ddada7e4bd09318cc622018"
     }
   }
 }

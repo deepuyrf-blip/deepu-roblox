@@ -49,6 +49,9 @@ class Framing:
         self.props={k:meshes(g) for k,g in props.props.items()}
         self.geom={}
         self.skinned={k for k,v in cast.items() if hasattr(v,'rig')}
+        self.morphs={o for group in self.actors.values() for o in group if o.data.shape_keys}
+        self.eye_side={o:np.array([v.co.x<0 for v in o.data.vertices])
+                       for o in self.morphs if o.name.startswith('Eyes.')}
         self.unnamed={k for k in self.skinned if not getattr(cast[k].rig,'named_meshes',False)}
         self.blocks=[(Vector((x,y,0)),Vector((X,Y,z)),name,[]) for x,y,X,Y,z,name in bounds(place)]
         self.solids=[]
@@ -113,7 +116,7 @@ class Framing:
         target_mesh=[]
         eyes={}
         track=defocus(s) and ((angle in PORTRAITS and 'target' not in s) or s['move']=='rack')
-        if self.skinned:bpy.context.view_layer.update()
+        if self.skinned or self.morphs:bpy.context.view_layer.update()
         for name,items in self.actors.items():
             head=local(self.cast[name].head,self.root).translation
             if name in watch and angle not in DETAIL:rays.append(head)
@@ -129,7 +132,7 @@ class Framing:
                         hand and s.get('protect_hands') or o.name.startswith(('Balloon','Tail')))
                 eye=track and name in (main,other) and o.name.startswith(('Face | eye.','Eyes.'))
                 if not (needed or reach or self.solids or eye):continue
-                pts=self.deformed(o) if name in self.skinned else self.xyz(o)
+                pts=self.deformed(o) if name in self.skinned or o in self.morphs else self.xyz(o)
                 if not pts.shape[1]:continue
                 if needed or reach:
                     label='head:'+name if face else 'hands:'+name if hand else 'feet:'+name if sole else None
@@ -139,11 +142,11 @@ class Framing:
                         elif o.name.startswith(('Face | eye.','Eyes.','Head','Foot','Sneaker')):
                             mark(label+':'+o.name,pts)
                 if eye:
-                    # Each Deepu eye has a mesh; modular eye pairs share one.
+                    # The two printed eyes share a surface; split at the face midline.
                     groups=[pts[:3]]
                     if o.name.startswith('Eyes.') and name not in self.skinned:
-                        midline=self.geom[o.data.name][0]
-                        groups=[pts[:3,midline<0],pts[:3,midline>=0]]
+                        left=self.eye_side[o] if o in self.eye_side else self.geom[o.data.name][0]<0
+                        groups=[pts[:3,left],pts[:3,~left]]
                     for points in groups:
                         if points.shape[1]:
                             centre=(points.min(axis=1)+points.max(axis=1))*.5
@@ -268,6 +271,19 @@ class Framing:
     def match(self,shots):
         """Fit a linked series once so a rising palm cannot abruptly shrink a face."""
         if len(shots)<2:return
+        if 'rail' in shots[0]:
+            # A continuous path must not switch to an alternate axis midway through.
+            for start in {s['rail_start'] for s in shots}:
+                run=[s for s in shots if s['rail_start']==start]
+                if len(run)<2:continue
+                candidates=[self.candidates[s['id']] for s in run]
+                common=[axis for axis in candidates[0] if all(axis in c and not c[axis]['obstruction']
+                        and len(c[axis]['views'])==s['stop']-s['f'] for c,s in zip(candidates,run))]
+                require(common,f'Path from word {start}: obstructed; reframe or add an insert')
+                for c in candidates:
+                    for axis in c:
+                        if axis!=common[0] and not c[axis]['obstruction']:
+                            c[axis]['obstruction']='blocked elsewhere on the same path'
         choices=[self.select(s)[1] for s in shots]
         factor=max(c['factor'] for c in choices)
         for s,c in zip(shots,choices):

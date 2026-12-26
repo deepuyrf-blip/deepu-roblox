@@ -48,8 +48,8 @@ def configure(scene,story,args):
     shutter=story.get('shutter',natural.SHUTTER)
     r.use_motion_blur=shutter>0
     r.motion_blur_shutter=shutter
-    scene.view_settings.view_transform="AgX"
-    scene.view_settings.look="AgX - Medium High Contrast"
+    scene.view_settings.view_transform=natural.transform(story)
+    scene.view_settings.look="AgX - Medium High Contrast" if natural.transform(story)=='AgX' else 'None'
     scene.view_settings.exposure=story.get("exposure",natural.EXPOSURE)
     scene.cycles.samples = story.get("samples",24)
     scene.cycles.use_denoising = True
@@ -284,7 +284,7 @@ def approved_scene(dest,plan,req):
     scene=bpy.context.scene
     render=scene.render
     require(scene.get('ast_revision')==plan['revision'] and scene.get('ast_cut_mode')=='word'
-            and scene.get('ast_look')=='natural' and scene.view_settings.view_transform=='AgX'
+            and scene.get('ast_look')=='natural' and scene.view_settings.view_transform==natural.transform(plan)
             and scene.get('ast_word_proof_sha256')==digest(dest/'word-proof.json'),
             'Packed scene identity or colour settings changed')
     require(not bpy.data.libraries and all(i.packed_file for i in bpy.data.images if i.source=='FILE'),
@@ -389,7 +389,7 @@ def main():
     if args.mode=="frames":
         require(plan["master_ready"] and not story.get("demo"),"Use studio.py with a locked voice for master")
         from pace import signoff
-        require(plan.get('cut_mode')=='word','Rebuild production with one shot per word')
+        require(plan.get('cut_mode')=='word','Rebuild production with a timed camera marker for each spoken occurrence')
         req=signoff(plan,dest,load(dest/'review.json'))
         scene,cams=approved_scene(dest,plan,req)
         from motion import gpu

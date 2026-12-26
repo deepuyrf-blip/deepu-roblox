@@ -225,7 +225,8 @@ def accept(archive,dest,plan,story=None):
         movie=Path(tmp)/'preview.mp4'
         with z.open('preview.mp4') as src,movie.open('wb') as out:shutil.copyfileobj(src,out)
         require(motion.digest(movie)==report['video_sha256'],'Preview hash mismatch')
-        report['review']=screen(movie,report['buffer'],req['end']-req['start']+1,req['start'],req['cuts'],plan.get('cut_mode')=='word')
+        from glide import cuts
+        report['review']=screen(movie,report['buffer'],req['end']-req['start']+1,req['start'],cuts(plan),plan.get('cut_mode')=='word')
         report.pop('sound',None)
         if story and story.get('voice') and plan.get('cut_mode')=='word':
             report['sound']=with_sound(Path(tmp),report,story,plan)

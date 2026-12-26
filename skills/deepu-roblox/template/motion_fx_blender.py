@@ -217,6 +217,13 @@ def anchor(event,row,props,report,actor):
         if hasattr(getattr(actor,'rig',None),'palm_edges'):
             a,b=actor.rig.palm_edges()
             return local(actor.body,root)@a.lerp(b,.5)
+        if hasattr(actor,'ink'):
+            edge=[]
+            for side,sign in (('R',1),('L',-1)):
+                palm=actor.ink.meshes['Hand.Open.'+side,'wrist'+side]
+                mat=local(palm,actor.body)
+                edge.append(max((mat@v.co for v in palm.data.vertices),key=lambda p:p.x*sign))
+            return local(actor.body,root)@edge[0].lerp(edge[1],.5)
         a,b=[grip(actor,key,root).translation for key in ('right','left')]
         return a.lerp(b,.5)
     if 'hand' in event:return grip(actor,event['hand'],root).translation.copy()

@@ -644,11 +644,13 @@ def design(brief,history=None,take=1,series='',tries=14):
                 break
             flags.append('Show Deepu reacting with the speaker; preserve the authored action and speech.')
         if edit=='word':
+            s['camera_rhythm']=brief.get('camera_rhythm','action' if brief.get('voice') else 'word')
+            s['transform']=brief.get('transform','Khronos PBR Neutral' if s['camera_rhythm']=='action' else 'AgX')
             for row,b in zip(lines,beats):
                 if 'shots' not in row and not camera_request(row):
                     for shot in b['shots']:
                         shot['auto_view']=deepcopy(camera_request(shot))
-            flags.append('Check every word cut against the locked recording, including short links, names and repeats.')
+            flags.append('Check every spoken mark against the locked recording, including short links, names and repeats.')
         lead.validate(s)
         for k in ('voice','music','captions','speaker_tracks','phonemes','score','foley','aliases','auto_sfx','engine','samples','exposure','shutter','fast_words','travel_props'):
             if k in brief:s[k]=brief[k]

@@ -1,9 +1,9 @@
 ---
 name: deepu-roblox
-description: "Write scene prompts first. Create, direct, preview, repair or render natural 3D Roblox-style stories and Shorts in Hindi, Hinglish or English with AST Blender Studio 6.4. Use for Deepu D, five outfits, cyan streak, gold D locket, NPCs, mobile GLBs, Blender rigs, original voice timing, one camera shot per spoken word, fast cuts, moving drone shots, tracking, handoffs, realistic acting, lighting, weather, motion effects, focus pulls and Colab previews. Use when a Short feels slow, static, cartoonish or poorly framed."
+description: "Write scene prompts first. Create, direct, preview, repair or render natural 3D Roblox-style stories and Shorts in Hindi, Hinglish or English with AST Blender Studio 7.2.1. Use for Deepu D, five outfits, cyan streak, gold D locket, NPCs, mobile GLBs, Blender rigs, original voice timing, timed words, continuous tracking, moving drone shots, tracking, handoffs, realistic acting, lighting, weather, motion effects, focus pulls and Colab previews. Use when a Short feels slow, static, cartoonish or poorly framed."
 ---
 
-# AST Roblox Shorts · Blender Studio 7.1 Natural
+# AST Roblox Shorts · Blender Studio 7.2.1 Natural
 
 `/deepu-roblox` is the entry point. This folder contains the whole production skill. If the user just opens the command with no brief or files, give a one-line introduction and an example in their language. Never start a project or GPU session just to demonstrate the command. Use `video-director`, `video-improvement` and `write-hindi-roblox-shorts` when relevant and already installed; the workflow below works independently.
 
@@ -11,7 +11,7 @@ description: "Write scene prompts first. Create, direct, preview, repair or rend
 
 Start outdoors with a fast descending drone where the subject stays readable; use a high crane indoors. Vary tracking, height and angle with each word. Keep actors alive through pauses with breathing, eye movement and weight shifts. Preserve grip, foot contact and movement across cuts. Use smooth fingerless, thumbless hands. Time VFX to the physical event: splash on wet ground, dust on dry ground, no effect for quiet dialogue. Keep the original voice, pauses, BGM and mix levels unchanged.
 
-**Har bole hue word ka apna Blender camera shot.** Keep `cut_mode:"word"` on every voiced project. Count every occurrence, including “ne”, “भी”, “the” and every repeat. A four-word line gets four distinct views. Cut on each verified onset. Give each view a visible change: which hand reaches, what moves, whose eyes turn, which result becomes clear. Key the camera, performance and active props on every frame, including pauses. Preserve the original recording, timing, speed and repetitions. Reusing a camera with a new label, a caption change, a digital crop or a frozen pose fails this rule.
+**Har word ka cue, har action ka smooth camera move.** Read [Mistakes and prevention](prevention.md) before planning and at preview and export. Keep `cut_mode:"word"` for timing. Use `camera_rhythm:"action"` for voiced briefs. Reserve `camera_rhythm:"word"` for an explicit rapid-cut request. This takes precedence over legacy shot-per-word examples.
 
 **Keep action continuous across cuts.** Read [word-shots.md](word-shots.md) before staging. Use a moving exterior drone reveal, tracking with foreground parallax, low or high angles, hand and object inserts, partner views and close reactions where they tell the story. Preserve direction and contact. For 1–4 frame words, match the subject's position and size from a new angle. Drive pace through stride, weight transfer, gaze and real prop motion. Avoid random angle changes, an endless push, cardboard sets, toy gloss and repeated idle loops. Judge the cut in motion at the original speed and again muted at phone size.
 

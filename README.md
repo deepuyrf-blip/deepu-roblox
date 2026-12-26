@@ -1,14 +1,18 @@
 # Deepu Roblox
 
+**7.2.1 · [Mistakes and prevention](skills/deepu-roblox/prevention.md)** — New voiced briefs use `camera_rhythm:"action"` with Khronos PBR Neutral. Each word retains its timing. The camera can follow a whole action and settle before contact. For older story JSON, set `camera_rhythm` explicitly; the per-word examples below describe `"word"` mode.
+
+Run `python3 tools/check_performance.py measurements.json` from the skill directory to check measured blink, mouth and reveal samples. The public kit keeps its original Deepu D and modular NPC rigs. `template/portrait.py` provides layered eyes, gaze and mouth geometry for compatible custom face prints. It does not replace the public rigs automatically. The private cast and film assets are excluded.
+
 Create original Roblox-style Shorts in Blender from a Hindi, Hinglish or English brief. Use **`/deepu-roblox`** in OpenCode or Claude Code to write a script, plan a scene around your own recording or prepare a preview.
 
 ![Deepu D in his teal, varsity, street, racer and royal outfits](docs/deepu-outfits.jpg)
 
-**AST Blender Studio 7.1 Natural** · [Download ZIP](https://github.com/deepuyrf-blip/deepu-roblox/archive/refs/heads/main.zip) · [Releases](https://github.com/deepuyrf-blip/deepu-roblox/releases) · [Blender guide](skills/deepu-roblox/README.md) · [Model guide](skills/deepu-roblox/assets/README.md)
+**AST Blender Studio 7.2.1 Natural** · [Download ZIP](https://github.com/deepuyrf-blip/deepu-roblox/archive/refs/heads/main.zip) · [Releases](https://github.com/deepuyrf-blip/deepu-roblox/releases) · [Blender guide](skills/deepu-roblox/README.md) · [Model guide](skills/deepu-roblox/assets/README.md)
 
-**7.1 public edition:** [Write a prompt for each action](skills/deepu-roblox/scene-prompts.md) before staging. One line can cross several locations. Try `school-route` for a three-location run or `wet-landing` for a splash timed to foot contact. This edition uses the public Deepu D rigs and NPC kit. The private Natural Cast library is separate.
+**7.2.1 public edition:** [Write a prompt for each action](skills/deepu-roblox/scene-prompts.md) before staging. One line can cross several locations. Try `school-route` for a three-location run or `wet-landing` for a splash timed to foot contact. This edition uses the public Deepu D rigs and NPC kit. The private Natural Cast library is separate.
 
-Every spoken occurrence gets its own keyed Blender camera. The action continues across cuts, including a reach, a handoff or the flight of a ball. The [five-second Blender study](skills/deepu-roblox/assets/Word-Shots-6.4.blend) has 13 cameras and five continuous actions. Start with the [frame guide](skills/deepu-roblox/word-shots.md) for fast Hindi connectors, moving drone shots, contact checks and preview approval.
+Each spoken occurrence keeps a timed marker. Related words can share a camera move. The action continues across cuts, including a reach, a handoff or the flight of a ball. The [five-second Blender study](skills/deepu-roblox/assets/Word-Shots-6.4.blend) has 13 cameras and five continuous actions. Start with the [frame guide](skills/deepu-roblox/word-shots.md) for fast Hindi connectors, moving drone shots, contact checks and preview approval.
 
 ## Install
 
@@ -49,7 +53,7 @@ The first command introduces the skill without starting a GPU or creating a proj
 | [Deepu D](skills/deepu-roblox/deepu.md) | Five rotating outfits with the same face, cyan forelock and gold D pendant. Blender rigs and mobile GLBs. |
 | [Supporting cast](skills/deepu-roblox/npc.md) | 10 rigged characters, 65 mix-and-match parts and 111 clothing presets. |
 | [Natural lighting](skills/deepu-roblox/look.md) | Weather, eye focus, soft shadows, textured surfaces and AgX colour management. |
-| [Word shots](skills/deepu-roblox/word-shots.md) | Moving aerials, low tracking angles, reactions and moving inserts. **7.1 public edition:** [Write a prompt for each action](skills/deepu-roblox/scene-prompts.md) before staging. One line can cross several locations. Try `school-route` for a three-location run or `wet-landing` for a splash timed to foot contact. This edition uses the public Deepu D rigs and NPC kit. The private Natural Cast library is separate.
+| [Word shots](skills/deepu-roblox/word-shots.md) | Moving aerials, low tracking angles, reactions and moving inserts. **7.2.1 public edition:** [Write a prompt for each action](skills/deepu-roblox/scene-prompts.md) before staging. One line can cross several locations. Try `school-route` for a three-location run or `wet-landing` for a splash timed to foot contact. This edition uses the public Deepu D rigs and NPC kit. The private Natural Cast library is separate.
 
 Every spoken occurrence has its own keyed Blender camera. |
 | [Motion](skills/deepu-roblox/motion-fx.md) | Speed lines, continuous trails, landing dust, focus pulls, punch zooms, camera shake, optional sparks and shockwaves. |

@@ -560,7 +560,7 @@ def cut(story, plan):
         override = word_view(w['cue'])
         if 'cut_mode' not in story and story.get('voice') and v.get('move')=='locked' and 'move' not in override:
             # Migrate old line-length stills to a small lateral detail reveal.
-            # Explicit cue.view choices and directed 6.4 locks are always respected.
+            # Explicit cue.view choices and directed word locks are always respected.
             v.update(move='truck-left' if i%2 else 'truck-right',speed=.68)
             plan['review'].append(f"Word {w['id']}: check the former locked view in motion.")
         if 'camera' in override and override['camera']!=v.get('camera'):
@@ -572,13 +572,21 @@ def cut(story, plan):
         w['evidence'].update(action_role=role, action_subject=subject)
         marks.append(dict(word=w, take=t, f=f, length=stop-f, role=role,
                           subject=subject, proof=proof, view=v))
-    shots = []
-    aerial = aerials(story, marks)
+    rhythm=story.get('camera_rhythm','word')
+    require(rhythm in ('word','action'),'camera_rhythm must be action or word')
+    plan['camera_rhythm']=rhythm
+    if rhythm=='action':
+        from glide import direct
+        shots=direct(marks,story,plan)
+    else:
+        shots = []
+        aerial = aerials(story, marks)
+        for i, mark in enumerate(marks):
+            if i in aerial:
+                mark['role'] = 'aerial'
+            shots.append(compose(mark, shots, story, plan))
     for i, mark in enumerate(marks):
-        if i in aerial:
-            mark['role'] = 'aerial'
-        s = compose(mark, shots, story, plan)
-        shots.append(s)
+        s = shots[i]
         w = mark['word']
         w.update(take=s['take'], shot=s['id'])
         acting_keys(w,s)

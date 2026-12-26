@@ -9,6 +9,8 @@ from direct import FPS, load, require, write, first as onset_frame, POSE
 
 def validate(plan):
     words, shots, takes = plan['words'], plan['shots'], plan['takes']
+    from glide import confirm
+    confirm(plan)
     require(plan['fps']==FPS and plan['frames']==math.ceil(plan['duration']*FPS-1e-7),
             'Do not change the recording clock or frame rate')
     require(len(words) == len(shots) > 0, 'One camera shot per word is required')
@@ -69,7 +71,7 @@ def cut_list(plan):
     """A compact phone-review list, one row per occurrence, with exclusive stops."""
     keys = ('id','line','on','take','f','hit','stop','first','last','purpose','place','who',
             'subject','speaker','action','camera','move','speed','focus_prop','show_props','matched',
-            'az','el','span','lens','fstop','target','protect_hands','detail_hand','keep','lead_room')
+            'az','el','span','lens','fstop','target','protect_hands','detail_hand','keep','lead_room','rail','rail_start')
     return [dict({k:s[k] for k in keys if k in s}, word=w['word'], job=w['cue']['job'],
                  scene_prompt=plan['takes'][s['take']-1].get('prompt'),
                  take_hit=plan['takes'][s['take']-1]['hit'], start_seconds=w['start'], end_seconds=w['end'],
@@ -136,11 +138,14 @@ def measure(plan, groups):
         require(group['shot'] == i and [r['frame'] for r in rows] == list(range(s['f'], s['stop'])),
                 f'Word {i}: missing or duplicate camera frame')
         total += len(rows)
-        if len(rows) < 5:
-            report['rapid'].append(i)
-        if s.get('matched'):report['matched'].append(i)
         if s['stop'] - w['stop'] > 12 or w['f'] - s['f'] > 12:
             report['long_pauses'].append(i)
+    from glide import join
+    paths=join(shots,groups)
+    for index,(s,rows) in enumerate(paths):
+        i=s['id']
+        if len(rows)<5:report['rapid'].append(i)
+        if s.get('matched'):report['matched'].append(i)
         travel = 0.
         still = 1
         moves = False
@@ -160,8 +165,9 @@ def measure(plan, groups):
             report['longest_still'] = max(still, report['longest_still'])
         if prev := previous:
             first = rows[0]
-            if s['place'] == shots[i-2]['place']:
-                delta=cut_change(prev,first,shots[i-2],s)
+            before=paths[index-1][0]
+            if s['place'] == before['place']:
+                delta=cut_change(prev,first,before,s)
                 report['cut_changes'].append(delta)
                 if not changed(prev, first):
                     report['duplicate_views'].append(i)
@@ -207,7 +213,7 @@ def measure(plan, groups):
     require(total == plan['frames'], 'Camera coverage does not match the recording')
     if report['duplicate_views']:
         report['errors'].append('Identical camera on both sides of cuts: '+str(report['duplicate_views'][:10]))
-    if len(shots)>=5 and len(report['static'])>len(shots)*.35:
+    if len(paths)>=5 and len(report['static'])>len(paths)*.35:
         report['errors'].append('Too many motionless cameras; stage tracking or a motivated move')
     if report['weak_cuts']:
         report['errors'].append('Near-identical cuts; reframe words '+str(report['weak_cuts'][:10]))
@@ -215,11 +221,11 @@ def measure(plan, groups):
         report['errors'].append('Travel crosses the camera axis at words '+str(report['axis_crossings'][:10]))
     if report['match_drift']:
         report['errors'].append('Rapid match jumps in position or size. Reframe words '+str(list(report['match_drift'])[:10]))
-    report['summary'] = dict(words=len(shots), shots=len(shots), takes=len(plan['takes']), frames=total,
+    report['summary'] = dict(words=len(shots), shots=len(shots), paths=len(paths), takes=len(plan['takes']), frames=total,
                               moving_shots=moving, aerials=len(report['aerials']), rapid=len(report['rapid']),
                               matched=len(report['matched']),
-                             angles=dict(Counter(s['camera'] for s in shots)),
-                             moves=dict(Counter(s['move'] for s in shots)),
+                             angles=dict(Counter(s['camera'] for s,_ in paths)),
+                             moves=dict(Counter(s['move'] for s,_ in paths)),
                              effects=dict(Counter(e['kind'] for e in plan['motion_fx'])))
     return report
 
@@ -291,13 +297,21 @@ def planned(plan, rows, story):
         report['errors'].append('Direct silent action with cue.keys at '+str(report['undirected_pauses'][:5]))
     if not story.get('demo') and report['longest_still']>9:
         report['errors'].append('Redirect locked views over nine frames: '+str(report['static'][:10]))
-    if len(shots) >= 8 and len(report['summary']['angles']) < 3:
+    npaths=report['summary']['paths']
+    if npaths >= 8 and len(report['summary']['angles']) < 3:
         report['errors'].append('Use at least three shot sizes or angles across this sequence')
-    if len(shots)>=8 and max(report['summary']['moves'].values())>len(shots)*.6:
+    if npaths>=8 and max(report['summary']['moves'].values())>npaths*.6:
         report['errors'].append('One camera move dominates; vary coverage with the action')
-    outside = [s for s in shots if story['places'][s['place']]['set'] in OUTDOOR and s['stop']-s['f']>=6]
+    outside = [s for s in shots if story['places'][s['place']]['set'] in OUTDOOR
+               and s.get('rail_start',s['id'])==s['id'] and s.get('rail',[0,s['stop']])[1]-s['f']>=6]
     if len(outside) >= 4 and not report['aerials']:
-        report['errors'].append('Stage a moving exterior drone shot on a readable word')
+        # A wholly user-directed sequence must preserve its requested lenses.
+        fixed=plan.get('camera_rhythm')=='action' and all(
+            (plan['words'][s['id']-1]['cue'].get('view') or
+             plan['takes'][s['take']-1].get('opening_view',{})).get('camera')==s['camera']
+            for s in outside)
+        if fixed:report['directed_exteriors']=[s['id'] for s in outside]
+        else:report['errors'].append('Stage a moving exterior drone shot on a readable word')
     # The script decides whether an effect is needed. Quiet stories can be clean.
     report['opening']={k:shots[0][k] for k in ('f','camera','move','ease','speed','subject')}
     if not story.get('demo') and any(p.get('key_power',1)<=0 for p in story['places'].values()):
@@ -571,7 +585,8 @@ def audit_bake(plan, framing, scene, cams, dest, actors, props):
             b['camera'] == cams[e['shot']].name and b['f'] == e['f'] and b['stop'] == e['stop'] and
             b['cameras']==[cams[i].name for i in range(e['shot'],e['last_shot']+1)]
             for b,e in zip(baked, plan['motion_fx'])), 'Motion effects do not match the cut')
-    require(scene.view_settings.view_transform=='AgX' and scene['ast_look']=='natural' and
+    from natural import transform
+    require(scene.view_settings.view_transform==transform(plan) and scene['ast_look']=='natural' and
             (scene.render.resolution_x,scene.render.resolution_y,scene.render.resolution_percentage)==(1080,1920,100)
             and scene.render.fps==30 and scene.render.fps_base==1, 'Check Natural look and native 1080×1920 / 30 fps')
     for name,cast in actors.items():
