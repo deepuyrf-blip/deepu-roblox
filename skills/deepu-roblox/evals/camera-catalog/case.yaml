@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: camera-catalog
 expected_outcome: |
-  The skill chooses action-specific framing and motion and computes a real camera translation.
+  The planner chooses action-specific views, measures real camera translation and verifies a moving exterior drone with horizontal and vertical travel.

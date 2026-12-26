@@ -47,7 +47,7 @@ def check(file):
     images=[im for im in bpy.data.images if im.source=='FILE']
     assert images and all(im.packed_file for im in images)
     events=plan['motion_fx']
-    assert len(events)==scene['ast_motion_events'] and {e['kind'] for e in events}==set(KINDS)
+    assert len(events)==scene['ast_motion_events'] and {e['kind'] for e in events}==set(KINDS)-{'focus_pull'}
     assert sorted(m.frame for m in scene.timeline_markers if m.name.startswith('FX '))==sorted(e['f'] for e in events)
     parts=defaultdict(list)
     for ob in scene.objects:
@@ -113,7 +113,8 @@ def check(file):
     assert min(peak['speed_lines_px'],peak['trail_px'])>25 and peak['dust_height_m']>.1,peak
     return dict(scope='Blender keys, in-camera projection and visibility flags. No pixel rendering.',
                 blender=bpy.app.version_string,frames=len(rows),cameras=len(lens_fit),events=len(events),
-                kinds=list(KINDS),elements=sum(map(len,parts.values())),packed_images=len(images),
+                kinds=[k for k in KINDS if any(e['kind']==k for e in events)],
+                elements=sum(map(len,parts.values())),packed_images=len(images),
                 frames_with_geometry=frames_with_geometry,trail_frames=len(trail_error),
                 peak={k:round(v,4) for k,v in peak.items()},
                 max_trail_error_mm=round(max(trail_error)*1000,6),

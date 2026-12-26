@@ -60,7 +60,7 @@ Percent of the running time. For 100 seconds, 10 % is 10 seconds.
 
 1. **Ten ideas** as a table: `# | In this town… | What you see | Who is in danger and why the rule can save them | The true line | Last line`. Mark your top 3 and say why: the clearest picture, a giant that really solves the danger, the funniest catch. Each idea makes a different kind of thing (an animal, weather, money, a plant, light, food, furniture, a toy, a door, a vehicle…), and none of them is one of the examples' (balloons, coins, rain).
 2. **Stop and let them pick,** or use the rule they gave you.
-3. **The script** as a table: `# | Line | Part | What we see | Words on screen`. One row per shot: 1–2 short sentences, 6–12 words, about 1.5–2.5 seconds. "Words on screen" is the number or the one key word of that row, or empty.
+3. **The script** as a table: `# | Line | Part | What we see | Words on screen`. Use one row per recording line, usually 6–12 words. "Words on screen" is the number or key word, or empty. After recording, map every word to a separate camera and an observable moment in the action. See [Word shots](word-shots.md).
 4. **The title:** the rule squeezed to 6–9 words, with the visible thing in CAPS: `In This Town, Secrets Turn Into MICE`.
 5. **Checks,** listed with a tick or a cross:
    - the rule is the first sentence and makes a visible thing
@@ -76,4 +76,4 @@ Then stop. The person reads and edits the script before any voice or video is ma
 
 ## Examples
 
-`town-story-examples.md` has three complete scripts written with this method (balloons from laughing, coins from saying thank you, rain clouds from "I'm fine"). Read one before you write. They are printed as paragraphs to read aloud; in your table, split them into one shot per row.
+`town-story-examples.md` has three complete scripts written with this method (balloons from laughing, coins from saying thank you, rain clouds from "I'm fine"). Read one before you write. They are printed as paragraphs to read aloud. Split them into recording lines in the script table.

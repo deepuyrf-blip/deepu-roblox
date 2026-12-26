@@ -9,14 +9,14 @@ Never name a game, a game platform or any brand in a title, a line, a sign or on
 - **Any story works in this look:** a school drama, a scary story, a funny skit, a "what if" world, a true story told with block people. Shape F (family comedy) is the default because it is the most proven (15 shorts with 16–42 million views each), not because it is required.
 
 ## The proven shapes (A–F here, G the chant below)
-Shape F was measured on the 15 most-viewed shorts of the biggest channel in this look (16–42 million views each); see "Shape F" below. A–E were measured on five viral shorts (30 to 118 seconds, up to 17 million views). All five open the same way: **the first sentence says the strange thing in under 3 seconds, and shot 1 already shows it happening.** Then the first 10–17 seconds show it on different people, one shot per example, before the main character arrives (15–25 % in).
+Shape F draws on 15 reference shorts; A–E draw on five. The useful opening pattern: **the first sentence says the strange thing in under three seconds, and the first shot already shows it happening.** Then show examples on different people. Keep script lines easy to record. During [word-shot direction](word-shots.md), stage each example as continuous action with a camera change on every occurrence.
 
 | Shape | Length | Narrator | Pace | What happens | Ending |
 |---|---|---|---|---|---|
 | **F. Family comedy** (the default; method below) | 35–57 s | a kid, "I" | 270–320 words a minute, sentences of 3–10 words | A family member (or a teacher) has one absurd trait. 2–3 quick proofs, then 3–6 escalating encounters; after each, the narrator roasts someone in one line. About half the words are quoted dialogue. | A twist that uses the trait one last time, or the strongest one loses to something ordinary. The punchline is the last line. |
 | **A. The rule is the rescue tool** (method further below) | 60–100 s | a kid, "I" | 250–260 words a minute, sentences of about 9 words | The town hides from the rule. Someone is in danger. The narrator uses the rule, small tries fail, the truest version makes the giant one. | A joke that brings back an earlier picture. |
 | **B. The greedy one gets caught by the rule's own words** | 90–110 s | the troublemaker, "I" ("My name is ___ and I'm the reason ___") | 250 a minute, about 9 words | The rule has an exact wording said twice early. The narrator cheats with it and wins big. Someone asks one question that turns the wording against them. | A counted punishment: "312 so far. Only 4,000 to go." |
-| **C. The town is afraid for the wrong reason** | 100–120 s | a newcomer, "I" | 215 a minute, very short sentences (about 6 words) | 8 funny habits in the first 17 s, one shot each. The newcomer breaks the rule by accident and nothing happens to them. The town panics. The scary thing turns out to be harmless and funny. | Three quick "and now…" jokes that reuse the habits, then a counted last line. |
+| **C. The town is afraid for the wrong reason** | 100–120 s | a newcomer, "I" | 215 a minute, very short sentences (about 6 words) | 8 funny habits in the first 17 s, each staged clearly. The newcomer breaks the rule by accident and nothing happens to them. The town panics. The scary thing turns out to be harmless and funny. | Three quick "and now…" jokes that reuse the habits, then a counted last line. |
 | **D. The newcomer breaks it (dark twist)** | 35–45 s | a storyteller, "he / she" | 225 a minute, long flowing sentences (about 15 words) | A new kid can't stand the rule and breaks it on purpose. One sentence shows why the rule existed. | A dark joke in one line. Nobody is shown hurt. |
 | **E. The cliffhanger** | 25–35 s | a storyteller, "he / she" | slow, 170 a minute, about 7 words | The rule, one person who is different, the rule breaks the world, a stranger says one line. | Cut off mid-event: "…but someone pressed it first." |
 
@@ -32,7 +32,7 @@ Rules for all shapes:
 
 **Title:** `My [brother / sister / dad / mom / teacher / principal] [one absurd trait]!` or `I [did one thing]... now [consequence]!`, with ONE word in caps: `My sister can UNDO anything!`, `I ate Grandma's PEPPER... now I breathe fire!`
 
-**Shape (each step is one or two lines, one shot each):**
+**Shape (each step has one or two recording lines; each word has its own shot):**
 1. **Premise, in the first second:** the title, said plainly. `My sister can undo anything.`
 2. **2–3 proof gags:** ordinary action → absurd result, usually the object suffers instead of the person. `She spilled milk. The milk climbed back in the glass.`
 3. **3–6 escalating encounters,** told as a list (`First… Then… Next… The next day…`). Raise the stakes each time: by size (a bully → a teacher → the whole city), by authority (bully → principal → police → dad) or by count (Monday → Friday, guest number one → six). Each encounter: setup line → the trait hits → a reaction → the narrator's roast.
@@ -125,7 +125,7 @@ Percent of the running time. For 100 seconds, 10 % is 10 seconds.
 
 1. **Ten ideas** as a table: `# | In this town… | What you see | Who is in danger and why the rule can save them | The true line | Last line`. Mark your top 3 and say why: the clearest picture, a giant that really solves the danger, the funniest catch. Each idea makes a different kind of thing (an animal, weather, money, a plant, light, food, furniture, a toy, a door, a vehicle…), and none of them is one of the examples' (balloons, coins, rain).
 2. **Stop and let them pick,** or use the rule they gave you.
-3. **The script** as a table: `# | Line | Part | What we see | Words on screen`. One row per shot: 1–2 short sentences, 6–12 words, about 1.5–2.5 seconds. "Words on screen" is the number or the one key word of that row, or empty.
+3. **The script** as a table: `# | Line | Part | What we see | Words on screen`. One row per recording line, usually 6–12 words. "Words on screen" is the number or key word of that row, or empty. After recording, give each timed occurrence its own camera and visible job.
 4. **The title:** the rule squeezed to 6–9 words, with the visible thing in CAPS: `In This Town, Secrets Turn Into MICE`.
 5. **Checks,** listed with a tick or a cross:
    - the rule is the first sentence and makes a visible thing

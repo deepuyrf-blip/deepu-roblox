@@ -68,8 +68,9 @@ class Casting(unittest.TestCase):
         self.assertEqual(s['cast']['Avi']['npc']['eyes'],4)
         a=plan(s)
         self.assertEqual(a,plan(s))
-        self.assertEqual([k['speaker'] for k in a['shots']],['Avi',None])
-        self.assertIn(2,a['hero_shots'])
+        self.assertEqual([k['speaker'] for k in a['takes']],['Avi',None])
+        self.assertEqual([k['speaker'] for k in a['shots']],['Avi','Avi',None,None])
+        self.assertIn(4,a['hero_shots'])
         self.assertEqual(a['hero_look'],d['hero_look'])
         self.assertEqual(len(s['places']),2)
 
@@ -104,7 +105,7 @@ class Casting(unittest.TestCase):
         s,d=design(b)
         self.assertEqual(s['lead'],'Deepu')
         self.assertEqual(s['cast']['Avi']['npc']['hair'],2)
-        self.assertEqual(plan(s)['hero_shots'],[1])
+        self.assertEqual(plan(s)['hero_shots'],[1,2])
         s['cast']['Avi']['npc']=2
         self.assertIn('2',signature(s)['hair'])
         s['beats'][0]['shots'][0].update(camera='close',keep=['Avi'])
@@ -267,7 +268,8 @@ class Assets(unittest.TestCase):
                 for key,url in attrs:
                     if key in ('src','href') and not url.startswith('#'):links.append(url)
         Parser().feed(gallery.read_text(encoding='utf8'))
-        for extension,count in (('.blend',85),('.png',92),('.glb',16)):
+        self.assertIn('Word-Shots-6.4.blend',links)
+        for extension,count in (('.blend',86),('.png',92),('.glb',16)):
             available={str(f.relative_to(gallery.parent)) for f in gallery.parent.rglob('*'+extension)}
             self.assertEqual(len(available),count)
             self.assertEqual(available,{s for s in links if s.endswith(extension)})
@@ -287,7 +289,7 @@ class Assets(unittest.TestCase):
                 if tag=='input':buttons.append(fields['id'])
                 if tag=='label':links.append(fields['for'])
                 if tag=='a' and not fields['href'].startswith('#'):raise AssertionError('Phone viewer requires external files')
-        Parser().feed((SKILL/'assets/Deepu-6.3-Phone.html').read_text(encoding='utf8'))
+        Parser().feed((SKILL/'assets/Deepu-6.4-Phone.html').read_text(encoding='utf8'))
         self.assertEqual(len(set(buttons)),92)
         self.assertEqual(links,buttons)
         self.assertEqual(len(pics),92)

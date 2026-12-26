@@ -1,10 +1,16 @@
-# AST Roblox Shorts · Blender Studio 6.3 Natural
+# AST Roblox Shorts · Blender Studio 7.1 Natural
 
-**Motion FX:** [5-second editable Blender demo](assets/Motion-6.3.blend) · [Controls and examples](motion-fx.md). Nayi stories mein action ke saath effects automatic lagte hain. Agar effects halke chahiye toh `motion_strength` ko `0.5` karo. `motion_fx` ko `"off"` karne se ye saare effects band ho jayenge.
+**Pehle har scene ka prompt likho.** Read [scene-prompts.md](scene-prompts.md) before staging. Keep the original line intact. If it contains two or three actions, write two or three separate `shots[].prompt` directions. Include the location, light, motion, emotion, camera path and handoff. Run `python3 studio.py prompts` before alignment, then check the timed sheet after `plan`. Resolve missing directions before building.
+
+Start outdoors with a fast descending drone where the subject stays readable; use a high crane indoors. Vary tracking, height and angle with each word. Keep actors alive through pauses with breathing, eye movement and weight shifts. Preserve grip, foot contact and movement across cuts. Use smooth fingerless, thumbless hands. Time VFX to the physical event: splash on wet ground, dust on dry ground, no effect for quiet dialogue. Keep the original voice, pauses, BGM and mix levels unchanged.
+
+**Har word ka apna shot.** [5-second editable Blender demo](assets/Word-Shots-6.4.blend) · [Frame guide](word-shots.md) · [Motion FX](motion-fx.md). Demo mein 13 alag cameras aur 5 continuous actions hain. F1–11 mein drone neeche aata hai. F81 se F109 tak camera badalte hue bhi ball aur dono characters ki nazar follow karo. F131 aur F139 par dono taaliyan alag check karo. Demo silent hai.
+
+**Nayi story:** Awaaz ki speed, pauses aur repetitions same rakho. `beats[].shots` se action direct karo. Har word ke liye `cues` mein ek alag visible change likho. Angle ke liye `view`, pose ke liye `pose` aur pause ke andar movement ke liye `keys` use karo. `motion_fx:"auto"` event ke hisaab se effects lagata hai. Halke effects ke liye `motion_strength` ko `0.5` karo.
 
 **Update:** Purane `deepu-roblox/` folder ka backup alag rakho. Nayi copy hamesha khaali folder mein extract karo. Projects aur outfit history skill ke bahar rakho.
 
-**Phone par:** [Teal jacket wala 3D model](assets/Deepu/Mobile/deepu-teal.glb) kisi GLB viewer mein ghuma kar dekho. [Offline gallery](assets/Deepu-6.3-Phone.html) mein 92 model references hain. Ye pehle ki photos hain. Natural lighting, camera aur depth ke liye Blender demo ka GPU preview dekho. [Saare assets](assets/index.html) · [Guide](assets/README.md)
+**Phone par:** [Teal jacket wala 3D model](assets/Deepu/Mobile/deepu-teal.glb) kisi GLB viewer mein ghuma kar dekho. [Offline gallery](assets/Deepu-6.4-Phone.html) mein 92 model references hain. Ye pehle ki photos hain. Natural lighting, camera aur depth ke liye Blender demo ka GPU preview dekho. [Saare assets](assets/index.html) · [Guide](assets/README.md)
 
 **Install:** Follow the [installation guide](https://github.com/deepuyrf-blip/deepu-roblox#install) for the OpenCode command or Claude Code. The standalone `.skill` file is a ZIP with `deepu-roblox/SKILL.md` and its supporting files. From this folder run `python3 -B tools/verify_release.py`, then `python3 -B -m unittest discover -s tests` with Pillow installed. External Blender, FFmpeg, GPU access and speech recognition models are separate.
 
@@ -18,7 +24,7 @@ This independent edition uses the `deepu-roblox` skill ID and preserves the AST 
 
 ## Start a project
 
-To reproduce the group-photo test, copy the entire `template` folder to a fresh location. Use Python 3.10+, Blender 4.5.9 LTS with glTF support, FFmpeg/FFprobe with libass and H.264, and Pillow for contact sheets. If Blender isn't on PATH, set `BLENDER` to its executable. `bpy` runs inside Blender. Colab bundles support matching Blender 4.5.9 and 5.2.3 builds. The sample uses Deepu as Kabir, Pia as a modular NPC and 36 extras.
+From `template/`, run `python3 -B studies.py word-cuts /absolute/new-project` with a fresh destination, then open that directory. Use `quick-links` for short Hindi connectors. Copying the original template without selecting a study gives the older silent group-photo exercise. Use Python 3.10+, Blender 4.5.9 LTS with glTF support, FFmpeg/FFprobe with libass and H.264, and Pillow for contact sheets. If Blender isn't on PATH, set `BLENDER` to its executable. `bpy` runs inside Blender. Colab bundles support matching Blender 4.5.9 and 5.2.3 builds.
 
 From the project directory:
 
@@ -31,7 +37,7 @@ python3 studio.py check
 python3 studio.py bake
 ```
 
-`check` builds a fresh scene without drawing. `bake` additionally writes `out/<revision>/scene.blend`. The [included demo](assets/Studio-6.3.blend) opens on the first shot. Scrub the timeline, press Numpad 0 to leave the camera or Shift + Alt + Z for overlays. Solid view shows approximate colours. Check the final materials and lighting on the GPU. The sample has illustrative word times and no recording. The scene contains animation, cameras, markers, lighting and materials; audio and captions are post-production tracks.
+`plan` writes `shot-list.json` and `pace.json` in `out/<revision>/`. Compare `plan.takes` to the physical actions and `plan.shots` to the timed words. `check` builds a scene without drawing. Inspect `pace-bake.json` and `word-proof.json` for per-frame keys, camera travel, sightlines, projected detail and contact frames. `bake` also saves the packed `scene.blend`. The [included study](assets/Word-Shots-6.4.blend) opens on the first shot. Scrub the timeline, press Numpad 0 to leave the camera or Shift + Alt + Z for overlays. Solid view shows approximate colours. Check lighting, sharpness, motion blur and pace on the GPU. The sample has illustrative word times and no recording.
 
 On an authorized render runtime, for example a Colab GPU, use:
 
@@ -46,22 +52,40 @@ Use the approved GPU for previews and masters. EEVEE Next needs an NVIDIA graphi
 From a **project copy** run:
 
 ```sh
-python3 -B studio.py bundle --range 30:52
+python3 -B studio.py bundle
 ```
 
-This bakes a scene locally with the chosen engine. It writes a matching `Colab-Motion.ipynb`, `motion-<id>.zip` and JSON receipt to `out/<revision>/`. Use an inclusive range inside the project. Choose up to 150 frames or 2–3 key shots for initial approval. Review the inputs before any upload: the Blender scene contains visible assets and word markers. Audio and transcripts from the project folder are excluded, but marker names can disclose dialogue. Use only your own trusted packed scenes.
+The command reuses the verified packed scene or bakes one locally. It writes `Colab-Motion.ipynb`, `motion-<id>.zip` and a JSON receipt to `out/<revision>/`. Word cuts select five continuous seconds of demanding action, or the whole clip if shorter. Override with an inclusive range such as `--range 1:150`. Shorter excerpts are useful for diagnosis. Approval requires a full five-second moving sample at 864×1536 or above and at least 24 samples, limited by total clip length. Review the inputs before any upload: the ZIP excludes project audio and transcript files, but markers and camera metadata can disclose dialogue and direction. Use only trusted packed scenes.
 
 1. In the approved Colab account, open the generated notebook, choose a GPU, run the cell and upload **one** matching motion ZIP. Keep the tab open during transfer. The notebook verifies the Blender archive matching the bake. Preview receipts record EEVEE temporal anti-aliasing samples or Cycles GPU denoising.
 2. A repeated upload in the same runtime reuses complete PNGs with matching dimensions and hashes. Use the exact same ZIP and notebook. A reset runtime loses its temporary cache. The halfway file records progress; keep an independent backup of frames and checkpoints for long production jobs.
-3. Save `preview-<id>.zip` locally. From that same project run `python3 -B studio.py review-motion --input /absolute/path/to/preview-<id>.zip`. The command checks the request, revision, packed scene, video hash, buffer, reported GPU, timing, frame coverage and decoded picture. Inspect `review-<id>/preview.mp4` and `screening.json`. Holds, very dark or white frames and unplanned jumps need individual review.
+3. Save `preview-<id>.zip` locally. From that same project run `python3 -B studio.py review-motion --input /absolute/path/to/preview-<id>.zip`. The command checks the request, revision, packed scene, video hash, buffer, reported GPU, timing, frame coverage and decoded picture. Inspect `review-<id>/preview.mp4` and `screening.json`. Review holds, weak cuts, brightness jumps, dark or white frames and repeated images. For a recorded film, watch `watch.mp4` with the original mix at its exact sample offset, then watch muted. Use the blank `review-template.json` to document the actual checks, findings and approval in `out/<revision>/review.json` as described in [api.md](api.md).
 
-After successful download and verification, disconnect the runtime immediately. Use `python3 -B studio.py motion --device gpu --range 30:52` when the full working project is already on the authorized GPU machine. Inspect the new view visually, including a few frames before and after each important event. Get the person's preview approval before the master.
+After successful download and verification, disconnect the runtime immediately. Use `python3 -B studio.py motion --device gpu` when the full working project is already on the authorized GPU machine. Inspect the frames around each important event. Get the person's approval of the moving picture before the master.
+
+### Split one moving preview
+
+Count the authorized runtimes with a connected GPU. For example, with five live GPUs:
+
+```sh
+python3 -B studio.py bundle --workers 5
+```
+
+Studio writes one shared input ZIP and five notebooks under `colab-<id>-5/`. Start the numbered notebooks together, one per runtime. Upload the same input ZIP to each. For 150 frames each GPU draws 30 frames. Global frame numbers, the active camera, the effect history and shutter timing survive worker boundaries. Each notebook keeps its own checkpoint. A repeat in that runtime resumes its verified frames.
+
+Each notebook returns a `part-<id>-acct-N.zip` of numbered PNGs with its receipt. Download into an empty folder. Run `python3 -B studio.py review-motion --input /path/to/part-<id>-acct-1.zip` with the actual file name as soon as each part arrives. This verifies the account's range, hashes and PNG decoding. Disconnect that runtime immediately after verification. Keep the ZIP. Once all five arrive, run:
+
+```sh
+python3 -B studio.py review-motion --input /path/to/parts-folder
+```
+
+Studio checks the combined frame order and worker receipts, then encodes the moving preview once. Complete the review of the combined clip. A single part cannot authorize a master.
 
 ## Real production
 
 See `SKILL.md` for the creative workflow and `api.md` for exact fields. The sample does not authorize a master. `python3 -m pip install faster-whisper` enables local speech recognition; alternatively import the user's checked word timestamps. `align` never replaces the locked file. A new recording requires new timing.
 
-`python3 studio.py frames --device gpu` writes individual native PNGs on your render machine. For a new runtime, transfer the full working project and the same Blender version including `out/<revision>/frames/` and its checkpoint. Resume using the identical command. `python3 studio.py finish` mixes the original take, captions, music and effects into `master.mp4`; `python3 studio.py verify` checks the downloaded copy. Save enough disk space for the PNGs. The shot plan and baked scene are distinct: if you change a pose inside the Blender UI, port that edit to project Python before using the automated renderer, which rebuilds from source.
+`python3 studio.py frames --device gpu` writes individual native PNGs from the precise packed scene that passed preview. Transfer the whole working project with its reviewed revision, scene, reports, preview, `frames/` and checkpoint. Resume using the same Blender version, engine and command. `python3 studio.py finish` checks and assembles frames and mixes the original take with requested tracks into `master.mp4`; `python3 studio.py verify` checks the downloaded copy. Save enough disk space for the PNGs. Port Blender UI edits to project Python, rebuild and review the changed revision. Editing or replacing the approved scene invalidates its approval.
 
 ### Multiple approved GPU runtimes
 
@@ -69,15 +93,16 @@ For a 300-frame film on two GPUs, give each runtime its own copy of the reviewed
 
 ## Migration
 
-Make a fresh project and bring over the recordings, exact lines, supplied models and verified timing. Use `look:"natural"` or omit the field. Use `npc.hair` for hair geometry and `hair` for its colour. A wardrobe ID changes only the print. For facial cues use `face`, `blink`, `brow`, `pose.gaze` and timed phonemes. Verify scale, wrist targets, walking paths and seat height. Build a fresh preview and keep previous projects archived.
+Make a fresh project and bring over the recordings, exact lines, supplied models and verified timing. Set `cut_mode:"word"` and `look:"natural"` or omit both. Legacy `authored` timing is for silent exercises only. Check the first view of each old action, replace repeated visual instructions and direct every extended pause. Use `npc.hair` for hair geometry and `hair` for its colour. A wardrobe ID changes only the print. For facial cues use `face`, `blink`, `brow`, `pose.gaze` and timed phonemes. Verify scale, wrist targets, walking paths and seat height. Build a fresh preview and keep previous projects archived.
 
 ## Repeat the release checks
 
-From the skill root, use an output directory outside the template. These checks build and inspect scene data locally without rendering. `tests/release-checks.json` records the original AST 6.3 benchmark before packaging for GitHub, including the original project revision IDs.
+From the skill root, use an output directory outside the template. These checks build and inspect scene data locally without rendering. `tests/release-checks.json` records the measured scope of the 7.1 checks. The synthetic scripts test planning and timing. Only actual footage can establish final visual quality.
 
 ```sh
 python3 -B tools/verify_release.py
 python3 -B -m unittest discover -s tests
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tests/word_lab.py -- ../qa-words
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tests/motion_lab.py -- assets/Motion-6.3.blend ../motion-qa.json
 python3 -B tests/story_bank.py ../story-checks.json
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P tests/natural_lab.py -- ../qa-natural
@@ -95,7 +120,9 @@ For a revised gallery, work on a copy. Run `python3 -B tools/part_refs.py`, `pyt
 - `design.py`, `casting.py`, `lead.py`, `intent.py`, `roles.py`: script interpretation, protagonist, outfit cycle, recent history and series identities.
 - `deepu.py`, `deepu_motion.py`, `npc.py`, `npc_blender.py`: rig checks, costumes, colour application, hand poses and facial controls.
 - `slate.py`: plan a folder of small drafts and materialize selected projects. See `direction.md`.
-- `studies.py`: twelve acting and prop studies plus `motion-fx`. For example, `python3 studies.py transfer ../my-transfer` creates a separate project.
+- `studies.py`: `word-cuts`, `quick-links`, `rain-focus`, twelve interaction studies and the older `motion-fx` exercise.
+- `word_cuts.py`, `pace.py`, `sightlines.py`: per-word views, timing, fitted cameras, projected evidence, sightlines and approval checks.
+- `ball_contact.py`, `prop_detail.py`, `pitch.py`: evaluated palm contact, detailed stock props and the outdoor sports set.
 - `motion.py`, `preview_colab.py`, `screening.py`: GPU motion previews, cache integrity and full decode.
 - `lipcheck.py`, `interaction.py`, `continuity.py`: mouth timing, claps, flight tracking, lift clearance and prop ownership across locations.
 - `blocking.py`, `space.py`, `business.py`, `objects.py`: speed, independent tracks, routes, ownership, contacts and seats.

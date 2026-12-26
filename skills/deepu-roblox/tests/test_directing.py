@@ -48,6 +48,7 @@ class DirectingTest(unittest.TestCase):
             list(direct.frames(c,direct.compile_plan(c,self.timing)))
 
     def test_automatic_camera_and_shot_coverage(self):
+        self.story['cut_mode']='authored'  # exercise the old clause planner separately
         for beat in self.story["beats"]:
             beat.pop("shots")
         p=direct.compile_plan(self.story,self.timing)
@@ -85,6 +86,7 @@ class DirectingTest(unittest.TestCase):
                 previous=planted
 
     def test_preset_math(self):
+        self.story['cut_mode']='authored'  # exercise every independent preset
         for field,options in (("camera",direct.ANGLES),("move",direct.MOVES),("ease",direct.EASE)):
             for option in options:
                 with self.subTest(preset=option):

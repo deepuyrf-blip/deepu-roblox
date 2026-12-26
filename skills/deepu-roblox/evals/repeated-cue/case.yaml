@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: repeated-cue
 expected_outcome: |
-  Three separate word occurrences, different poses, onset frames 4/15/27, one or more shots and 42 contiguous frame rows.
+  Three occurrences and three distinct Blender camera views on one continuous action. Hits at 4/15/27, different hand poses, and exactly 42 contiguous source frames.

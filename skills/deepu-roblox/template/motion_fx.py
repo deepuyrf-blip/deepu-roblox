@@ -4,13 +4,13 @@ import re
 from blocking import distance_at
 from direct import ease,require
 from lead import framed
-from space import OUTDOOR
+from space import OUTDOOR,PAVED
 
-KINDS=('speed_lines','trail','dust','shockwave','sparks','punch_zoom','shake')
-CAMERA=('punch_zoom','shake')
+KINDS=('speed_lines','trail','dust','splash','shockwave','sparks','punch_zoom','shake','focus_pull')
+CAMERA=('punch_zoom','shake','focus_pull')
 MODES=('auto','manual','off')
-LENGTH={'dust':14,'shockwave':12,'sparks':8,'punch_zoom':13,'shake':9,'trail':18}
-COLORS={'speed_lines':'a0ecff','trail':'48dce8','dust':'d9b58a','shockwave':'ffeaa9','sparks':'ffc251'}
+LENGTH={'dust':14,'splash':13,'shockwave':12,'sparks':8,'punch_zoom':13,'shake':9,'trail':18,'focus_pull':8}
+COLORS={'speed_lines':'a0ecff','trail':'48dce8','dust':'d9b58a','splash':'aed6e6','shockwave':'ffeaa9','sparks':'ffc251'}
 
 
 def strength(value):
@@ -36,7 +36,7 @@ def specs(value):
         seen.add(k)
         fields={'kind','frames','strength'}
         if k not in CAMERA:fields.add('color')
-        if k in ('sparks','dust','shockwave'):fields.add('at')
+        if k in ('sparks','dust','splash','shockwave'):fields.add('at')
         if k=='trail':fields.update(('hand','prop'))
         require(not set(cfg)-fields,f'motion_fx: invalid {k} fields: {sorted(set(cfg)-fields)}')
         strength(cfg.get('strength',1))
@@ -63,8 +63,9 @@ def moving_interval(track):
 
 
 def schedule(story,plan):
-    # Old projects lack this key. Preserve their picture unless explicitly directed.
-    default=mode(story.get('motion_fx','manual'))
+    # Word-cut productions get physical accents by default. Legacy studies remain manual.
+    kinetic=plan.get('cut_mode')=='word'
+    default=mode(story.get('motion_fx','auto' if kinetic else 'manual'))
     master=strength(story.get('motion_strength',1))
     plan['motion_mode']=default
     events=plan['motion_fx']=[]
@@ -87,7 +88,7 @@ def schedule(story,plan):
             k=min(1.5,scale*cfg.get('strength',1))
             if frame is None:
                 frame=shot['hit']
-                if act=='jump' and kind in ('dust','shockwave','shake'):
+                if act=='jump' and kind in ('dust','splash','shockwave','shake'):
                     frame=shot['apex']+shot['air_half']
             if kind=='speed_lines':
                 track=shot if actor==who else shot['tracks'].get(actor,{})
@@ -97,8 +98,15 @@ def schedule(story,plan):
                 frame=max(first,frame) if source=='cue' else first
                 until=min(until,last)
             length=cfg.get('frames',LENGTH.get(kind,until-frame))
+            if kinetic and kind in ('splash','dust'):
+                # The water and dust belong to the ground. A cut to the
+                # reaction must not truncate the decay or restart the impact.
+                for later in plan['shots'][shot['id']:]:
+                    if until>=frame+length or later['place']!=place or later.get('motion_fx')=='off' or \
+                            later.get('motion_strength',1)==0:break
+                    until=later['stop']
             end=min(until,frame+length)
-            if end-frame<2:
+            if end-frame<(4 if kind=='splash' else 2):
                 if source!='auto':
                     plan['review'].append(f"Shot {shot['id']}: allow more frames for {kind} at F{frame}; skipped")
                 return
@@ -126,32 +134,43 @@ def schedule(story,plan):
 
         if setting=='auto' and stop-start>=4:
             site=story['places'][place]
-            camera_ok=shot['move'] not in ('locked','rack','whip','impact','handheld','dolly-zoom') and \
-                      shot['camera'] not in ('macro','insert','pov','extreme-close')
-            if act in ('run','drive'):
-                add(dict(kind='speed_lines',strength=.82),'auto')
+            camera_ok=kinetic or (shot['move'] not in ('locked','rack','whip','impact','handheld','dolly-zoom') and
+                      shot['camera'] not in ('macro','insert','pov','extreme-close'))
+            if act in ('run','drive') and (not kinetic or shot.get('peak_speed',0)>=2.1):
+                add(dict(kind='speed_lines',strength=.46 if kinetic else .82),'auto')
             for name,track in shot['tracks'].items():
-                if track['action']=='run' and framed(name,shot):
+                if track['action']=='run' and framed(name,shot) and (not kinetic or track.get('peak_speed',0)>=2.1):
                     add(dict(kind='speed_lines',strength=.68),'auto',actor=name)
             if act in ('jump','stomp'):
-                if site['set'] in OUTDOOR and site['set']!='space' and site.get('weather') not in ('rain','snow'):
+                if site['set'] in PAVED and site.get('weather')=='rain':
+                    add(dict(kind='splash',strength=.86),'auto')
+                elif site['set'] in OUTDOOR and site['set'] not in (*PAVED,'space') and site.get('weather') not in ('rain','snow'):
                     add(dict(kind='dust',strength=.88),'auto')
-                if act=='stomp':add(dict(kind='shockwave',strength=.78),'auto')
+                if act=='stomp' and not kinetic:add(dict(kind='shockwave',strength=.78),'auto')
                 if camera_ok:add(dict(kind='shake',strength=.52 if act=='jump' else .8),'auto')
             if act=='high_five' and shot.get('contact_event'):
-                add(dict(kind='sparks',strength=.85),'auto')
+                add(dict(kind='shake' if kinetic else 'sparks',strength=.38 if kinetic else .85),'auto')
             for actor,hits in shot.get('clap_frames',{}).items():
                 if actor!=who and (actor not in shot['tracks'] or not framed(actor,shot)):continue
                 for f,next_hit in zip(hits,hits[1:]+[stop]):
-                    add(dict(kind='sparks',strength=.65),'auto',actor=actor,frame=f,until=next_hit)
-            if camera_ok and act in ('shock','reveal','catch'):
+                    add(dict(kind='punch_zoom' if kinetic else 'sparks',strength=.32 if kinetic else .65),
+                        'auto',actor=actor,frame=f,until=next_hit)
+            if camera_ok and act in (('shock','catch') if kinetic else ('shock','reveal','catch')):
                 add(dict(kind='punch_zoom',strength=.68 if act=='catch' else .95),'auto')
             if camera_ok and act in ('punch','kick'):
                 add(dict(kind='shake',strength=.72),'auto')
+            if kinetic and act=='cheer':
+                add(dict(kind='punch_zoom',strength=.58),'auto')
+            if kinetic and act in ('give','pickup','open','place','close','receive','throw','read',
+                                   'reveal','tap_screen','phone','snap_photo','handshake'):
+                add(dict(kind='focus_pull',strength=.82),'auto')
+            if kinetic and act in ('fall','knock','drop','grab'):
+                impact=shot['hit']+8 if act=='drop' else shot['hit']
+                add(dict(kind='shake',strength=.29 if act=='grab' else .46),'auto',frame=impact)
             for toss,arrival in flights:
                 if toss['place']!=place or arrival<=start or toss['frame']>=stop:continue
-                # Keep only the in-flight segment in this camera. Restart the curve at a cut.
-                add(dict(kind='trail',prop=toss['key'],strength=.9,frames=arrival-toss['frame']),
+                # The word editor reunites continuous flight segments after resolving overrides.
+                add(dict(kind='trail',prop=toss['key'],strength=.46 if kinetic else .9,frames=arrival-toss['frame']),
                     'auto',actor=toss['who'],frame=max(start,toss['frame']),until=min(stop,arrival))
         elif setting not in MODES:
             for cfg in specs(setting):add(cfg,'shot')
@@ -175,13 +194,19 @@ def camera_accent(pose,active,f):
     for event in active:
         if event['kind'] not in CAMERA:continue
         age=f-event['f']
-        t=age/(event['stop']-event['f']-1)
+        t=age/max(1,event['stop']-event['f']-1)
         k=event['strength']
         if event['kind']=='punch_zoom':
             # Two-frame attack and an eased return with a small undershoot.
-            peak=min(.5,2/(event['stop']-event['f']-1))
+            peak=min(.5,2/max(1,event['stop']-event['f']-1))
             zoom+=k*(.089*(.35+.65*ease(t/peak))*(1-ease((t-peak)/(.72-peak)))
                      -.009*math.sin(math.pi*max(0,(t-.64)/.36))**2)
+        elif event['kind']=='focus_pull':
+            # Focus just in front of the subject, settling onto the real mark
+            # within three frames. Framing applies the offset after mesh fitting.
+            shift=min(.18,.036*pose['focus'])*k*(1-ease(max(t,age/3)))
+            pose['focus_shift']=-shift
+            pose['focus']=max(.08,pose['focus']-shift)
         else:
             amp=k*(1-t)**2
             dx+=amp*.0058*math.sin(2.14*age+.65)

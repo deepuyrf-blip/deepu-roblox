@@ -42,7 +42,7 @@ def update_tracks(s,positions,headings):
         if a['distance']:headings[name]=heading(a['path'],a['distance'])
         if a['action']=='turn_around':headings[name]+=180
 
-def configure_move(m,tag,notes,unresolved):
+def configure_move(m,tag,notes,unresolved,word_cuts=False):
     """A fixed path and a fixed clock determine minimum speed. Never retime the voice."""
     from direct import require,EASE
     duration=m['stop']-m['f']
@@ -59,16 +59,31 @@ def configure_move(m,tag,notes,unresolved):
         m['mean_speed']=round(mean,4)
         m['pace']=m.get('pace','natural')
         require(m['pace'] in (*EASE,'natural'),tag+': invalid travel pace')
-        # Accelerate for ~4–7 frames, cruise, decelerate. Extra time becomes a hold.
+        # Accelerate for ~4–7 frames, cruise, then decelerate through the last plant.
         ramp=min(.20,.17/seconds)
         if m['pace']=='natural':
-            preferred=requested or NOMINAL[action]
+            preferred=requested or (NOMINAL[action]*(1.18 if word_cuts and action in ('walk','run','drive') else 1))
             minimum_time=m['distance']/preferred+.16
             active=min(seconds,max(minimum_time,.25))
             ramp=min(.23,.16/active,max(.035,1-m['distance']/active/cap))
             if requested:
                 active=min(seconds,m['distance']/requested/(1-ramp))
             m.update(move_time=active,ramp=ramp)
+            if word_cuts and not requested:
+                # Place the active stride around the verb. Preserve the full route
+                # and leave room to anticipate the start and absorb the stop.
+                delay=max(0,min(seconds-active,(m['hit']-m['f'])/30-.62*active))
+                # A short route in a long take needs visible build-up and
+                # braking. Share surplus time across both ends, then lengthen
+                # the route's active phase if either end would be empty.
+                if seconds-active>.6:
+                    lead=min(.4,max(0.,(m['hit']-m['f'])/30-.19))
+                    tail=min(.34,max(0.,(m['stop']-1-m['hit'])/30-.19))
+                    active=max(active,seconds-lead-tail)
+                    delay=min(lead,seconds-active)
+                    ramp=min(.23,.16/active,max(.035,1-m['distance']/active/cap))
+                    m.update(move_time=active,ramp=ramp)
+                m['move_delay']=max(0.,delay)
         elif requested is not None:
             raise ValueError(tag+': metres_per_second requires natural pace')
         trajectory=[distance_at(m,f) for f in range(m['f'],m['stop'])]
@@ -92,7 +107,7 @@ def distance_at(m,f):
     if m['pace']!='natural':
         u=ease((f-m['f'])/max(1,m['stop']-m['f']-1),m['pace'])
     else:
-        t=clamp((f-m['f'])/(30*m['move_time']))
+        t=clamp(((f-m['f'])/30-m.get('move_delay',0))/m['move_time'])
         r=m['ramp']
         if t<r:u=.5*t*t/r
         elif t>1-r:u=1-r-.5*(1-t)**2/r

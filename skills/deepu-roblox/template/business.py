@@ -192,10 +192,16 @@ def plan_contacts(story,plan):
             if last and last['action']=='throw':
                 last.update(end=target,flight=s['hit']-last['frame'],caught=True)
                 require(last['flight']>0,'Throw must precede the catch')
+                if plan.get('cut_mode')=='word' and ob['kind']=='ball' and not ob.get('file'):
+                    from interaction import pass_tangents
+                    pass_tangents(last,event,plan['shots'],cast)
                 for flight_shot in plan['shots'][last['shot']-1:s['id']]:
                     if flight_shot['place']!=place:continue
-                    flight_shot.setdefault('flights',[]).append(dict(key=key,start=last['frame'],end=s['hit'],
-                        a=last['target'],b=target,thrower=last['who'],catcher=who))
+                    flight=dict(key=key,start=last['frame'],end=s['hit'],a=last['target'],
+                                b=target,thrower=last['who'],catcher=who)
+                    if 'hand_velocity' in event:
+                        flight['catch_hand']=hand
+                    flight_shot.setdefault('flights',[]).append(flight)
                     if key not in flight_shot.get('show_props',[]):flight_shot.setdefault('show_props',[]).append(key)
                 if last['flight']<4:plan['needs_direction'].append(f"Shot {s['id']}: give the throw at least four frames of flight")
             elif ob.get('generated'):
@@ -248,6 +254,44 @@ def plan_contacts(story,plan):
         require(len(set(held))==len(held),place+': two initial props use the same hand')
     continuity.finish(plan)
     plan.update(props=objects,events=events,seats=seats)
+    if plan.get('cut_mode')=='word':fit_stock_grips(plan)
+
+def fit_stock_grips(plan):
+    """Place stock geometry beside the grip, leaving an unobstructed route for the wrist.
+
+    Keep supplied contact points, models and calibrated offsets intact. A replica
+    travelling with its owner must have the same handle and silhouette on return.
+    """
+    travelling={e['key'] for e in plan.get('transitions',())}
+    for place,props in plan['props'].items():
+        for key,ob in props.items():
+            kind=ob['kind']
+            if kind not in ('parcel','apple','cup') or not ob.get('generated') or ob.get('file'):continue
+            events=[e for e in plan['events'] if e['key']==key and (e['place']==place or key in travelling)]
+            if not events or any(e['action'] not in ('give','pickup','grab','place') for e in events):continue
+            if kind=='parcel':
+                ob.update(sling=True,base_offset=.6245)
+                continue
+            if key in travelling or any(e['action']=='give' for e in events):continue
+            hands={e['hand'] for e in events}
+            if len(hands)!=1 or events[0]['action'] not in ('pickup','grab'):continue
+            who=events[0]['who']
+            yaw=plan['shots'][events[0]['shot']-1]['headings'][who]
+            # The centre of the item is inboard of the reaching hand. Leave
+            # space for the fingers under the stem or through the ceramic loop.
+            sign=1 if events[0]['hand']=='right' else -1
+            dx,dy,dz=(.277,.074,-.102) if kind=='cup' else (.261,.079,-.022)
+            centre=relative([0,0],yaw,sign*dx,dy,dz)
+            old=[0,-.151,0] if kind=='cup' else [0,-.118,.113]
+            ob.update(mount=[a-b for a,b in zip(centre,old)],handle_side=-sign,handle_yaw=yaw,
+                      base_offset=(.0785 if kind=='cup' else .1615)-dz)
+
+def support_centre(ob,point):
+    x,y,z=point
+    if 'mount' in ob:
+        dx,dy,_=ob['mount']
+        return x+dx,y+dy-(.151 if ob['kind']=='cup' else .118),z-prop_bottom(ob)
+    return x,y-(.025 if ob.get('sling') else .12),z-prop_bottom(ob)
 
 def prop_bottom(ob):
     """Distance from the grip origin to the bottom of the authored geometry."""
@@ -296,4 +340,7 @@ def single_target(event,name,f):
     w=ease(1-abs(t)/max(1,event['lead'] if t<0 else event['tail']))
     if w<=0:return {}
     target=[x+side*d for x,d in zip(event['target'],event.get('offset',[0,0,0]))]
+    if 'hand_velocity' in event:
+        from interaction import pass_reach
+        target,w=pass_reach(event,t,w)
     return {event['hand'] if side==1 else event['receive']:dict(target=target,weight=w)}

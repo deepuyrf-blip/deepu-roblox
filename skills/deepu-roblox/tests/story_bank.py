@@ -57,7 +57,9 @@ def run():
             p=compile_plan(s,t)
             assert [x['line'] for x in s['beats']]==script.splitlines()
             assert [w['word'] for w in p['words']]==script.split()
-            actions=[x['action'] for x in p['shots'] if x['line']>1]
+            actions=[x['action'] for x in p['takes'] if x['line']>1]
+            assert len(p['shots'])==len(p['words']) and all(
+                s['first']==s['last']==w['shot']==w['id'] for s,w in zip(p['shots'],p['words']))
             assert actions==expected,(actions,expected)
             assert s['places'][s['beats'][0]['place']]['set']==site,site
             assert all(b['shots'] and len(b['cues'])==len(b['line'].split()) for b in s['beats'])
@@ -65,7 +67,7 @@ def run():
             assert amount==p['frames']
             flags.update(p['needs_direction'])
             sites.add(site)
-            totals.update(lines=len(s['beats']),shots=len(p['shots']),words=len(p['words']),frames=amount)
+            totals.update(lines=len(s['beats']),takes=len(p['takes']),shots=len(p['shots']),words=len(p['words']),frames=amount)
             history.append(entry)
         except Exception as exc:
             errors.append(dict(case=index,text=script,error=repr(exc)))

@@ -3,7 +3,7 @@
 One or more finished scripts for each shape in script.md. Use them to hear the voice and see the shape; never reuse their rules, names or lines. Shapes B–E were written to the pace and sentence length in the script.md table.
 
 # Shape F: family comedy (the default)
-Each runs about 40–45 seconds at 5 words a second. One line = one shot.
+Each runs about 40–45 seconds at five words a second. Lines are recording units. In [Studio 7.1](word-shots.md) direct a separate camera shot for every spoken word and keep the action moving through the cuts.
 
 ## F1. My Sister Can UNDO Anything!
 
@@ -211,7 +211,7 @@ Forever is a lot.
 And my brother still has to call me Queen. That part's fine.
 
 # Shape C: the town is afraid for the wrong reason
-About 105 seconds at 215 words a minute. Very short sentences. Eight habits first, one shot each.
+About 105 seconds at 215 words a minute. Very short sentences. Introduce eight habits, each through a sequence of word shots.
 
 ## 5. In This Town, Nobody Turns Off the LIGHT
 

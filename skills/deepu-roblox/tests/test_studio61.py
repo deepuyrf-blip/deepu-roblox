@@ -94,7 +94,7 @@ class Interactions(unittest.TestCase):
                 ('Ira clapped three times.',3),('Riya ne taali nahi bajayi.',0)]:
             s,_=design(text)
             p=compile_plan(s,clock(s['beats'],[92]))
-            lead=p['shots'][0]
+            lead=p['takes'][0]
             claps=lead.get('clap_frames',{}).get(lead['who'],[])
             self.assertEqual(len(claps),count,text)
             self.assertEqual(claps,[e['frame'] for e in p['sfx']],text)
@@ -102,7 +102,7 @@ class Interactions(unittest.TestCase):
             self.assertEqual([w['word'] for w in p['words']],text.split())
         s,_=design('Riya ne teen baar taali bajayi.\nTaali, taali, taali!\nRiya ne taali nahi bajayi.')
         p=compile_plan(s,clock(s['beats'],[90,68,88]))
-        self.assertEqual([v['action'] for v in p['shots']],['clap','clap','no'])
+        self.assertEqual([v['action'] for v in p['takes']],['clap','clap','no'])
         self.assertEqual(len(p['sfx']),6)
         self.assertEqual(len(s['places']),1)
         s,t=make('applause')

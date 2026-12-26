@@ -1,5 +1,6 @@
 {
   "demo": true,
+  "cut_mode": "word",
   "title": "The group photo · silent blocking study",
   "lang": "hi",
   "engine": "eevee",
@@ -17,20 +18,24 @@
   "places": {"square": {"set": "plaza", "time": "day", "npcs": 36,"extras":["saffron","pine","orchid","cobalt","mint","ember","sea","fx88mpvt28","s8nt6rr2h4"]}},
   "beats": [
     {"line": "Ruko, ruko, ruko!", "place": "square", "who": "Kabir", "listener": "Pia",
-     "shots": [{"on": 1, "hit": 2, "action": "stop", "face": "worried", "reaction": "squint", "speed": 0.9}],
+     "shots": [{"on": 1, "hit": 2, "action": "stop", "face": "worried", "reaction": "squint", "speed": 0.9,
+                "prompt":"Kabir brakes in the plaza. Follow his right arm up, arc to the left palm, then hold both hands in view as Pia squints."}],
      "cues": [
        {"job": "First stop signal; raise one arm", "pose": {"right": 83, "left": 3, "turn": 8}},
        {"job": "Second accent; the other arm takes over", "pose": {"right": 32, "left": 106, "turn": 17}},
        {"job": "Both palms out; hold for response", "pose": {"right": 105, "left": 114, "turn": 2}}
      ]},
     {"line": "Pia, idhar dekho!", "place": "square", "who": "Kabir", "listener": "Pia",
-     "shots": [{"on": 1, "hit": 3, "action": "point", "camera": "two", "move": "arc-right", "span":7.45, "az":-14, "face": "smirk", "reaction": "worried"}],
+     "shots": [{"on": 1, "hit": 3, "action": "point", "camera": "two", "move": "arc-right", "span":6.5, "az":-14, "face": "smirk", "reaction": "worried",
+                "prompt":"Arc past Kabir to Pia. Follow his glance toward the photo lens before his arm points at it. Leave the frame clean."}],
      "cues": [{"job":"Call to Pia", "pose":{"turn":24}}, {"job":"Gaze leads to photo lens","pose":{"gaze":-0.7,"turn":2}}, {"job":"Point forward","pose":{"turn":-13,"gaze":0}}]},
     {"line": "Kya?", "place": "square", "who": "Pia", "listener": "Kabir",
-     "shots": [{"on": 1, "action": "shock", "face": "surprise", "crowd": false, "speed": 0.55}],
+     "shots": [{"on": 1, "action": "shock", "face": "surprise", "crowd": false, "speed": 0.55,
+                "prompt":"Move close enough to catch Pia blinking, lifting her brows and tipping her head toward Kabir."}],
       "cues": [{"job":"Pia blinks and raises her eyebrows", "blink":true, "brow":0.85, "pose":{"tilt":6,"turn":8,"gaze":-0.5}}]},
     {"line": "Ab sab koodo!", "place": "square", "who": "Kabir", "listener": "Pia",
-     "shots": [{"on": 1, "hit": 3, "action": "jump", "camera": "wide", "span":8.9, "az":8, "move": "crane-up", "ease":"ramp", "face":"laugh", "reaction":"happy","chorus":["Pia"],"crowd":true,"crowd_jump":true}],
-     "cues": ["Set feet", "Bend, both arms swing", {"job":"Jump apex; the crowd cheers in a ripple","sfx":"snap"}]}
+     "shots": [{"on": 1, "hit": 3, "action": "jump", "camera": "wide", "span":8.9, "az":8, "move": "crane-up", "ease":"ramp", "face":"laugh", "reaction":"happy","chorus":["Pia"],"crowd":true,"crowd_jump":true,
+                "prompt":"Widen as the pair crouch, then rise above the plaza to reveal the crowd. Catch the photo at the top of the jump and their exchanged grins on landing."}],
+     "cues": ["Set feet", {"job":"Bend, both arms swing","view":{"camera":"drone","move":"drone-rise","az":-13,"el":45}}, {"job":"Jump apex; the crowd cheers in a ripple","sfx":"snap","view":{"camera":"group","move":"crane-up"},"keys":[{"offset":11,"job":"Glance at Pia as the feet land","pose":{"turn":14,"tilt":-3}},{"offset":19,"job":"Pia returns the grin","actor":"Pia","pose":{"turn":-19,"tilt":7,"brow":0.55}}]}]}
   ]
 }

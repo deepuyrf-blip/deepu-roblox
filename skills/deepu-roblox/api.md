@@ -1,10 +1,12 @@
-# Blender Studio 6.3 Natural · project format
+# Blender Studio 7.1 Natural · project format
 
 Start with `direction.md` for briefs, series and history, `npc.md` for modular casting and `natural.md` for acting and lighting. New random characters and extras use Deepu's neutral NPC kit. Use `python3 studio.py catalog` and `python3 library.py` for the exact lists.
 
 A project is a copy of `template/`. `story.json` is the directing source. All paths are relative to the project; copy in files rather than referencing outside it. `voice/timing.json` contains the confirmed take. `out/<revision>` separates changes to code, assets, script, captions or timing. Keep `out/` and the project together when resuming.
 
 ## Timeline
+
+Use `cut_mode:"word"` for voiced work. [Word shots](word-shots.md) covers timing, directing examples, fast links and the moving preview. An omitted `cut_mode` uses word cuts. `authored` is reserved for older silent studies; a story with `voice` rejects it.
 
 Time in seconds starts at zero. Film frames are 1-based. Frame `f` starts at `(f-1)/30`. Each interval `[f,stop)` includes `f` and excludes `stop`. Quantize word boundaries to the nearest frame; a word lasts at least one frame. The tail ends at `ceil(duration*30)`. Check colliding onsets against the voice, preserving repetitions and spoken speed.
 
@@ -27,15 +29,15 @@ The input brief accepts `lead` (`"auto"` or a cast ID), `hero_look` (one of the 
   "place": "lane", "who": "Asha", "listener": "Kavi", "speaker": "Asha",
   "shots": [{"on":1,"hit":2,"action":"stop","face":"worried","reaction":"surprise","camera":"two","move":"push","speed":0.9}],
   "cues": [
-    {"job":"Left hand lifts; eyes find Kavi","pose":{"left":88,"right":0,"turn":16}},
-    {"job":"Second hand stops him","pose":{"left":44,"right":100,"turn":4}}
+    {"job":"Left hand lifts; eyes find Kavi","pose":{"left":88,"right":0,"turn":16},"view":{"camera":"two","move":"truck-right","az":-14}},
+    {"job":"Second hand stops him","pose":{"left":44,"right":100,"turn":4},"view":{"camera":"medium","move":"arc-left","az":22,"protect_hands":true}}
   ]
 }
 ```
 
-`on` and `hit` in the **source** are local, 1-based word indices. `on` starts at 1, increases strictly and starts a new shot on that word. `hit` is inside that shot. In the **compiled plan**, `hit` is the absolute contact frame. `who`, `listener` and `speaker` can change on a shot. A null speaker is off-screen narration. For multiple speakers split shots at the speaker changes. Give actors stable IDs. The lead performs the action; the listener reacts a few frames later. `reaction` and `face`: `neutral happy surprise angry sad worried proud squint laugh fear`.
+`on` and `hit` in **source** `beats[].shots` are local, 1-based word indices. `on` starts at 1 and increases strictly. It begins a continuous take. `hit` selects the stressed word inside that take. In `plan.takes`, `hit` is the absolute action frame. `plan.shots` has a separate camera per occurrence with `first == last == id`, its own `hit` at the word onset and `take` linking the physical action. The example above gives two cameras and one stop. The first word inherits the take's explicit opening angle unless overridden. Set `cue.view` for a specific word. Change `who`, `listener` or `speaker` by beginning another take. A null speaker is off-screen narration. Keep actor IDs stable.
 
-For an initial draft, omit `shots` to split long clauses, then review the resulting choices. Every line gets at least one shot. Keyword suggestions cover a limited Hindi/Hinglish/English vocabulary. Author the final shot list, especially unrecognized verbs, quantities, negations and named objects. Omit `camera` or `move` to keep automatic decisions. A cue is a visual-job string or an object with `job`, optional `pose` and `sfx`. A text job is a directing note; the actual motion comes from shot actions, cue keys and authored geometry.
+For an initial draft, omit `shots` to suggest action ranges. Keyword suggestions cover a limited Hindi/Hinglish/English vocabulary. Author the final takes and one `cue` per word, including connectors and repeats. Give each `job` a distinct visible change; a text note alone cannot animate a character. Use `pose`, `keys`, `sfx` and `view` as needed. `keys` is an ordered list of `{"offset":7,"actor":"Kavi","job":"Turn towards the door","pose":{"turn":19}}` inside the current camera. Offsets are whole frames from the word onset. Use `pose` for zero. Keep the camera running through the original pause.
 
 ### Acting and chant sync
 
@@ -59,7 +61,7 @@ Automatic supports, an initial owner and a door closer are staging suggestions. 
 
 ### Lens and motion
 
-`design.py` starts new projects with `motion_fx:"auto"` and `motion_strength:1`. A brief, a directed shot or a word cue can control accents. Older stories without `motion_fx` use `manual`. See [Motion FX](motion-fx.md) for precedence, physical anchors, colour, duration, per-shot overrides, muted comparisons and supported values. The existing `move`, `shutter`, `effect`, `sfx` and actor timing fields keep their original meanings. `plan.json` includes `motion_mode` and a `motion_fx` event list. Each row of `frames.jsonl` lists active event IDs. `motion-fx.json` contains the schedule; Blender writes `motion-bake.json` with the selected camera, object groups and set-local samples.
+Word cuts default to `motion_fx:"auto"` and `motion_strength:1`. Silent `authored` studies default to `manual`. A brief, continuous take or word cue can control accents. See [Motion FX](motion-fx.md). `plan.json` includes `motion_mode` and a `motion_fx` event list. Each row of `frames.jsonl` lists active event IDs. `motion-fx.json` contains the schedule; Blender writes `motion-bake.json` with cameras, object groups and set-local samples.
 
 Run `python3 studio.py catalog` for the complete list. Angles:
 
@@ -74,10 +76,11 @@ Moves:
 ```
 locked push pull truck-left truck-right pedestal-up pedestal-down pan-left
 pan-right tilt-up tilt-down arc-left arc-right orbit crane-up crane-down
-follow lead zoom-in zoom-out dolly-zoom handheld rack whip impact drone-in
+follow lead zoom-in zoom-out dolly-zoom handheld rack whip impact
+drone-in drone-rise drone-pass
 ```
 
-`two`, `ots`, `reverse-ots`, `pov` and `rack` need `listener`. `reverse-ots` changes the focus subject; `pov` looks from the listener toward the lead. Place partners facing each other for over-shoulder setups. `insert`/`macro` require `target:[x,y,z]`; choose the actual location of the proof. A fixed `target` overrides normal subject tracking. Review reverse angles for missing scenery. Manually tune `az`, `el`, `roll` in degrees, `span` (vertical metres at focus), `lens` (12–200 mm), `fstop` (0.7–32), `speed` (0.1–3; travel rate/extent, not a voice speed control) and `ease` (`smooth linear in out sine ramp hold`). Use `pace` independently for walking. Real depth of field, camera positions, roll and focal length are evaluated in Blender. Camera and focus can be extended in `direct.py` for custom paths.
+`two`, `ots`, `reverse-ots`, `pov` and `rack` need `listener`. `reverse-ots` changes the focus subject; `pov` looks from the listener toward the lead. Place partners facing each other for over-shoulder setups. For `insert`/`macro`, supply `target:[x,y,z]` for a fixed detail or `focus_prop:"id"` for a moving mesh. Choose one. Exterior `drone` views need a drone path and at least six frames. Review reverse angles for missing scenery. Tune `az`, `el`, `roll` in degrees, `span` (vertical metres at focus), `lens` (12–200 mm), `fstop` (0.7–32), `speed` (0.1–3 for camera motion) and `ease` (`smooth linear in out sine ramp hold`). `lead_room` on a single actor sets horizontal space on the gaze side in frame widths (−0.24 left to +0.24 right). Use `pace` independently for walking. Blender evaluates actual focus and framing.
 
 `keep` selects cast IDs, `protect_hands:true` includes hands in a close shot, `show_props` adds named objects and `safe_margin` defaults to 0.035 per side. Blender checks the entire shot and may adjust its axis and focal length uniformly. `auto_fit:false` rejects a required adjustment. Read the final camera in `framing.json`. Check foreground occlusion, focus and expressions on actual frames.
 
@@ -109,8 +112,8 @@ Optional `score` is a list of `{"file":"audio/bg.mp3","start":0.0,"end":2.7,"vol
 
 ## Rendering and review
 
-1. `plan` → `check` → `preview` → inspect `sheet.jpg` and clean PNGs. Select nearby frames for hand contact and walk cycles. `check` verifies timing, selected moving mesh bounds, contacts and obstacle proxies. It cannot certify every collision or story meaning. `bake` saves an editable `.blend` without rendering. Scene data is regenerated for each render invocation.
-2. On approval and after both complete reviews, put `review.json` in `out/<revision>/` with `revision` equal to the folder name, `look_approved:true`, `pass1` and `pass2` containing two actual distinct findings/results. Keep the complete file-by-file review alongside it. Source changes require a fresh revision. Never populate these fields as placeholders.
+1. Run `studio.py plan`, `check`, then `bundle`. Check `pace.json`, `shot-list.json`, `pace-bake.json` and `word-proof.json`. `bake` writes an editable packed scene. `bundle` reuses a valid bake or builds one. Render the selected five seconds on an approved GPU. Use `review-motion --input /path/to/result.zip` for decoded checks and a local `watch.mp4` containing the original mix. With multiple live GPUs use [bundle --workers N](README.md#split-one-moving-preview) and pass the folder of verified parts to `review-motion`. Review all 150 frames, or the full clip when shorter, at 864×1536 or better with at least 24 samples. Stills can help resolve an individual grip or expression.
+2. After watching, approval and both complete reviews, copy `out/<revision>/review-<id>/review-template.json` to `out/<revision>/review.json`. Preserve the generated revision, shot count, preview folder, rapid and inspected word IDs and `watch_sha256`. Fill `pass1` and `pass2` with distinct findings. In `word_review`, record `meaning`, `motion` and `look`, `findings` for flagged words and `screening` for any decoded warnings. Set `look_approved:true` only on actual approval. Keep the file-by-file reviews alongside it. The approved scene, proof, recording, preview, Blender version and engine must still match. Changed sources require a new revision and review.
 3. `frames --device gpu`: use persistent storage, monitor printed progress, retain `inputs.json`, `halfway.json`, `frames/checkpoint.json`, matching images and source. Each PNG has a digest. Resume only on the same build. Transfer the snapshot while the job runs; a manifest alone is not a backup.
 4. `finish`: H.264/AAC master at native 1080×1920/30, word-synced libass overlay, optional music ducking, Foley on the contact frame. Effects: `snap click drop camera hit break pop ting whoosh-1 whoosh-2 whoosh-3`. Use `auto_sfx:false` to suppress default stomp/reveal accents. Inspect the actual soundtrack against `sfx-plan.json`.
 5. `verify`: checks hash, both tracks, count, rate, size, start times, duration and full decode. Also inspect rendered output per shot for clipping, black frames, freezes, flicker, caption overlap, camera occlusion, continuity and synchronized speech. It cannot substitute for watching and listening.

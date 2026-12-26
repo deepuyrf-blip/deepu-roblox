@@ -37,7 +37,8 @@ VOCAB={
     'read':'read reads reading padha padhi padh पढ़ा पढ़ी पढ़',
     'type':'typing typed',
     'knock':'knock knocked khatkhataya खटखटाया',
-    'look_back':'turned palta mudkar palti मुड़ा मुड़कर पलटी पलटा',
+    'look_back':'turned palta muda mudi mude mudkar palti मुड़ा मुड़ी मुड़े मुड़कर पलटी पलटा',
+    'notice':'noticed spotted dekha dekhi dekhe देखा देखी देखे',
     'shiver':'shivering shivered kaanp कांप काँप',
     'whisper':'whisper whispered फुसफुसाया',
     'snap_photo':'photographed selfie सेल्फी',
@@ -100,6 +101,19 @@ PHRASES={
     'gave back':'give','handed over':'give','fell asleep':'sleep','took out':'pickup',
     'hid face':'hide_face',
     'baith gaya':'sit','बैठ गया':'sit','khadi hui':'stand','खड़ी हुई':'stand',
+    'uth gaya':'stand','uth gayi':'stand','उठ गया':'stand','उठ गई':'stand',
+    'muskura diya':'smile','muskura di':'smile','मुस्कुरा दिया':'smile','मुस्कुरा दी':'smile',
+    'darr gaya':'shock','dar gaya':'shock','डर गया':'shock','डर गई':'shock',
+    'andar gaya':'walk','andar gayi':'walk','अंदर गया':'walk','अंदर गई':'walk',
+    'bahar nikla':'walk','bahar nikli':'walk','बाहर निकला':'walk','बाहर निकली':'walk',
+    'bahar aaya':'walk','bahar aayi':'walk','बाहर आया':'walk','बाहर आई':'walk',
+    'peeche dekha':'look_back','piche dekha':'look_back','पीछे देखा':'look_back',
+    'palat gaya':'turn_around','palat gayi':'turn_around','पलट गया':'turn_around','पलट गई':'turn_around',
+    'mud gaya':'look_back','mud gayi':'look_back','मुड़ गया':'look_back','मुड़ गई':'look_back',
+    'ruk gaya':'stop','ruk gayi':'stop','रुक गया':'stop','रुक गई':'stop',
+    'pahunch gaya':'stop','pahunch gayi':'stop','पहुँच गया':'stop','पहुँच गई':'stop',
+    'arrived at':'stop','came out':'walk','went inside':'walk','stepped outside':'walk',
+    'dar gayi':'shock','darr gayi':'shock','हाथ उठाकर':'wave','haath uthakar':'wave',
     'chal padi':'walk','चल पड़ी':'walk','chal pada':'walk','चल पड़ा':'walk',
     'took back':'receive','dropped off':'place','passed out':'fall',
     'on phone':'phone','phone par':'phone','फोन पर':'phone','फ़ोन पर':'phone',
@@ -130,16 +144,25 @@ ROLE_WORDS={
 ROLE_BY_TOKEN={clean(w):k for k,words in ROLE_WORDS.items() for w in words.split()}
 LINKS={clean(w) for w in 'but then and aur fir phir lekin magar फिर लेकिन मगर और तभी तो tabhi afterwards'.split()}
 NORMAL_PHRASES={tuple(clean(w) for w in phrase.split()):k for phrase,k in PHRASES.items()}
+STEPS={'take','takes','took','taking'}
+HAND_RAISES={'raise','raises','raised','raising','lift','lifts','lifted','lifting'}
 MOTOR={clean(t) for t in 'car cab taxi jeep bus buggy truck gaadi gadi कार गाड़ी गाडी ट्रक'.split()}
 PAIR_WORDS={'both','dono','donon','दोनों'}
 def is_pair(words):
     return any(clean(w) in PAIR_WORDS for w in words)
 GERUNDS={clean(k):v for k,v in {
     'uthakar':'pickup','uthake':'pickup','उठाकर':'pickup','उठाके':'pickup',
-    'kholkar':'open','खोलकर':'open','pakadkar':'grab','पकड़कर':'grab',
+    'kholkar':'open','खोलकर':'open','kholke':'open','खोलके':'open','pakadkar':'grab','पकड़कर':'grab',
+    'dekhkar':'notice','dekhke':'notice','देखकर':'notice','देखके':'notice',
     'daudkar':'run','दौड़कर':'run','bhagkar':'run','भागकर':'run','mudkar':'look_back',
     'मुड़कर':'look_back','बैठकर':'sit','baithkar':'sit','चलकर':'walk','chalkar':'walk',
 }.items()}
+# A voice transcript often omits commas. Restrict the extra boundaries to
+# unambiguous consecutive events; keep compound verbs, counts and repeats intact.
+SEQUENTIAL={clean(w) for w in (
+    'dauda daudi bhaaga bhaagi bhaga bhagi kooda koodi ruka ruki muda mudi muskuraya muskurai '
+    'दौड़ा दौड़ी भागा भागी कूदा कूदी रुका रुकी मुड़ा मुड़ी मुस्कुराया मुस्कुराई '
+    'ran sprinted jumped stopped turned waved smiled nodded laughed slipped fell').split()}
 
 @lru_cache(12)
 def dictionary(items):
@@ -172,10 +195,13 @@ def clauses(line,lexicon):
     ts=[clean(w) for w in raw]
     starts=[1]
     for i in range(1,len(raw)):
-        if ts[i] not in LINKS and ts[i-1] not in GERUNDS and not re.search(r'[;.!?।,]$',raw[i-1]):continue
+        adjacent=ts[i-1] in SEQUENTIAL and ts[i] in SEQUENTIAL
+        if ts[i] not in LINKS and ts[i-1] not in GERUNDS and not re.search(r'[;.!?।,]$',raw[i-1]):
+            if not adjacent or ts[starts[-1]-1] in QUESTIONS or NEGATE.intersection(ts[starts[-1]-1:i+2]):continue
         if i+1<len(ts) and ts[i] in LINKS and ts[i+1] in LINKS:continue
         left=parse(words,starts[-1],i+1,lexicon)[0]
         right=parse(words,i+1,len(words)+1,lexicon)[0]
+        if adjacent and left==right:continue
         if left not in ('talk','think') and right!='talk':starts.append(i+1)
     return [(start,stop,*parse(words,start,stop,lexicon)) for start,stop in zip(starts,starts[1:]+[len(words)+1])]
 
@@ -191,6 +217,12 @@ def parse(words,start,end,lexicon):
         if pair in NORMAL_PHRASES:
             hits=[(a,i) for a,i in hits if i not in (j,j+1)]
             hits.append((NORMAL_PHRASES[pair],j))
+    for j in range(len(terms)-2):
+        verb,determiner,noun=terms[j:j+3]
+        if verb in STEPS and determiner in ('a','one','another') and noun=='step':
+            hits.append(('walk',j))
+        if verb in HAND_RAISES and determiner in ('a','one','his','her','their') and noun=='hand':
+            hits.append(('wave',j))
     if 'up' in terms:
         for j,x in enumerate(terms):
             if x in ('pick','picks','picked','picking') and 'up' in terms[j+1:]:hits.append(('pickup',j))

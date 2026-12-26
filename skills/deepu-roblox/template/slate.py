@@ -5,7 +5,8 @@ from pathlib import Path
 import re
 from design import design,project,project_history,history_path,digest,lines_of
 from direct import compile_plan,frames,load,write,require
-from studies import clock
+from design import draft_clock
+from scene_prompts import sheet
 
 def slug(value):
     require(isinstance(value,str) and re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}',value),
@@ -36,18 +37,21 @@ def plan_many(path,dest,history,save=False):
                 story,profile=design(brief,entries,request.get('take',1),request.get('series',''))
                 lines=[r['text'] for r in lines_of(brief)]
                 require(lines==[b['line'] for b in story['beats']],'Source lines changed')
-                times=clock(story['beats'],[max(54,16*len(x.split())+12) for x in lines])
+                prompts,missing=sheet(story)
+                times=draft_clock(story)
                 plan=compile_plan(story,times)
                 require(sum(1 for _ in frames(story,plan))==plan['frames'],'Missing frame rows')
                 draft=dict(story=story,direction=profile,source_lines=lines)
                 row.update(status='draft',digest=digest(draft),lines=len(lines),words=len(plan['words']),
+                           prompts='prompts-'+key+'.md',prompts_to_write=missing,
                            lead=profile['lead'],hero_look=profile['hero_look'],
-                           opening=profile['signature']['opening'],shots=len(plan['shots']),
+                           opening=[plan['shots'][0]['camera'],plan['shots'][0]['move']],shots=len(plan['shots']),
                            review=profile['manual_checks']+plan['review'],needs_direction=plan['needs_direction'])
             except (ValueError,KeyError,TypeError,IndexError,AttributeError,OverflowError) as e:
                 report['failed']+=1
                 row.update(status='error',error=str(e))
             else:
+                (dest/row['prompts']).write_text(prompts,encoding='utf8')
                 write(dest/('draft-'+key+'.json'),draft)
                 entries.append(profile)
                 report['planned']+=1

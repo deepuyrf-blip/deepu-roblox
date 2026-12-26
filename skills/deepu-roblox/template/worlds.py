@@ -45,10 +45,28 @@ def room(root,kind,rng,colors,p):
         panel(0,5.75,2.96,9,3.4,'f0ce84')
         panel(0,5.6,2.96,8.74,3.13,'1c5548' if theme!='modern' else '395979',
               caption(('7  +  5  =  ?','A   B   C','LIFE SCIENCE','GEOMETRY')))
+        box(root,'Chalk ledge',(0,5.50,1.35),(8.9,.23,.057),'a0774a',.018,'wood')
+        for i,color in enumerate(('fff4d7','efb4a7','b6dff0')):
+            box(root,'Chalk',(-2+.215*i,5.465+.021*i,1.397),(.036,.036,.148),color,.006,
+                'matte',rot=(0,90,5-7*i),shape='cyl')
+        box(root,'Board eraser',(.81,5.49,1.44),(.38,.14,.12),'354957',.025,'felt',rot=(0,0,-6))
+        box(root,'Eraser grip',(.81,5.49,1.506),(.376,.136,.038),'ba8858',.012,'wood',rot=(0,0,-6))
         for i in range(-2,3):
             prop('table_small',i*2.9,4.68,0,1.12)
             prop('chair_A_wood',i*2.9,3.64,0,1.1,180)
-        for x in (-6.6,6.6):panel(x,5.71,3.25,2.58,3.45,'9edbee')
+        for x in (-6.6,6.6):
+            box(root,'Notice frame',(x,5.77,3.25),(2.65,.13,3.45),'91663f',.04,'wood')
+            box(root,'Notice board',(x,5.68,3.25),(2.53,.061,3.33),'44767b',.018,'felt')
+            for i in range(6):
+                px=x+(-.535 if i%2 else .52)
+                z=2.30+.96*(i//2)+.07*math.sin(i+x)
+                slip=obj(root,'Classwork',(px,5.633,z),rot=(0,5*math.sin(x+i),0))
+                box(slip,'Drawing paper',(0,0,0),(.69,.013,.81),'fff5dc',.005,'paper')
+                oval(slip,'Drawing pin',(0,-.015,.355),(.063,.047,.062),c,'rubber')
+                oval(slip,'Paper sun',(.16,-.009,.14),(.163,.006,.163),'edb248','paper')
+                for j in range(3):
+                    oval(slip,'Paper hills',((j-1)*.15,-.011-j*.004,-.19+.04*j),
+                         (.32,.005,.21+.05*j),('608fa4','598366','84ad6a')[(i+j)%3],'paper')
     elif kind in ('library','office'):
         for i in range(-4,5):
             x=i*2.0
@@ -131,15 +149,8 @@ def nature(root,kind,rng,colors):
                 box(root,'Bloom',(x,y,h),(.2,.23,.27),rng.choice(colors),0,shape='leaf')
             for x in (-8,6):tree(root,x,12.5,1.55,rng)
         if kind=='sports':
-            for x in (-3.3,3.3):
-                box(root,'Goal post',(x,12.35,1.72),(.14,.14,3.44),'f7faf5',.024)
-            box(root,'Crossbar',(0,12.35,3.44),(6.71,.14,.14),'f7faf5',.025)
-            for i in range(23):box(root,'Net',(i*.29-3.19,12.57,1.69),(.022,.028,3.36),'bfd4d3',0)
-            for i in range(12):box(root,'Net',(0,12.57,.26*i+.15),(6.5,.028,.019),'bfd4d3',0)
-            for j in range(7):
-                box(root,'Grandstand',(0,15+j, .57*j+.3),(38,1.1,.61),colors[j%5],.025)
-            for i in (-1,1):
-                box(root,'Touchline',(i*5.7,2,.005),(.1,20,.01),'fffae8',0)
+            import pitch
+            pitch.build(root,rng,colors)
     if kind=='beach':
         box(root,'Lagoon',(0,29,.012),(68,31,.022),'209fb7',0,'glass')
         for i in range(25):
@@ -171,6 +182,31 @@ def nature(root,kind,rng,colors):
             oval(root,'Rocket nose',(x,15,9.4),(2.77,2.77,4.4),c)
             for k in (-1,1):box(root,'Fin',(x+1.6*k,15,1.3),(.52,1.9,3.33),c,.12,rot=(0,-27*k,0))
 
+def entrance(root,p):
+    """Open wrought-iron leaves. Keep the foreground lane and crowd rows unobstructed."""
+    y=12.28 if p.get('npcs') else 4.35
+    night=p.get('time')=='night'
+    for side in (-1,1):
+        pier=obj(root,'Entrance · school pier',(side*2.75,y,0))
+        box(pier,'Entrance · brickwork',(0,0,1.51),(.71,.71,3.02),'bb795b',.042,'brick')
+        for z,w,h in ((.19,.86,.38),(2.91,.83,.13),(3.05,.91,.16),(3.17,.75,.09)):
+            box(pier,'Entrance · limestone',(0,0,z),(w,w,h),'dcbf94',.025,'stone')
+        box(pier,'Entrance · lamp collar',(0,0,3.26),(.28,.28,.10),'25434b',.02,'metal',shape='cyl')
+        oval(pier,'Entrance · lamp',(0,0,3.49),(.38,.38,.45),'ffd89c' if night else 'e2eee7',
+             'light' if night else 'glass')
+        gate=obj(root,'Entrance · open gate',(side*2.355,y-.19,0),rot=(0,0,-side*51))
+        iron='25444a'
+        for z in (.28,.62,2.04):
+            box(gate,'Entrance · rail',(-side*1.135,0,z),(2.27,.089,.069),iron,.018,'metal')
+        for j in range(13):
+            x=-side*(.025+.185*j)
+            top=2.25+.415*math.sin(.5*math.pi*j/12)**2
+            box(gate,'Entrance · spindle',(x,0,(top+.17)*.5),(.05,.05,top-.17),iron,.006,'metal',shape='cyl')
+            oval(gate,'Entrance · finial',(x,0,top+.02),(.082,.082,.133),'c2995a','metal')
+        for z in (.43,1.91):
+            box(pier,'Entrance · hinge',(-side*.398,-.19,z),(.144,.144,.235),iron,.016,'metal',shape='cyl')
+
+
 def district(root,kind,rng,colors,p):
     a,b,c,d,e=colors
     if kind in ('city','downtown'):
@@ -201,6 +237,7 @@ def district(root,kind,rng,colors,p):
                 for i in (-1,1):
                     oval(root,'Produce',(x-1.56+.35*j,12.91+.23*i,1.42),(.32,.32,.35),rng.choice(('d2372c','f8ab24','8cc637')))
     if kind=='campus':
+        entrance(root,p)
         for x in (-5,-3,3,5):
             box(root,'Pillar',(x,13.7,3.52),(.65,.65,7),'f8dfbb',.07,'stone',shape='cyl')
         box(root,'Academy sign',(0,13.7,7.32),(12,1.5,1.75),b,.05)
@@ -252,15 +289,33 @@ def effects(root,p,rng,total):
         for j in range(max(1,min(320,p.get('particles',120)))):
             x,y=rng.uniform(-7,7),rng.uniform(1.9,11.5)
             if kind in ('sparks','smoke'):x,y=p.get('source',[2.8,3.4])[:2]
-            mat='light' if kind in ('snow','sparks') else 'matte'
+            mat='water' if kind=='rain' else 'light' if kind in ('snow','sparks') else 'matte'
             color=rng.choice(PALETTES['candy']) if kind=='confetti' else col
-            ob=box(root,'Air · '+kind,(0,0,0),dims,color,0,mat,shape='box' if kind=='confetti' else 'leaf')
+            ob=box(root,'Air · '+kind,(0,0,0),dims,color,0,mat,
+                   shape='round' if kind=='rain' else 'box' if kind=='confetti' else 'leaf')
+            if kind=='rain':
+                # A steady slant and staggered lifetimes stop the whole shower pulsing together.
+                # The return to cloud height happens only while the droplet is invisible.
+                cycle=22+j%7
+                width=.62+.095*(j%5)
+                ob.visible_shadow=False
+                ob.rotation_euler.y=-math.atan(.66/8)
+                for start in range(1-rng.randrange(cycle),total+1,cycle):
+                    for age in (0,2,cycle-3,cycle-1):
+                        u=age/(cycle-1)
+                        ob.location=(x+u*.66,y,8*(1-u))
+                        k=0 if age in (0,cycle-1) else width
+                        ob.scale=(k,k,k*23/cycle)
+                        for field in ('location','scale'):ob.keyframe_insert(field,frame=start+age)
+                for curve in ob.animation_data.action.fcurves:
+                    for key in curve.keyframe_points:key.interpolation='LINEAR'
+                continue
             for start in range(1-rng.randrange(cycle),total+1,cycle):
                 for age in (0,cycle//2,cycle-1):
                     u=age/(cycle-1)
                     up=kind in ('smoke','sparks')
                     ob.location=(x+u*.66+math.sin(j)*.2,y,(u if up else 1-u)*(3 if up else 8))
-                    ob.rotation_euler.y=(-.1 if kind=='rain' else u*5+j)
+                    ob.rotation_euler.y=u*5+j
                     k=(.001 if age in (0,cycle-1) else 1.5 if up else 1)
                     ob.scale=(k,k,k)
                     for field in ('location','rotation_euler','scale'):ob.keyframe_insert(field,frame=start+age)

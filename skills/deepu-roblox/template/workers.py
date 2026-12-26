@@ -16,7 +16,15 @@ def assignment(plan,dest,worker,span):
         require(1<=a<=b<=plan['frames'],'Frame range outside the approved timeline')
     return folder,range(a,b+1)
 
-def collect(dest,plan):
+def approved_config(config,plan,request):
+    require(request and isinstance(config,list) and len(config)==4 and
+            config[0]==request['revision']==plan['revision'] and config[3]==request['blend_sha256'] and
+            config[1].split()[:1]==[request['blender']] and request['engine']==plan['engine'] and
+            config[2] in (('BLENDER_EEVEE','BLENDER_EEVEE_NEXT') if request['engine']=='eevee' else ('CYCLES',)),
+            'Master frames must come from the inspected Blender file, engine and version')
+
+
+def collect(dest,plan,request=None):
     """Stage the ordered sequence only once all per-account files and hashes agree."""
     root=dest/'frames'
     workers=sorted(d for d in root.glob('acct-*') if d.is_dir())
@@ -26,10 +34,12 @@ def collect(dest,plan):
     for folder in workers:
         point=load(folder/'checkpoint.json')
         if config is None:config=point['config']
-        require(isinstance(config,list) and len(config)==3 and point['config']==config and config[0]==plan['revision'],
+        require(isinstance(config,list) and len(config)==(4 if plan.get('cut_mode')=='word' else 3)
+                and point['config']==config and config[0]==plan['revision'],
                 'Mixed Blender builds, engines or revisions')
         require(config[2] in (('BLENDER_EEVEE','BLENDER_EEVEE_NEXT') if plan['engine']=='eevee' else ('CYCLES',)),
                 'Frame engine differs from the approved scene')
+        if plan.get('cut_mode')=='word':approved_config(config,plan,request)
         for key,sha in point['hashes'].items():
             require(key.isdecimal() and str(int(key))==key and 1<=int(key)<=plan['frames'],'Bad worker frame number')
             path=folder/f'{int(key):06d}.png'
@@ -40,6 +50,8 @@ def collect(dest,plan):
     for i in range(1,plan['frames']+1):
         require(str(i) in found,f'Missing worker frame {i}')
         src,sha=found[str(i)]
+        if plan.get('cut_mode')=='word' and i>1:
+            require(sha!=found[str(i-1)][1],f'Identical source pictures at frames {i-1} and {i}')
         dst=root/src.name
         require(not dst.exists() or good_png(dst,(1080,1920),sha),f'Conflicting master frame {i}')
     for src,sha in found.values():

@@ -209,7 +209,7 @@ def shot_choices(action,idx,partner,genre):
     if action in ('read','eat','eat_at_face','phone','drink','selfie','tap_screen'):
         return [('cowboy','push'),('medium','locked'),('medium','arc-right'),('medium-close','pull')]
     if action in ('wave','stop','point','clap','shrug','bow'):return BODY[:2]+TALK[:3]
-    if action in ('search','shiver','whisper','look_back','slump'):return REACTION[1:]+TALK[1:4]
+    if action in ('search','shiver','whisper','look_back','notice','slump'):return REACTION[1:]+TALK[1:4]
     if idx==0 and genre=='mystery':return [('three-quarter','push'),('wide','crane-down'),('medium','arc-right'),('cowboy','push')]
     if idx==0 and genre=='emotion':return [('medium-close','push'),('close','locked'),('medium','pull'),('three-quarter','arc-left')]
     if idx==0:return OPEN
@@ -333,11 +333,16 @@ def design(brief,history=None,take=1,series='',tries=14):
     content=digest(brief)
     # Switching accents on the same take must not recast or restage it.
     layout_brief=deepcopy(brief)
-    for key in ('look','exposure','shutter'):layout_brief.pop(key,None)
+    from word_cuts import camera_request,mode as cut_mode
+    edit=cut_mode(brief)
+    for key in ('look','exposure','shutter','cut_mode'):layout_brief.pop(key,None)
     def strip_fx(data):
         if isinstance(data,dict):
             data.pop('motion_fx',None)
             data.pop('motion_strength',None)
+            data.pop('view',None)
+            data.pop('prompt',None)
+            data.pop('prompts',None)
     strip_fx(layout_brief)
     for row in layout_brief['lines']:
         if not isinstance(row,dict):continue
@@ -360,7 +365,7 @@ def design(brief,history=None,take=1,series='',tries=14):
     require(type(brief.get('continue_look',False)) is bool,'continue_look must be true or false')
     hero,outfit=lead.select(brief,names,subjects,history,serial,inferred)
     groups=[clauses(r['text'],ACTIONS) if not any(k in r for k in ('shots','action','hit')) and len(set(t))>1 else [] for r,t in zip(lines,tokens)]
-    # A repeated chant stays in one shot so the palms can reopen between accents.
+    # Palms reopen on one continuous take, even when the camera cuts on every clap.
     for i,t in enumerate(tokens):
         if intents[i][0]=='clap' and all(x in CLAP_TERMS for x in t[intents[i][1]-1:]):
             groups[i]=[]
@@ -509,6 +514,8 @@ def design(brief,history=None,take=1,series='',tries=14):
             if act in ('talk','custom','reveal') or act in CONTACT or act in ('open','close','pickup','place','give','throw','sit'):
                 flags.append(f'{i+1}: block {act} and check resulting state')
             if obj:cut['object']=obj
+            for k in ('subject','focus_prop'):
+                if k in r:cut[k]=r[k]
             for k in ('camera','move','span','az','el','roll','lens','face','reaction','prop','object','hand','to','to_at','contact','chorus','target','tracks','seat','delivery','metres_per_second','pace','speed','energy','receive_hand','crowd','crowd_jump','safe_margin','protect_hands','also_pickup','also_release','show_props','keep','sfx','rise','ease','fstop','cut_pose','hold_cut','auto_fit','allow_fast','open_profile','support','clap_on','clap_count','clear_supports','follow_flight'):
                 if k in r:cut[k]=r[k]
             words=r['text'].split()
@@ -563,17 +570,42 @@ def design(brief,history=None,take=1,series='',tries=14):
                 cuts.append(next_cut)
                 for j in range(start_word,stop):
                     cues[j-1]['job']=f"{next_who}: {verb} · {words[j-1]}"
-                flags.append(f'{i+1}.{index}: verify second action {verb} and its timing')
+                flags.append(f'{i+1}.{index}: verify action {len(cuts)} ({verb}) and its timing')
             if 'shots' in r:
                 cuts=deepcopy(r['shots'])
                 require(cuts and cuts[0].get('on')==1,'Explicit shots must start on word 1')
                 for j,custom in enumerate(cuts):
                     subject=custom.get('who',who)
-                    if 'to' in custom:positions[where][subject]=custom['to']
-                    if custom.get('object'):context[where]=custom['object']
+                    site=custom.get('place',where)
+                    require(isinstance(site,str) and site,f'Line {i+1}: give the shot a place ID')
+                    if site not in places:
+                        settings=brief.get('places',{}).get(site,{})
+                        location=settings.get('set',site)
+                        require(location in SETS,f'Line {i+1}: unknown shot place {site!r}; define its set in places')
+                        local_weather='clear' if location in INDOOR else weather
+                        place_rng=Random(int(digest([serial or seed,location,site])[:12],16))
+                        config=dict(set=location,time=light,palette=palette,npcs=0,weather=local_weather,
+                                    theme=place_rng.choice(['bright','heritage','garden','modern']),
+                                    set_seed=place_rng.randrange(2**31),key_side=places[where].get('key_side',1))
+                        config.update(deepcopy(settings))
+                        places[site]=config
+                        positions[site]={n:config.get('at',{}).get(n,c['at']) for n,c in cast.items()}
+                        flags.append(f'{i+1}.{custom["on"]}: match the exit, entrance and prop grip at {site}')
+                    require(subject in places[site].get('actors',cast),f'Line {i+1}: add {subject} to {site}')
+                    if 'to' in custom:positions[site][subject]=custom['to']
+                    if custom.get('object'):context[site]=custom['object']
                     for w in range(custom['on']-1,cuts[j+1]['on']-1 if j+1<len(cuts) else len(words)):
                         cues[w].pop('pose',None)
                         cues[w]['job']=f"{subject}: {custom.get('action','review')} · {words[w]}"
+            if 'prompts' in r or 'prompt' in r:
+                require(not ('prompts' in r and 'prompt' in r),f'Line {i+1}: use prompt or prompts')
+                supplied=r['prompts'] if 'prompts' in r else [r['prompt']]
+                require(isinstance(supplied,list) and len(supplied)==len(cuts) and
+                        all(isinstance(x,str) and x.strip() for x in supplied),
+                        f'Line {i+1}: supply one prompt for each of the {len(cuts)} actions, or specify shots')
+                for item,text in zip(cuts,supplied):
+                    require(item.get('prompt',text)==text,f'Line {i+1}: conflicting prompts')
+                    item['prompt']=text
             for j,item in enumerate(cuts):
                 for key in ('motion_fx','motion_strength'):
                     if key in r:item.setdefault(key,deepcopy(r[key]))
@@ -590,10 +622,10 @@ def design(brief,history=None,take=1,series='',tries=14):
                     if len(hits)>1 or count:
                         flags.append(f'{i+1}: check clap count, contact frames and recovery against the take')
                 for person,tr in item.get('tracks',{}).items():
-                    if tr.get('to'):positions[where][person]=tr['to']
+                    if tr.get('to'):positions[item.get('place',where)][person]=tr['to']
             beats.append(dict(line=r['text'],who=who,listener=partner,speaker=r.get('speaker',who if not brief.get('narrated') and cast[who].get('speaking',True) else None),place=where,
                               shots=cuts,cues=deepcopy(r.get('cues',cues))))
-        s=dict(title=brief.get('title','New story'),lang=lang,engine='eevee',samples=24,
+        s=dict(title=brief.get('title','New story'),lang=lang,engine='eevee',samples=24,cut_mode=edit,
                lead=hero or False,look=natural.LOOK,exposure=natural.EXPOSURE,shutter=natural.SHUTTER,
                motion_fx=mode(brief.get('motion_fx','auto')),motion_strength=strength(brief.get('motion_strength',1)),
                seed=seed,draft=True,genre=genre,cast=cast,places=places,beats=beats,travel_props=True)
@@ -611,6 +643,12 @@ def design(brief,history=None,take=1,series='',tries=14):
                 b['shots'][0]['keep']=list(dict.fromkeys(n for n in (b['who'],b.get('listener'),hero) if n))
                 break
             flags.append('Show Deepu reacting with the speaker; preserve the authored action and speech.')
+        if edit=='word':
+            for row,b in zip(lines,beats):
+                if 'shots' not in row and not camera_request(row):
+                    for shot in b['shots']:
+                        shot['auto_view']=deepcopy(camera_request(shot))
+            flags.append('Check every word cut against the locked recording, including short links, names and repeats.')
         lead.validate(s)
         for k in ('voice','music','captions','speaker_tracks','phonemes','score','foley','aliases','auto_sfx','engine','samples','exposure','shutter','fast_words','travel_props'):
             if k in brief:s[k]=brief[k]
@@ -662,10 +700,16 @@ def project_history(path,save):
     finally:
         if lock:lock.close()
 
+def draft_clock(story):
+    """Shared illustrative timing only. Production uses the complete original take."""
+    from studies import clock
+    quick=story.get('cut_mode','word')=='word'
+    counts=[max(30 if quick else 54,(9 if quick else 16)*len(b['line'].split())+12) for b in story['beats']]
+    return clock(story['beats'],counts)
+
 def project(dest,story,profile,source_lines):
     """Materialize only the selected design. A failed copy leaves no partial project."""
-    import shutil,tempfile
-    from studies import clock
+    import shutil,tempfile,scene_prompts
     root=Path(__file__).resolve().parent
     dest=Path(dest).expanduser().resolve()
     require(not dest.is_relative_to(root) and not dest.exists(),'Choose a new directory outside the template')
@@ -674,6 +718,7 @@ def project(dest,story,profile,source_lines):
     with tempfile.TemporaryDirectory(prefix='.ast-build-',dir=dest.parent) as temp:
         stage=Path(temp)/'project'
         stage.mkdir()
+        scene_prompts.write_draft(story,stage)
         for name in ('audio','fonts','kits','outfits','textures','vehicles'):
             shutil.copytree(root/name,stage/name)
         for src in [root/'VERSION',*root.glob('*.py')]:shutil.copy2(src,stage/src.name)
@@ -681,7 +726,7 @@ def project(dest,story,profile,source_lines):
         write(stage/'source-lines.json',source_lines)
         if not story.get('voice'):
             story=dict(story,demo=True)
-            write(stage/'voice/timing.json',clock(story['beats'],[max(54,16*len(b['line'].split())+12) for b in story['beats']]))
+            write(stage/'voice/timing.json',draft_clock(story))
         write(stage/'story.json',story)
         write(stage/'direction.json',profile)
         require(not dest.exists(),'Project already exists')
@@ -724,8 +769,11 @@ def main():
             dest.mkdir(parents=True,exist_ok=True)
             out=dest/'story.json'
             if out.is_file() and load(out)!=story:raise ValueError('Edited draft already exists; choose a different take')
+            import scene_prompts
+            scene_prompts.write_draft(story,dest)
             write(out,story);write(dest/'direction.json',profile)
         if args.reserve:history.append(profile)
+    print('Scene prompts:',out.parent/'scene-prompts.md')
     print('Draft:',out,'\nReview roles, lines, poses and contact before adopting. No recording or project overwritten.')
     if profile['lead']:print('Deepu D:',profile['lead'],profile['hero_look'],profile['look'])
     print('Closest recent similarity:',profile['closest_recent_similarity'], 'against',profile['history_size'],'plans')

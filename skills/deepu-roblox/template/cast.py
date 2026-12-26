@@ -64,6 +64,15 @@ class Player:
                 prop=dict(prop,at=prop.get("grip_at",tuple(Vector(prop.get("at",(0,0,-.59)))+Vector((0,0,.59)))))
             import_asset(hand,prop)
 
+    def key_gaze(self,q,f):
+        """Retarget the face after grip fitting, leaving solved arms and legs untouched."""
+        self.head.rotation_euler=tuple(map(radians,(q['pitch'],q['tilt'],q['turn'])))
+        self.head.keyframe_insert('rotation_euler',frame=f)
+        if hasattr(self,'rig'):
+            self.rig.key_gaze(q,f)
+        else:
+            self.ink.expression(q,f)
+
     def key(self,at,q,f,held=None):
         self.base.location = (*at[:2],at[2]+q["lift"])
         self.base.rotation_euler.z = radians(q["yaw"])
@@ -116,9 +125,10 @@ def crowd(root,p,plan,place,seed):
     total = p.get("npcs",0)
     slots=lanes(p)
     rows=max(1,len({slot[2] for slot in slots}))
-    triggers = [s["hit"] for s in plan["shots"] if s["place"]==place and
+    from direct import takes
+    triggers = [s["hit"] for s in takes(plan) if s["place"]==place and
                 s.get("crowd",s["action"] in ("shock","cheer","jump","stomp"))]
-    jumps = [s.get("apex",s["hit"]) for s in plan["shots"] if s["place"]==place and s.get("crowd_jump")]
+    jumps = [s.get("apex",s["hit"]) for s in takes(plan) if s["place"]==place and s.get("crowd_jump")]
     if not total:return
     from design import PALETTES
     stock=npc_blender.library()

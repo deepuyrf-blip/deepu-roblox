@@ -134,11 +134,18 @@ def mix(story,plan,dest):
     write(dest/'mix-cues.json',dict(sample_rate=48000,effects=points))
 
 
-def preflight(dest,plan):
-    from workers import collect
-    collect(dest,plan)
+def preflight(dest,plan,request=None):
+    from workers import collect,approved_config
+    collect(dest,plan,request)
     checkpoint=load(dest/"frames/checkpoint.json")
     require(checkpoint["config"][0]==plan["revision"],"Wrong frame revision")
+    if plan.get('cut_mode')=='word':
+        approved_config(checkpoint['config'],plan,request)
+        require(set(checkpoint['hashes'])=={str(i) for i in range(1,plan['frames']+1)},
+                'Check source frame coverage against the approved timeline')
+        duplicates=[i for i in range(2,plan['frames']+1)
+                    if checkpoint['hashes'][str(i)]==checkpoint['hashes'][str(i-1)]]
+        require(not duplicates,'Identical source pictures at frames '+str(duplicates[:10]))
     require(not (dest/'frames'/f"{plan['frames']+1:06d}.png").exists(),'Unexpected frame after the approved timeline')
     for i in range(1,plan["frames"]+1):
         path=dest/f"frames/{i:06d}.png"
@@ -162,14 +169,19 @@ def verify(path,plan):
         require(abs(float(stream["start_time"]))<.02,"Track start offset")
     subprocess.run(["ffmpeg","-v","error","-xerror","-nostdin","-i",str(path),"-map","0:v","-map","0:a","-f","null","-"],check=True)
     from screening import screen
-    review=screen(path,[1080,1920],plan['frames'],1,[s['f'] for s in plan['shots']])
+    review=screen(path,[1080,1920],plan['frames'],1,[s['f'] for s in plan['shots']],plan.get('cut_mode')=='word')
+    require(not review.get('identical_frames'),'Repeated decoded master pictures: '+str(review.get('identical_frames',[])[:10]))
     return dict(sha256=sha(path),audio=a["duration"],video=v["duration"],frames=plan["frames"],fps=FPS,revision=plan["revision"],
                 picture_review=review)
 
 
 def finish(story,plan,dest):
-    preflight(dest,plan)
+    from pace import signoff
+    req=signoff(plan,dest,load(dest/'review.json'))
+    preflight(dest,plan,req)
+    require(sha(story['voice'])==plan['voice_sha256'],'Voice changed before export')
     mix(story,plan,dest)
+    require(sha(story['voice'])==plan['voice_sha256'],'Voice changed during export')
     temp=dest/"pending.mp4"
     cmd=["ffmpeg","-nostdin","-y","-v","error","-framerate",str(FPS),"-start_number","1","-i",str(dest/"frames/%06d.png"),
          "-i",str(dest/"mix.wav"),"-map","0:v:0","-map","1:a:0"]

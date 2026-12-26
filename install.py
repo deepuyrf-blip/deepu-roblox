@@ -27,7 +27,8 @@ def checksum(file):
 def inventory(client):
     manifest = REPO / SKILL / "release.json"
     data = json.loads(manifest.read_text(encoding="utf-8"))
-    if data["skill"] != NAME or data["version"] != "6.3.0-blender":
+    if (data["skill"] != NAME or data["version"] != "7.1.0-blender" or
+            (REPO / SKILL / "template/VERSION").read_text().strip() != data["version"]):
         raise ValueError("Unexpected skill or release version.")
     files = {SKILL / "release.json": checksum(manifest)}
     for filename, entry in data["files"].items():
@@ -35,7 +36,10 @@ def inventory(client):
         if rel.anchor or ".." in rel.parts or "\\" in filename or ":" in filename:
             raise ValueError(f"Unsafe manifest path: {filename}")
         files[SKILL / rel] = entry["sha256"]
-    for required in ("SKILL.md", "template/studio.py", "template/VERSION", "LICENSE"):
+    for required in ("SKILL.md", "template/studio.py", "template/VERSION", "LICENSE",
+                     "scene-prompts.md", "template/scene_prompts.py", "word-shots.md", "template/word_cuts.py", "template/pace.py", "template/ball_contact.py",
+                     "template/sightlines.py", "template/pitch.py", "template/prop_detail.py",
+                     "assets/Word-Shots-6.4.blend", "assets/Deepu-6.4-Phone.html", "tests/word_lab.py"):
         if SKILL / required not in files:
             raise ValueError(f"Missing manifest entry: {required}")
     if client == "opencode":

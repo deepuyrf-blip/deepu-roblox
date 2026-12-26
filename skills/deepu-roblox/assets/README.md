@@ -1,8 +1,8 @@
-# Deepu D · 6.3 Natural asset guide
+# Deepu D · 7.1 Natural asset guide
 
-[Model gallery](index.html) · [Phone par saari photos](Deepu-6.3-Phone.html) · [Deepu ke 5 looks](Deepu/Deepu-5-Looks.jpg) · [NPC lineup](NPC/NPC-10.jpg) · [Faces](NPC/NPC-Faces.jpg) · [Hands](NPC/NPC-Hands.jpg)
+[Har word ka shot](Word-Shots-6.4.blend) · [Model gallery](index.html) · [Phone par saari photos](Deepu-6.4-Phone.html) · [Deepu ke 5 looks](Deepu/Deepu-5-Looks.jpg) · [NPC lineup](NPC/NPC-10.jpg) · [Faces](NPC/NPC-Faces.jpg) · [Hands](NPC/NPC-Hands.jpg)
 
-ZIP ko poora extract karo. `index.html` se models aur original PNGs kholo. Phone par `Deepu-6.3-Phone.html` akele bhi chalega. Usmein saari 92 photos ki halki copies hain. Photo badi karne ke liye tap karo, band karne ke liye dobara tap karo. GLB dekhne ke liye compatible 3D viewer aur rig edit karne ke liye Blender 4.5 LTS use karo.
+ZIP ko poora extract karo. `index.html` se models aur original PNGs kholo. Phone par `Deepu-6.4-Phone.html` akele bhi chalega. Usmein saari 92 photos ki halki copies hain. Photo badi karne ke liye tap karo, band karne ke liye dobara tap karo. GLB dekhne ke liye compatible 3D viewer aur rig edit karne ke liye Blender 4.5 LTS use karo.
 
 | Folder / file | Kya milega |
 |---|---|
@@ -16,7 +16,8 @@ ZIP ko poora extract karo. `index.html` se models aur original PNGs kholo. Phone
 | `NPC/Parts/` | 65 alag `.blend` files aur 65 matching PNG references. Jaise `Hair.08.blend` + `Hair.08.png`. |
 | `NPC/index.json` · `NPC/references.json` | Part IDs, vertex counts, material channels, shape keys aur PNG crop ka source. |
 | `Deepu/source/` · `NPC/source/` | Dono kits ka Blender Python source. Rebuild sirf backup copy mein karo. |
-| `Studio-6.3.blend` | Editable silent example: Deepu as Kabir, Pia, 36 extras, 4 cameras aur 144 frames. Timeline scrub karke blocking dekho. |
+| [Word-Shots-6.4.blend](Word-Shots-6.4.blend) | 5 seconds, 13 cameras aur 8 effects. F1–11 par drone, F81 par release, F109 par catch aur F131/139 par do alag taaliyan. [Frame guide](../word-shots.md). |
+| `Studio-6.3.blend` | Purana silent example: Deepu as Kabir, Pia, 36 extras, 4 cameras aur 144 frames. Timeline scrub karke blocking dekho. |
 | [Motion-6.3.blend](Motion-6.3.blend) | Deepu aur Riya ka 150-frame silent example. Frame 15 par run, 62 par landing, 81–108 mein ball flight, 109 par catch aur 131/139 par taali. [Motion controls](../motion-fx.md). |
 
 **NPC parts:** 10 hairstyles + 10 eyes/brows + 10 noses + 10 mouths + 19 body pieces + 6 hand variants = 65. Hands mein dono sides ke open, fist aur point hain. Grey masters par permanent colour mat lagana. Scene mein har actor ka colour, outfit aur seed alag save hota hai. Same actor ko har shot mein same ID do. Gold D locket aur cyan streak Deepu ke liye rakho.

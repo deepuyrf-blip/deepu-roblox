@@ -155,18 +155,21 @@ class Expression:
                      for k in ('eyes','mouth')}
         self.hands=[None,None]
 
-    def key(self,q,f):
+    def expression(self,q,f):
         for group,values in npc.weights(q,self.speaking).items():
             for shape in self.shapes[group][1:]:
                 shape.value=values.get(shape.name,0)
                 shape.keyframe_insert('value',frame=f)
+
+    def key(self,q,f):
+        self.expression(q,f)
         for i,(s,l,hand) in enumerate(SIDES):
             gesture=q.get('action')
             used=hand in q.get('npc_grips',())
             point=(gesture=='point' and hand=='right' and q[hand]>24)
             fist=used or gesture in ('punch','run','drive','fight','stomp')
             mode='Fist' if fist else 'Point' if point else 'Open'
-            if q.get('clapping'):mode='Open'
+            if q.get('clapping') or hand in q.get('open_palms',()):mode='Open'
             if mode!=self.hands[i]:
                 for variant in HANDS:
                     ob=self.meshes[f'Hand.{variant}.{l}','wrist'+l]

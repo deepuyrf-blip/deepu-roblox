@@ -19,6 +19,63 @@ def rgb(s):
 SURFACES={p.stem for p in Path("textures").glob("*.jpg") if not p.stem.endswith("_n")}
 # These six finishes are procedural. Their original terrain files are excluded.
 ARCHIVED={'rock','slate','ground','mud','leafygrass','glacier'}
+# Finish: texture cycles per metre, base roughness, relief depth, colour variation.
+# Use object coordinates so the grain follows a tossed prop through camera cuts.
+DETAIL={'leather':(136,.72,.0021,.17),'paper':(155,.86,.00042,.07),
+        'ceramic':(44,.42,.00038,.045),'fruit':(83,.48,.0012,.21),
+        'rubber':(97,.74,.00093,.09),'linen':(118,.79,.0011,.14)}
+
+
+def character_grain(actors):
+    """Break up uniform highlights on the Blender scene copies of the stock rigs.
+
+    Reuse the deformation-stable grain that drives each material's normal.
+    Preserve the supplied prints, eye shaders, jewellery and exact swatch at
+    the midpoint. Do not touch an imported custom rig or the kit on disk.
+    """
+    amounts={'skin':(.036,.045),'cloth':(.11,.067),'cotton':(.09,.056),
+             'knit':(.12,.055),'leather':(.095,.075),'rubber':(.07,.048),
+             'shoe':(.08,.04),'hair':(.085,.061)}
+    materials={slot.material for cast in actors.values() for actor in cast.values()
+               if hasattr(actor,'npc') or getattr(getattr(actor,'rig',None),'named_meshes',False)
+               for mesh in actor.base.children_recursive if mesh.type=='MESH'
+               for slot in mesh.material_slots if slot.material}
+    for mat in sorted(materials,key=lambda m:m.name):
+        finish=mat.get('ast_finish')
+        if finish not in amounts or mat.get('ast_grain') or not mat.use_nodes:continue
+        tree=mat.node_tree
+        shader=tree.nodes.get('Principled BSDF')
+        if not shader:continue
+        inputs=shader.inputs
+        rough=inputs['Roughness']
+        if rough.is_linked:continue
+        if finish in ('cotton','knit','cloth'):
+            # Broad fibre highlights at grazing angles without a plastic clear coat.
+            inputs['Sheen Weight'].default_value={'knit':.16,'cotton':.09,'cloth':.07}[finish]
+            inputs['Sheen Roughness'].default_value=.68
+            inputs['Coat Weight'].default_value=0.
+        grain=next((n for n in tree.nodes if n.type=='TEX_NOISE'),None)
+        if grain is None:continue
+        shade,variation=amounts[finish]
+        mean=rough.default_value
+        mat.roughness=mean
+        remap=tree.nodes.new('ShaderNodeMapRange')
+        remap.label='Natural · fibre roughness'
+        remap.location=(shader.location.x-330,shader.location.y-580)
+        remap.inputs['To Min'].default_value=max(.32,mean-variation)
+        remap.inputs['To Max'].default_value=min(.97,mean+variation)
+        tree.links.new(grain.outputs['Fac'],remap.inputs[0])
+        tree.links.new(remap.outputs[0],rough)
+        base=inputs['Base Color']
+        if not base.is_linked:
+            tint=tree.nodes.new('ShaderNodeMixRGB')
+            tint.label='Natural · surface variation'
+            tint.location=(shader.location.x-340,shader.location.y+240)
+            for amount,socket in ((1-shade,1),(1+shade,2)):
+                tint.inputs[socket].default_value=(*(v*amount for v in base.default_value[:3]),1)
+            tree.links.new(grain.outputs['Fac'],tint.inputs[0])
+            tree.links.new(tint.outputs[0],base)
+        mat['ast_grain']=finish
 
 
 def surface(tree,shader,code,kind):
@@ -66,13 +123,20 @@ def material(code, finish="matte"):
     shader = tree.nodes.get("Principled BSDF")
     inputs = shader.inputs
     inputs["Base Color"].default_value = (*col,1)
-    if finish not in ("glass","metal","eye","light"):
+    if finish not in ("glass","metal","eye","light","water"):
         inputs["Specular IOR Level"].default_value=.16 if finish=="skin" else .22
         inputs["Coat Weight"].default_value=0
     inputs["Roughness"].default_value = {"eye":.22,"metal":.27,"glass":.21,"cloth":.83,"skin":.59}.get(finish,.69)
     if finish in ("metal","glass"):
         inputs["Metallic"].default_value = .79 if finish=="metal" else 0
         inputs["Roughness"].default_value=.34 if finish=='metal' else .285
+    if finish=="water":
+        inputs["IOR"].default_value=1.333
+        inputs["Roughness"].default_value=.13
+        inputs["Transmission Weight"].default_value=.38
+        inputs["Coat Weight"].default_value=.25
+        inputs["Coat Roughness"].default_value=.1
+        mat.roughness=.13
     if finish == "skin":
         inputs["Subsurface Weight"].default_value = .024
         inputs["Subsurface Scale"].default_value = .017
@@ -96,6 +160,36 @@ def material(code, finish="matte"):
         bump.inputs["Distance"].default_value=.029
         tree.links.new(noise.outputs["Fac"],bump.inputs["Height"])
         tree.links.new(bump.outputs["Normal"],inputs["Normal"])
+    elif finish in DETAIL:
+        scale,roughness,depth,variation=DETAIL[finish]
+        mat['ast_finish']=finish
+        mat['ast_prop_finish']=finish
+        coords=tree.nodes.new('ShaderNodeTexCoord')
+        grain=tree.nodes.new('ShaderNodeTexNoise' if finish!='leather' else 'ShaderNodeTexVoronoi')
+        grain.inputs['Scale'].default_value=scale
+        tree.links.new(coords.outputs['Object'],grain.inputs['Vector'])
+        value=grain.outputs['Distance' if finish=='leather' else 'Fac']
+        ramp=tree.nodes.new('ShaderNodeValToRGB')
+        for el,fac in zip(ramp.color_ramp.elements,(1-variation,1+variation)):
+            el.color=(*[min(1,x*fac) for x in col],1)
+        tree.links.new(value,ramp.inputs['Fac'])
+        tree.links.new(ramp.outputs[0],inputs['Base Color'])
+        rough=tree.nodes.new('ShaderNodeMapRange')
+        rough.inputs['To Min'].default_value=roughness-.064
+        rough.inputs['To Max'].default_value=roughness+.064
+        tree.links.new(value,rough.inputs[0])
+        tree.links.new(rough.outputs[0],inputs['Roughness'])
+        mat.roughness=inputs['Roughness'].default_value=roughness
+        bump=tree.nodes.new('ShaderNodeBump')
+        bump.inputs['Strength'].default_value=.26
+        bump.inputs['Distance'].default_value=depth
+        bump.invert=finish=='leather'
+        tree.links.new(value,bump.inputs['Height'])
+        tree.links.new(bump.outputs[0],inputs['Normal'])
+        if finish=='linen':inputs['Sheen Weight'].default_value=.15
+        if finish=='fruit':
+            inputs['Subsurface Weight'].default_value=.045
+            inputs['Subsurface Scale'].default_value=.008
     elif finish in SURFACES:
         surface(tree,shader,code,finish)
     elif finish in ("cloth","felt","foliage","bark"):

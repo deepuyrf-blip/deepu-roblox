@@ -15,9 +15,9 @@ ROOT = Path(__file__).resolve().parent
 sys.dont_write_bytecode=True
 sys.path.insert(0,str(ROOT))
 os.chdir(ROOT)
-from direct import FPS, frames, load, require, write
+from direct import FPS, frames, load, require, write, takes
 from performance import acting, cue_keys
-from stage import build_set, obj
+from stage import build_set, obj, character_grain
 from cast import Player, crowd
 from objects import Objects
 from framing import Framing,rotation
@@ -80,23 +80,8 @@ def configure(scene,story,args):
     if args.device=="cpu":
         scene.cycles.device="CPU"
         return "CPU"
-    prefs = bpy.context.preferences.addons["cycles"].preferences
-    for backend in ("OPTIX","CUDA","HIP","METAL","ONEAPI"):
-        try:
-            prefs.compute_device_type = backend
-            prefs.refresh_devices()
-            names=[]
-            for d in prefs.devices:
-                d.use = d.type==backend
-                if d.use:
-                    names.append(d.name)
-            if names:
-                scene.cycles.device = "GPU"
-                scene.cycles.denoising_use_gpu=True
-                return f"{backend}: {', '.join(names)}"
-        except (TypeError,RuntimeError):
-            continue
-    raise RuntimeError("No Cycles GPU found. Check the selected runtime.")
+    from motion import gpu
+    return gpu(scene,bpy.app.version_string.split()[0])
 
 
 def key_camera(cam,pose,offset,f):
@@ -117,10 +102,62 @@ def key_camera(cam,pose,offset,f):
     return rot
 
 
+def performances(scene,story,plan,actors,props,cues):
+    """Solve the cast once. A thrown ball needs its receiving palm before its flight."""
+    buffered=any(p.balls.events for p in props.values())
+    poses=[]
+    for row in frames(story,plan):
+        f,place=row['frame'],row['place']
+        s=takes(plan)[row['take']-1]
+        balls=props[place].balls
+        all_poses={}
+        for name,actor in actors[place].items():
+            q=acting(name,row,plan,story,cues)
+            if hasattr(actor,'npc'):
+                from business import owner_at
+                q['npc_grips']=[owner[1] for key in plan['props'][place]
+                                if (owner:=owner_at(plan,place,key,f)[0]) and owner[0]==name]
+                if balls.events:
+                    q['open_palms']=[hand for _,n,hand in balls.grips(f) if n==name]
+            actor.key(row["points"][name],q,f,s if s.get('held') and s['who']==name else None)
+            all_poses[name]=q
+        if not buffered:
+            yield row,all_poses
+        else:
+            if balls.events:
+                bpy.context.view_layer.update()
+                balls.measure(props[place].root,f,all_poses)
+            poses.append(all_poses)
+    if buffered:
+        for p in props.values():cues.flight_centres.update(p.balls.flight())
+        # End poses contain the old gaze. Recompute only the affected faces,
+        # including blends into the next action, with authored keys still last.
+        cues.endposes.clear()
+        watching={}
+        for s in takes(plan):
+            for event in s.get('flights',()):
+                if (s['place'],event['key'],event['start']) in cues.flight_centres:
+                    watching.setdefault(s['place'],set()).update((event['thrower'],event['catcher']))
+        for row,all_poses in zip(frames(story,plan),poses,strict=True):
+            place,f=row['place'],row['frame']
+            scene.frame_set(f)
+            for name in watching.get(place,()):
+                q=all_poses[name]
+                look=acting(name,row,plan,story,cues)
+                if 'tracking_target' in look:q['tracking_target']=look['tracking_target']
+                channels=('turn','pitch','gaze')
+                if any(q[k]!=look[k] for k in channels):
+                    q.update({k:look[k] for k in channels})
+                    actors[place][name].key_gaze(q,f)
+            yield row,all_poses
+
+
 def build(scene,story,plan,dest):
     require(scene.get('ast_look')==plan.get('look')==natural.validate(story),'Re-plan this project for the Natural scene')
     colors = sky(scene)
     scene.frame_start,scene.frame_end=1,plan["frames"]
+    scene['ast_cut_mode']=plan.get('cut_mode','authored')
+    if plan.get('revision'):scene['ast_revision']=plan['revision']
     stages,actors,cams = {},{},{}
     props,guards={},{}
     effects=MotionEffects(story,plan)
@@ -136,6 +173,7 @@ def build(scene,story,plan,dest):
         props[place]=Objects(root,actors[place],story,plan,place)
         guards[place]=Framing(root,actors[place],props[place],p)
         crowd(root,p,plan,place,seed+83*i)
+    if plan.get('cut_mode')=='word':character_grain(actors)
     for s in plan["shots"]:
         name=f'{s["id"]:03d} · {s["camera"]} / {s["move"]}'
         data=bpy.data.cameras.new(name)
@@ -146,6 +184,15 @@ def build(scene,story,plan,dest):
         data.dof.use_dof=natural.defocus(s)
         data.dof.aperture_blades=9
         cam=obj(None,name,data=data)
+        if 'take' in s:
+            cam['word_id']=s['id']
+            cam['take_id']=s['take']
+            cam['purpose']=s['purpose']
+            cam['subject']=s['subject']
+            cam['job']=plan['words'][s['id']-1]['cue']['job']
+            cam['place']=s['place']
+            prompt=plan['takes'][s['take']-1].get('prompt')
+            if isinstance(prompt,str) and prompt.strip():cam['scene_prompt']=prompt
         cams[s["id"]]=cam
         marker=scene.timeline_markers.new(name,frame=s["f"])
         marker.camera=cam
@@ -156,29 +203,27 @@ def build(scene,story,plan,dest):
     for w in plan["words"]:
         scene.timeline_markers.new(f'W{w["id"]:03d} · {w["word"]}',frame=w["f"])
     mileage={}
-    for s in plan['shots']:
+    for s in takes(plan):
         if s['action']=='drive':
             k=s['place'],s['who']
             s['odometer']=mileage.get(k,0)
             mileage[k]=s['odometer']+s['distance']
     paths = dest/"performance.jsonl"
     with paths.open("w",encoding="utf-8") as fp:
-        for row in frames(story,plan):
+        for row,all_poses in performances(scene,story,plan,actors,props,cues):
             f,n,place=row["frame"],row["shot"],row["place"]
-            s=plan["shots"][n-1]
-            all_poses={}
-            for name,actor in actors[place].items():
-                q=acting(name,row,plan,story,cues)
-                if hasattr(actor,'npc'):
-                    from business import owner_at
-                    q['npc_grips']=[owner[1] for key in plan['props'][place]
-                                    if (owner:=owner_at(plan,place,key,f)[0]) and owner[0]==name]
-                actor.key(row["points"][name],q,f,s if s.get('held') and s['who']==name else None)
-                all_poses[name]=q
+            s=takes(plan)[row['take']-1]
+            view=plan["shots"][n-1]
             report=props[place].key(row,s,all_poses)
-            guards[place].take(s,row,report)
+            guards[place].take(view,row,report)
             effects.sample(row,props[place],report)
-            fp.write(json.dumps(dict(frame=f,actors=all_poses,**report),separators=(",",":"))+"\n")
+            fp.write(json.dumps(dict(frame=f,shot=n,take=s['id'],points=row['points'],actors=all_poses,**report),
+                                separators=(",",":"),allow_nan=False)+"\n")
+    start=0
+    for i,s in enumerate(plan['shots']):
+        if i+1==len(plan['shots']) or not plan['shots'][i+1].get('matched'):
+            guards[s['place']].match(plan['shots'][start:i+1])
+            start=i+1
     framing=[guards[s['place']].apply(s,cams[s['id']],stages[s['place']],key_camera) for s in plan['shots']]
     write(dest/'framing.json',framing)
     write(dest/'natural-look.json',dict(look=scene['ast_look'],revision=plan.get('revision'),
@@ -192,10 +237,18 @@ def build(scene,story,plan,dest):
           cameras=[dict(shot=k,depth_of_field=cam.data.dof.use_dof,fstop=round(cam.data.dof.aperture_fstop,3))
                    for k,cam in cams.items()]))
     effects.bake(scene,props,cams,framing,dest)
+    if plan.get('cut_mode')=='word':
+        from pace import audit_bake
+        report=audit_bake(plan,framing,scene,cams,dest,actors,props)
+        write(dest/'pace-bake.json',report)
+        require(not report['errors'],'Word camera check failed: '+str(report['errors'][:4]))
+        scene['ast_word_proof_sha256']=report['word_proof_sha256']
+        print('WORD CAMERAS:',report['summary'],flush=True)
     scene.frame_set(1)
-    for s in plan["shots"]:
-        scene.frame_set(s["hit"])
-        require(scene.camera==cams[s["id"]],f"Camera cut failed on {s['id']}")
+    if plan.get('cut_mode')!='word':
+        for s in plan["shots"]:
+            scene.frame_set(s["hit"])
+            require(scene.camera==cams[s["id"]],f"Camera cut failed on {s['id']}")
     scene.frame_set(1)
     return cams
 
@@ -221,6 +274,40 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def approved_scene(dest,plan,req):
+    """Use the packed scene the viewer actually saw; never rebuild animation on a worker."""
+    from motion import digest
+    path=dest/'scene.blend'
+    require(digest(path)==req['blend_sha256'] and req['revision']==plan['revision'] and
+            bpy.app.version_string.split()[0]==req['blender'], 'Use the exact inspected scene and Blender version')
+    bpy.ops.wm.open_mainfile(filepath=str(path),load_ui=False,use_scripts=False)
+    scene=bpy.context.scene
+    render=scene.render
+    require(scene.get('ast_revision')==plan['revision'] and scene.get('ast_cut_mode')=='word'
+            and scene.get('ast_look')=='natural' and scene.view_settings.view_transform=='AgX'
+            and scene.get('ast_word_proof_sha256')==digest(dest/'word-proof.json'),
+            'Packed scene identity or colour settings changed')
+    require(not bpy.data.libraries and all(i.packed_file for i in bpy.data.images if i.source=='FILE'),
+            'Pack all external assets before approval')
+    require((scene.frame_start,scene.frame_end,render.fps,render.fps_base)==(1,plan['frames'],FPS,1)
+            and (render.resolution_x,render.resolution_y,render.resolution_percentage)==(1080,1920,100)
+            and not render.use_border,'Master requires the approved native Full HD timeline')
+    engine='eevee' if render.engine.startswith('BLENDER_EEVEE') else 'cycles' if render.engine=='CYCLES' else None
+    require(engine==req['engine']==plan['engine'],'Restore the approved render engine')
+    samples=scene.eevee.taa_render_samples if engine=='eevee' else scene.cycles.samples
+    require(samples>=24,'Master needs at least 24 samples')
+    markers=sorted((m.frame,m.camera) for m in scene.timeline_markers if m.camera)
+    require([f for f,_ in markers]==req['cuts']==[s['f'] for s in plan['shots']],'Wrong camera timeline')
+    cams={}
+    for (_,camera),shot in zip(markers,plan['shots']):
+        require(camera.get('word_id')==shot['id'] and camera.get('take_id')==shot['take']
+                and camera.get('subject')==shot['subject'],'Camera does not belong to this word')
+        cams[shot['id']]=camera
+    require(len(cams)==len(plan['words'])==len({c.name for c in cams.values()}),'Missing camera')
+    render.use_persistent_data=True
+    return scene,cams
+
+
 def render(scene,plan,dest,args,cams,backend):
     preview=args.mode=="preview"
     out=dest/("preview" if preview else "frames")
@@ -240,6 +327,7 @@ def render(scene,plan,dest,args,cams,backend):
     saved=load(status) if status.exists() and not preview else {}
     done=saved.get("hashes",{})
     conf=[plan["revision"],bpy.app.version_string,scene.render.engine]
+    if not preview:conf.append(args.scene_sha256)
     require(not saved or saved["config"]==conf,"Resume mismatch; start a separate revision")
     elapsed,drawn=0,0
     if not preview:
@@ -262,8 +350,11 @@ def render(scene,plan,dest,args,cams,backend):
         temp=out/f".tmp-{f:06d}.png"
         scene.render.filepath=str(temp)
         tick=time.monotonic()
-        bpy.ops.render.render(write_still=True)
-        require(temp.exists() and temp.stat().st_size>128,f"Failed to write frame {f}")
+        from motion import good_png
+        temp.unlink(missing_ok=True)
+        status_code=bpy.ops.render.render(write_still=True)
+        require('FINISHED' in status_code and good_png(temp,(scene.render.resolution_x,scene.render.resolution_y)),
+                f"Failed to write native frame {f}")
         temp.replace(path)
         done[str(f)]=digest(path)
         elapsed+=time.monotonic()-tick
@@ -297,6 +388,13 @@ def main():
         require(args.device=='gpu','Rendering requires the selected GPU runtime')
     if args.mode=="frames":
         require(plan["master_ready"] and not story.get("demo"),"Use studio.py with a locked voice for master")
+        from pace import signoff
+        require(plan.get('cut_mode')=='word','Rebuild production with one shot per word')
+        req=signoff(plan,dest,load(dest/'review.json'))
+        scene,cams=approved_scene(dest,plan,req)
+        from motion import gpu
+        args.scene_sha256=req['blend_sha256']
+        return render(scene,plan,dest,args,cams,gpu(scene,req['blender']))
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene=bpy.context.scene
     backend=configure(scene,story,args)
@@ -306,7 +404,7 @@ def main():
         camera_view(scene)
         bpy.ops.file.pack_all()
         bpy.ops.wm.save_as_mainfile(filepath=str(dest/"scene.blend"),compress=True)
-    if args.mode in ("preview","frames"):
+    if args.mode=="preview":
         render(scene,plan,dest,args,cams,backend)
 
 

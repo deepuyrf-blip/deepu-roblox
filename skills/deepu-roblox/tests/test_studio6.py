@@ -33,7 +33,7 @@ class ProductionTests(unittest.TestCase):
                          [('full','follow'),('reaction','impact'),('ots','push')])
         s=load(ROOT/'story.json');s['beats'][1]['shots'][0]['move']='push'
         p=compile_plan(s,load(ROOT/'voice/timing.json'))
-        d=[math.dist(r['camera']['at'],r['camera']['aim']) for r in frames(s,p) if r['shot']==2]
+        d=[math.dist(r['camera']['at'],r['camera']['aim']) for r in frames(s,p) if r['shot']==p['takes'][1]['first']]
         self.assertGreater(d[0],d[-1])
 
     def test_actors_and_blocking(self):
@@ -45,10 +45,10 @@ class ProductionTests(unittest.TestCase):
             self.assertEqual(p['events'][1]['owner'],p['events'][2]['before'])
             self.assertIsNone(p['events'][-1]['owner'])
         s,p=prepare('जब रोहित ने चाबी उठाई तो मीरा हँसने लगी।')
-        self.assertEqual([(x['who'],x['action']) for x in p['shots']],[('रोहित','pickup'),('मीरा','laugh')])
+        self.assertEqual([(x['who'],x['action']) for x in p['takes']],[('रोहित','pickup'),('मीरा','laugh')])
         s,p=prepare('The girl picked up her phone.\nShe called her friend.')
-        self.assertEqual([x['who'] for x in p['shots']],['Girl','Girl'])
-        self.assertEqual(p['shots'][1]['held'],'phone')
+        self.assertEqual([x['who'] for x in p['takes']],['Girl','Girl'])
+        self.assertEqual(p['takes'][1]['held'],'phone')
 
     def test_numbers_and_negative_phrasing(self):
         for text in ('Usne do cup uthaye.\nPhir dono rakh diye.', 'उसने दो कप उठाए।\nफिर दोनों रख दिए।'):
@@ -75,7 +75,7 @@ class ProductionTests(unittest.TestCase):
             self.assertEqual(pose['targets']['left']['weight'],1)
             self.assertAlmostEqual(pose['twist'],0)
             self.assertGreaterEqual(pose['lean'],6)
-            last=p['shots'][-1]
+            last=p['takes'][-1]
             self.assertEqual((last['who'],last['action'],last['chorus'],last['camera']),('Papa','laugh',['Maa'],'two'))
             self.assertFalse(last.get('crowd'))
 
@@ -111,7 +111,8 @@ class ProductionTests(unittest.TestCase):
                     dict(text='Subah ghar mein.',speaker=None,action='talk')]}
         s,p=prepare(a)
         self.assertEqual([v['time'] for v in s['places'].values()],['night','day'])
-        self.assertIsNone(p['shots'][1]['speaker'])
+        self.assertIsNone(p['takes'][1]['speaker'])
+        self.assertTrue(all(x['speaker'] is None for x in p['shots'] if x['line']==2))
         self.assertEqual(p['shots'][0]['move'],'locked')
         self.assertEqual(s['cast']['Ira']['wardrobe'],'pine')
         self.assertEqual(s['cast']['Ira']['npc']['hair'],8)
@@ -136,9 +137,10 @@ class ProductionTests(unittest.TestCase):
         s,p=prepare({'lines':[dict(text='Avi walked.',action='walk',camera='full',move='locked',
                                       to=[0,-2],metres_per_second=1.45,cues=[dict(job='signal',pose={'right':83}),'step'])]})
         rows=list(frames(s,p));on=next(r for r in rows if r['accent'])
-        self.assertEqual(len({tuple(r['camera']['at']) for r in rows}),1)
+        self.assertEqual(len({tuple(r['camera']['at']) for r in rows if r['shot']==1}),1)
+        self.assertEqual({r['shot'] for r in rows},{1,2})
         self.assertEqual(acting('Avi',on,p,s,cue_keys(p))['right'],83)
-        self.assertLessEqual(p['shots'][0]['peak_speed'],1.451)
+        self.assertLessEqual(p['takes'][0]['peak_speed'],1.451)
 
     def test_phonemes_and_stems(self):
         self.assertEqual(speech.viseme('AA1'),'a')

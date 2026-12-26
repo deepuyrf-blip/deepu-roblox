@@ -131,7 +131,7 @@ class Natural(unittest.TestCase):
         story=json.loads((ROOT/'story.json').read_text())
         p=compile_plan(story,json.loads((ROOT/'voice/timing.json').read_text()))
         keys=cue_keys(p)
-        closed=[r['frame'] for r in frames(story,p) if r['shot']==3
+        closed=[r['frame'] for r in frames(story,p) if r['take']==3
                 and acting('Pia',r,p,story,keys)['blink']<.35]
         self.assertEqual(closed,[79,80,81])
 
@@ -148,7 +148,8 @@ class Natural(unittest.TestCase):
         self.assertTrue(all(q['feet']==[(0,0),(0,0)] for q in values))
         s['beats'][0]['cues'][1]['pose']={'wristR':-7,'tilt':3}
         p=compile_plan(s,t)
-        val=acting(actor,rows[p['shots'][0]['hit']-1],p,s,cue_keys(p))
+        self.assertEqual(p['takes'][0]['hit'],p['shots'][1]['hit'])
+        val=acting(actor,rows[p['takes'][0]['hit']-1],p,s,cue_keys(p))
         self.assertEqual((val['wristR'],val['tilt']),(-7,3))
 
     def test_mobile_shading_and_necklace(self):

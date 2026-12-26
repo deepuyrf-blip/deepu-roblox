@@ -94,7 +94,10 @@ def solve_arm(actor,i,q,f):
     target=q.get('targets',{}).get(label)
     clap=q.get('clapping')
     if clap:
-        local=Vector((sign*(clap['width']-.196+actor.palm_width),-.404,.61))
+        # Meet just below the sternum, with a small upward rebound. With a
+        # closed palm silhouette a higher target can hide the whole pendant.
+        opening=clap['width']-.196
+        local=Vector((sign*(opening+actor.palm_width),-.404,.398+.16*opening))
         target=dict(target=(actor.base.matrix_basis@actor.body.matrix_basis)@local,weight=clap['reach'])
     if target:
         body=actor.base.matrix_basis@actor.body.matrix_basis

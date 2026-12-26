@@ -68,7 +68,8 @@ def run(case,dest):
         assert not scene.camera.data.dof.use_dof and abs(scene.camera.data.dof.aperture_fstop-10)<1e-4
         assert all(x in scene.objects for x in ('Sky return','Floor bounce','Leaf spray','Distant ridge'))
         assert len([x for x in scene.objects if x.get('ast_light')=='key'])==1
-        scene.frame_set(plan['shots'][0]['hit'])
+        assert len(plan['shots'])==len(plan['words'])==3
+        scene.frame_set(plan['takes'][0]['hit'])
         assert any(o.name.startswith('Hand.Point.R') and not o.hide_render for o in cast[0].children_recursive)
         assert any(o.get('avatar')=='deepu-teal' for o in scene.objects)
         filepath=folder/'baked.blend'

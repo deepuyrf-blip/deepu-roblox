@@ -11,7 +11,7 @@
 
 ## Using the upgraded AST skill
 
-Studio 6.3 Natural casts Deepu automatically and rotates the five looks across new projects. To lock an outfit, choose `deepu-teal`, `deepu-varsity`, `deepu-street`, `deepu-racer` or `deepu-royal`. For example:
+Studio 7.1 Natural casts Deepu automatically and rotates the five looks across new projects. To lock an outfit, choose `deepu-teal`, `deepu-varsity`, `deepu-street`, `deepu-racer` or `deepu-royal`. For example:
 
 ```json
 {"cast":{"Deepu":{"avatar":"deepu-teal","identity":"Deepu","at":[0,0],"size":1}}}

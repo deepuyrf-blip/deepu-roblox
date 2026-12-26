@@ -1,8 +1,10 @@
-# Direct a new script · Studio 6.3
+# Direct a new script · Studio 7.1
 
 ## Start from the story
 
 Read the entire script and listen to the original take. Decide what the audience knows before and after each line. Put only the spoken words in the source, one approved line per row. Keep names, punctuation, repeated words and incomplete endings. Leave production notes out of the recording text.
+
+Read [Word shots](word-shots.md). Keep one camera per timed occurrence, including repeated words and connectors. Each actor follows one continuous physical trajectory through the cuts. Write down what becomes visible on each word. A runner can cross the painted line in a low tracking view, drive off the foot from a second angle and meet the listener's gaze on the third. Use a moving aerial to establish the outdoor route before the critical contact.
 
 | Story clue | Decide before building |
 |---|---|
@@ -60,25 +62,28 @@ The index lists the lead, outfit and any issues by input line. Invalid rows leav
   "places": {"office": {"time": "night", "npcs": 0, "theme": "modern"}},
   "lines": [
     {"text": "Deepu ne box khola.", "who": "Deepu", "listener": "Ira", "action": "open", "object": "box", "hit": 4, "camera": "two", "move": "push"},
-    {"text": "Chabi kahan gayi?", "who": "Deepu", "action": "question", "face": "confused", "camera": "medium", "move": "locked", "show_props": ["box"]}
+    {"text": "Chabi kahan gayi?", "who": "Deepu", "action": "question", "face": "confused", "camera": "medium", "move": "arc-left", "show_props": ["box"]}
   ]
 }
 ```
 
-Genres: `family`, `mystery`, `sport`, `school`, `adventure`, `rule`, `comedy`, `emotion`. A line may be a string or an object with `text`, `who`, `listener`, `speaker`, `place`, `set`, time/weather, action and camera overrides. For precise cuts supply `shots` and `cues` as in `api.md`. Setting `narrated:true` makes the default speaker off-screen. Declare all actors when you give an explicit cast or assign IDs in lines. Use a unique place ID if the physical arrangement changes. New designs enable `travel_props`: a held portable object follows its owner into a new set. Name distinct items separately. Check arrivals and direct posture changes explicitly.
+Genres: `family`, `mystery`, `sport`, `school`, `adventure`, `rule`, `comedy`, `emotion`. A line may be a string or an object with `text`, `who`, `listener`, `speaker`, `place`, `set`, time/weather, action and opening camera overrides. For the example above, direct seven word shots: Deepu spots the box → his hand approaches → lid insert → lid opens → empty interior → searching glance → Ira reacts. Use `shots` for takes and `cues` for word jobs, poses and views as in `api.md`. Setting `narrated:true` makes the default speaker off-screen. Declare all actors when giving an explicit cast or assigning IDs in lines. Use a unique place ID for a changed physical arrangement. New designs enable `travel_props`: a held portable object follows its owner into a new set. Name distinct items separately. Check arrivals and direct posture changes explicitly.
 
 ## Review and deliver
 
 1. Compare `source-lines.json`, `story.json` and `direction.json`. Resolve pronouns, subjects, implied objects, directions, numbers, negative statements and causal order. Names and verbs are inferred from a finite vocabulary. Give an unrecognized act its own keys and geometry. Assign roles, posture, listener reactions and visible evidence for each word occurrence.
-2. Run `python3 -B studio.py plan`, then `python3 -B studio.py check`. Compare `plan.json` and `words.json` to `performance.jsonl` and `framing.json`. Check the actual hero object and hand before/after every cut. A valid frame row does not guarantee a reachable grip or visible action. Correct the placement, path or timing at source.
-3. Build with the reviewed recording, remove `demo` and clear `draft` after directing. Review the final revision, preview on the approved machine and inspect actual images. Get look approval before an expensive master. Follow `SKILL.md` for the two full reviews, checkpoint, export and verification.
+2. Run `python3 -B studio.py plan`, then `python3 -B studio.py check`. Compare `shot-list.json`, `pace.json` and `words.json` with `performance.jsonl`, `framing.json`, `pace-bake.json` and `word-proof.json`. Check the actual hero object, hand, speaking mouth and gaze before and after each cut. Correct the placement, path or acting at source.
+3. Build with the reviewed recording, remove `demo` and clear `draft` after directing. Inspect a continuous five-second GPU preview with the original sound and again muted. Get approval of the moving picture before a master. Follow `SKILL.md` for the two full reviews, checkpoint, export and verification.
 
-## Twelve silent interaction studies
+## Silent studies
 
 From the original template, `python3 -B studies.py relay ~/roblox-shorts-blender/test-relay` creates a stand-alone study. In its folder run `python3 -B studio.py bake`. Use any of these names:
 
 | Name | What to check |
 |---|---|
+| `word-cuts` | Five seconds of sport. Thirteen real cameras, a descending aerial, landing, pass, catch and two claps. |
+| `quick-links` | Eleven Hindi word shots including seven short cuts. Follow camera direction, subject size and screen position. |
+| `motion-fx` | Legacy five-camera exercise for the original effects. The remaining interaction exercises also use silent authored cuts. |
 | `transfer` | Dev picks up a parcel on frame 38, lifts it clear of the stand and passes it to Tara on frame 89. |
 | `seat` | Sitting, reading, standing; chair and outer clothing contact. |
 | `paths` | Two independent paths around a planter and a fixed lens. |

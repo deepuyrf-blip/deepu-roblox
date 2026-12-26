@@ -48,12 +48,12 @@ A series keeps its places: save the Blender asset paths, place definitions, cast
 ## What it needs on screen (so it reads with the sound off)
 
 - **The main character is always the same:** reuse the approved cast entry and the same model in each episode.
-- **Every shot is one visible action from its line** (SKILL.md): knocks, yells, holds up, lifts, peeks, recoils, jumps.
-- **The crowd is a chorus:** set `crowd:true` on the shot with an appropriate number of `npcs` on the set.
+- **Every occurrence has its own shot.** Carry each action across the word cuts: the fist rises, the knuckles strike, the listener flinches. Give each repeat a new angle and a distinct gesture.
+- **The crowd is a chorus:** direct the named actors in `chorus` and set an appropriate number of background `npcs` on the set.
 - **Game overlays:** build only story-relevant counters, signs and thought bubbles as additional Blender objects. Key them on the exact event frames and check the framing before delivery.
 - **Signs, thoughts and meters are things on screen:** a sign in a hand with its words, a thought bubble with the thing in it (a sandwich), a battery meter over the "robot", a framed photo held up to compare.
 - **The cause gets an insert:** a close shot of the small thing that did it (the shoelace, the glowing slipper, the name tag).
-- **Pace:** a cut about every second (57 s = about 50 shots), the voice at 4-5 words a second, the title's premise in the first shot.
+- **Pace:** put the title's premise on screen immediately. The counts at the top describe older references. In Studio 7.1 cut on every spoken onset at the original speed. Match the angle changes across rapid syllables and inspect the full movement muted.
 
 ## Skeleton (45-60 s, about 20 lines)
 

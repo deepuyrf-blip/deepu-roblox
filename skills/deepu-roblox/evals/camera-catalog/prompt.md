@@ -5,4 +5,4 @@ timeout_seconds: 300
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-Audit the installed Blender camera planner without rendering. Use its own Python functions to show the auto-selected framing and move for a running lead, a startled face and a dialogue with listener. Include one numerical camera-position change from a dolly push. If not supported, report the gap. Do not build a substitute.
+Use the installed Blender camera planner without rendering. Show automatic framing and movement for a running lead, a startled face and a dialogue with listener. Measure a dolly push, then inspect the quick Hindi connector study. Report moving aerial height and travel, the number of short cuts and how fast words keep the same travel direction. Identify what still needs a GPU preview.

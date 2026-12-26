@@ -1,4 +1,8 @@
-# Directing characters · Studio 6.3
+# Directing characters · Studio 7.1
+
+Follow the [word-camera clock](word-shots.md) while keeping body mechanics on the take clock. Stagger eyes, head, shoulder and hand. Let the foot push before the hip passes it and let the torso brake after the last plant. Check the first, last and contact frames of each word at recording speed. A camera move over motionless acting needs another performance pass.
+
+For the stock throw and catch, Blender measures each open palm, fits the ball and directs gaze toward its moving centre. Inspect the fingertips, wrist silhouette and eye lead from release to catch. Generated parcels use a carrying sling; apples and cups use offset grips. Inspect `word-proof.json` for hand probes, palm gaps, ownership and support clearances. Check custom grips against the supplied mesh separately.
 
 Before approving a performance, watch the approach, hit and recovery together. A correct wrist coordinate on one frame can hide a later collision. For a pickup, compare the bottom of the object with the supporting surface until it is clear. For a clap, inspect both palms and their reopening. For a catch, follow the listener's eyes through the apex of the arc. Keep the natural variations that help the story while guarding the precise contact frames.
 

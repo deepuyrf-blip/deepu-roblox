@@ -7,7 +7,7 @@ from pathlib import Path
 from gestures import POSES
 from appearance import EXPRESSIONS,ALIASES,garments
 import natural
-from intent import parse, job_hint
+from intent import parse, job_hint, clauses, clean, CLAP_TERMS
 from space import INDOOR, OUTDOOR, bounds, route, length, sample, heading, terrain, lanes, inside, expanded
 from blocking import configure_move,plan_tracks,update_tracks,distance_at,parallel_points,lift_at
 
@@ -56,7 +56,8 @@ ANGLES = {
 MOVES = ("locked", "push", "pull", "truck-left", "truck-right", "pedestal-up",
          "pedestal-down", "pan-left", "pan-right", "tilt-up", "tilt-down",
          "arc-left", "arc-right", "orbit", "crane-up", "crane-down", "follow",
-         "lead", "zoom-in", "zoom-out", "dolly-zoom", "handheld", "rack", "whip", "impact", "drone-in")
+         "lead", "zoom-in", "zoom-out", "dolly-zoom", "handheld", "rack", "whip", "impact",
+         "drone-in", "drone-rise", "drone-pass")
 EASE = ("smooth", "linear", "in", "out", "sine", "ramp", "hold")
 POSE = ("left", "right", "spread", "turn", "tilt", "pitch", "lean", "lift", "gaze", "sway", "bend", "twist", "elbowR", "elbowL","spreadL","spreadR","brow","wristR","wristL","hips","roll")
 FACES=tuple(dict.fromkeys((*FACES,*EXPRESSIONS,*ALIASES)))
@@ -172,12 +173,43 @@ def choose(action, face, new, n, partner, crowd, duration):
             ("cowboy", "pull"), ("eye", "arc-right")][n % 5]
 
 
+def action_cuts(beat, tokens, cues, *, legacy=False):
+    """One physical timeline for the untimed prompt sheet and the timed edit."""
+    cuts=deepcopy(beat.get('shots'))
+    if not cuts:
+        if legacy:
+            cuts=list(auto_shots(tokens))
+        else:
+            # A slow recording must not invent extra physical actions.
+            terms=[clean(w['word']) for w in tokens]
+            act,hit,_=parse(tokens,1,len(tokens)+1,ACTIONS)
+            same=len(set(terms))==1 or (act=='clap' and all(x in CLAP_TERMS for x in terms[hit-1:]))
+            cuts=[{'on':1}] if same else [{'on':a} for a,*_ in clauses(beat['line'],ACTIONS)]
+    if not any(c.get('do') for c in cues):
+        return cuts
+    updated={c['on']:c for c in cuts}
+    require(1 in updated and len(updated)==len(cuts),'Use unique action starts beginning at word 1')
+    for i,c in enumerate(cues,1):
+        if not c.get('do'):continue
+        parent=updated[max(key for key in updated if key<=i)]
+        if parent['on']!=i and parent.get('hit',parent['on'])>=i:
+            parent['hit']=i-1
+        d=updated.setdefault(i,dict(on=i,**{k:parent[k] for k in ('who','listener','speaker','place') if k in parent}))
+        d.update(action=c['do'],hit=i)
+        if c.get('actor'):d['who']=c['actor']
+        d.update({k:c[k] for k in ('object','prop','hand','receive_hand','target','to','contact','to_at',
+                                  'camera','move','prompt') if k in c})
+    return [updated[x] for x in sorted(updated)]
+
+
 def compile_plan(story, timing):
     from business import plan_contacts
     from roles import ROLES
     from design import PALETTES
+    import word_cuts
     import npc
     story=deepcopy(story)
+    edit=word_cuts.mode(story)
     cast, places, beats = story["cast"], story["places"], story["beats"]
     T = timing["duration"]
     require(type(T) in (int,float) and math.isfinite(T) and T > 0 and len(beats) == len(timing["lines"]) > 0, "Check duration and line count")
@@ -270,7 +302,8 @@ def compile_plan(story, timing):
             cue = cues[local-1] if cues else {}
             if isinstance(cue, str):
                 cue = {"job": cue}
-            require(not cues or cue["job"].strip(), label+": empty visual job")
+            require(isinstance(cue,dict) and (not cues or isinstance(cue.get("job"),str) and cue["job"].strip()),
+                    label+": give each occurrence a visual job")
             if cues and cue.get("interpret",True):
                 for prop,value in job_hint(cue["job"]).items():
                     cue.setdefault(prop,value)
@@ -294,25 +327,17 @@ def compile_plan(story, timing):
             boundary=slots[len(words)+1] if slots and len(words)+1<len(slots) else count+1
             words.append(dict(w, id=len(words)+1, local=local, line=ln, f=f, stop=min(boundary, max(f+1, first(b))), cue=cue))
         prev = line["end"]
-        cuts = beat.get("shots") or list(auto_shots(tokens))
-        # A word-level action is a real shot directive. Split only at a new action.
-        if any(w["cue"].get("do") for w in words[base:]):
-            updated={c["on"]:dict(c) for c in cuts}
-            for w in words[base:]:
-                c=w["cue"]
-                if not c.get("do"):continue
-                i=w["local"]
-                parent=updated[max(key for key in updated if key<=i)]
-                if parent["on"]!=i and parent.get("hit",parent["on"])>=i:
-                    parent["hit"]=i-1
-                d=updated.setdefault(i,dict(on=i,**{k:parent[k] for k in ("who","listener","speaker") if k in parent}))
-                d.update(action=c["do"],hit=i)
-                if c.get('actor'):d['who']=c['actor']
-                d.update({k:c[k] for k in ("object","prop","hand","receive_hand","target","to","contact","to_at","camera","move") if k in c})
-            cuts=[updated[x] for x in sorted(updated)]
+        cuts=action_cuts(beat,tokens,[w['cue'] for w in words[base:]],legacy=edit!='word')
         require(cuts[0]["on"] == 1, label+": start at local word 1")
         for k, cut in enumerate(cuts):
             cut=dict(cut)
+            # One uninterrupted line of narration can visit several sets.
+            place=cut.get('place',beat['place'])
+            require(isinstance(place,str) and place in places,f'{label}: unknown shot place {place!r}')
+            p=places[place]
+            if edit=='word':
+                cut['opening_view']=word_cuts.requested_view(cut)
+                cut.pop('auto_view',None)
             on = cut["on"]
             end = cuts[k+1]["on"] if k+1 < len(cuts) else len(tokens)+1
             require(type(on) is int and 1 <= on < end <= len(tokens)+1, label+": invalid shot boundary")
@@ -354,7 +379,8 @@ def compile_plan(story, timing):
             require(cut.get("span", 1) > 0 and .7 <= cut.get("fstop", 4) <= 32, label+": bad span/fstop")
             require(0<=cut.get('safe_margin',.035)<.3,label+': safe_margin outside 0–.3')
             if 'keep' in cut:require(cut['keep'] and all(k in pos for k in cut['keep']),label+': invalid framing subjects')
-            require("target" in cut or angle not in ("insert","macro"), label+": specify actual proof target xyz")
+            require("target" in cut or (edit=='word' and 'focus_prop' in cut) or angle not in ("insert","macro"),
+                    label+": specify a focus prop or a proof target xyz")
             if "target" in cut:
                 require(len(cut["target"]) == 3, label+": target is local xyz")
             destination = cut.get("to", pos[actor])
@@ -420,19 +446,19 @@ def compile_plan(story, timing):
             shots.append(s)
     shots[-1]["stop"] = count+1
     for s in shots:
-        configure_move(s,f"Shot {s['id']}",notes,unresolved)
+        configure_move(s,f"Take {s['id']}",notes,unresolved,edit=='word')
         for name,m in s['tracks'].items():
             m.update(f=m['f'] or s['f'],stop=m['stop'] or s['stop'])
-            configure_move(m,f"Shot {s['id']} · {name}",notes,unresolved)
+            configure_move(m,f"Take {s['id']} · {name}",notes,unresolved,edit=='word')
         if s["stop"]-s["f"] < 6:
-            notes.append(f"Shot {s['id']}: inspect fast cut")
-    result=dict(fps=FPS, frames=count, duration=T, words=words, shots=shots, sfx=sfx, review=notes,needs_direction=unresolved)
+            notes.append(f"Take {s['id']}: inspect fast action")
+    result=dict(fps=FPS, frames=count, duration=T, words=words, shots=shots, sfx=sfx, review=notes,needs_direction=unresolved,cut_mode=edit)
     result.update(lead=story.get('lead'),look=natural.LOOK,engine=story.get('engine','eevee'),
                   exposure=story.get('exposure',natural.EXPOSURE),shutter=story.get('shutter',natural.SHUTTER))
     if story.get('lead'):
         result['hero_look']=cast[story['lead']]['avatar']
         result['hero_shots']=[s['id'] for s in shots if lead.framed(story['lead'],s)]
-        if not result['hero_shots']:
+        if edit!='word' and not result['hero_shots']:
             unresolved.append('Show Deepu in a shot: direct the lead or frame his reaction with the speaker.')
     if adjusted:
         result['frame_adjustments']=adjusted
@@ -460,7 +486,21 @@ def compile_plan(story, timing):
         marker=event.get('sync_ms',0)
         require(type(marker) in (int,float) and math.isfinite(marker) and marker>=0,
                 'sync_ms must be a nonnegative number')
+    if edit=='word':
+        word_cuts.cut(story,result)
     return result
+
+
+def rack_progress(s,frame):
+    """Let both focus marks land inside the actual camera's lifetime."""
+    if 'take' not in s:
+        return ease((frame-s['hit']+5)/10)
+    # A word camera normally opens *on* its hit. Centring a ten-frame
+    # transition there would skip the first half of the pull.
+    length=s['stop']-s['f']-1
+    span=min(12,length)
+    start=max(s['f'],min(s['hit'],s['stop']-1-span))
+    return ease((frame-start)/max(1,span),'ramp')
 
 
 def camera(s, points, sizes, frame):
@@ -471,7 +511,8 @@ def camera(s, points, sizes, frame):
         actor=s["who"]
         points[actor][:2]=[(x+y)/2 for x,y in zip(s["positions"][actor],s["to"])]
     span, height, lens, az, el, roll = ANGLES[angle]
-    a,b = s["who"],s["listener"]
+    a,b = s.get('subject',s["who"]),s["listener"]
+    if a==b:b=s['who']
     if angle == "reverse-ots":
         a,b = b,a
     x,y,z = points[a]
@@ -479,12 +520,20 @@ def camera(s, points, sizes, frame):
     wide = angle in ("group","wide","extreme-wide","bird","drone","top")
     aim = [x,y,z+height*size]
     span *= size if not wide else 1
-    if angle == "two" or wide:
+    ensemble = 'take' in s and len(s.get('keep',()))>1 and angle not in ('insert','macro','pov','ots','reverse-ots')
+    if angle == "two" or wide or ensemble:
         subjects = [a,b] if angle=="two" else list(points)
+        if ensemble or ('take' in s and wide and s.get('keep')):subjects=s['keep']
         xs = [points[i][0] for i in subjects]
         aim = [(min(xs)+max(xs))/2, sum(points[i][1] for i in subjects)/len(subjects),
                height*max(sizes[i] for i in subjects)+sum(s.get('floor',{}).get(i,0)+s['altitude'][i] for i in subjects)/len(subjects)]
         span = max(span, (max(xs)-min(xs)+1.83*max(sizes[i] for i in subjects))*16/9)
+        if ensemble:
+            aim[2]=sum(points[i][2]+1.28*sizes[i] for i in subjects)/len(subjects)
+            radius=max(math.dist(aim[:2],points[i][:2])+.78*sizes[i] for i in subjects)
+            span=max(span,2*radius*16/9)
+    if 'take' in s and s['action']=='drive' and a==s['who'] and not wide and angle not in ('insert','macro','pov','eye','close','reaction'):
+        span=max(span,5.85*size)
     if angle in ("ots","reverse-ots","pov"):
         bx, by, bz = points[b]
         az = math.degrees(math.atan2(bx-x, y-by))
@@ -498,16 +547,38 @@ def camera(s, points, sizes, frame):
     az, el, roll = s.get("az",az), s.get("el",el), s.get("roll",roll)
     move = s["move"]
     t = (frame-s["f"])/max(1,s["stop"]-s["f"]-1)
-    u = ease(clamp((t-.5)*s["speed"]+.5),s["ease"])
-    # Keep cut and dialogue clocks fixed. Speed controls camera travel per shot.
-    v = (u-.5)*math.sqrt(s["speed"])
+    if 'take' in s:
+        # Short shots enter and leave with velocity. Scale travel with available
+        # frames so a three-frame preposition never runs a full-length camera move.
+        length=s['stop']-s['f']
+        u=.68*t+.32*ease(t,s["ease"]) if length>1 else .5
+        travel=min(1.32,(length-1)/14)**.82
+        v=(u-.5)*travel*math.sqrt(s['speed'])
+    else:
+        u = ease(clamp((t-.5)*s["speed"]+.5),s["ease"])
+        v = (u-.5)*math.sqrt(s["speed"])
     if move in ("arc-left","arc-right","orbit"):
         az += v*{"arc-left":-19,"arc-right":19,"orbit":65}[move]
     if move in ("crane-up","crane-down","drone-in"):
         el += v*(14 if move=="crane-up" else -14)
+    if angle=='drone' and 'take' in s:
+        # Descending bank, ascending reveal, or sideways fly-by. Pitch is
+        # bounded to avoid seeing the underside of the set on longer words.
+        if move=='drone-in':
+            az += 23*v
+            el += 1.2*math.sin(math.pi*u)
+        elif move=='drone-rise':
+            az -= 18*v
+            el += 16*v
+        elif move=='drone-pass':
+            az += 32*v
+            el -= 6*v
+        roll += (1 if move=='drone-rise' else -1)*1.2*math.sin(math.pi*u)**2
     h = math.radians(az)
     r = math.radians(max(-85,min(89.5,el)))
     distance = span*lens/36
+    if move=='drone-rise':distance*=1+.23*v
+    if move=='drone-pass':distance*=1-.075*v
     if move in ("push","pull","drone-in","dolly-zoom"):
         zoom = 1+v*{"push":-.18, "pull":.18, "drone-in":-.29, "dolly-zoom":-.32}[move]
         distance *= zoom
@@ -526,6 +597,11 @@ def camera(s, points, sizes, frame):
     if move.startswith("truck"):
         for i in range(2):
             pos[i] += right[i]*v*sign*span*.28
+    if move=='rack' and 'take' in s:
+        # A short lateral slide brings the second actor clear of the first.
+        # Preserve the original line of action, even during a long pause.
+        for i in range(2):
+            pos[i]+=right[i]*v*span*.075
     if move.startswith("pedestal"):
         pos[2] = max(.1,pos[2]+sign*v*span*.25)
     if move.startswith("tilt"):
@@ -540,27 +616,53 @@ def camera(s, points, sizes, frame):
     if move=="follow" and not wide and "target" not in s and a==s["who"]:
         for axis in (0,1):
             delta = s["to"][axis]-s["positions"][a][axis]
-            adjustment = -delta*.068*math.sin(math.pi*t)*s["speed"]
+            adjustment = (-max(-2,min(2,delta))*.065*v if 'take' in s else
+                          -delta*.068*math.sin(math.pi*t)*s["speed"])
             pos[axis] += adjustment
             aim[axis] += adjustment
+            if 'take' in s:pos[axis]+=right[axis]*v*span*.14
     if move=="lead":
-        aim[0] += .11*(s["to"][0]-s["positions"][a][0]) if a==s["who"] else 0
-        pos[1] -= v*.14*span
+        if 'take' in s and a==s['who']:
+            # Leave nose room and track along the line of motion, including a
+            # diagonal run. A world-Y dolly can flip a side-on sprint.
+            route=[s['to'][axis]-s['positions'][a][axis] for axis in (0,1)]
+            travel=max(.001,math.hypot(*route))
+            for axis in (0,1):
+                aim[axis] += route[axis]*min(.11,.32/travel)
+                pos[axis] += v*.14*span*(route[axis]/travel if any(route) else -float(axis))
+        else:
+            aim[0] += .11*(s["to"][0]-s["positions"][a][0]) if a==s["who"] else 0
+            pos[1] -= v*.14*span
+    if 'take' in s and s.get('lead_room'):
+        lead=s['lead_room']*span*(9/16)
+        for axis in (0,1):
+            delta=lead*right[axis]
+            aim[axis]+=delta
+            pos[axis]+=delta
     focus = math.dist(pos,aim)
     if move=="rack":
         other = list(points[b])
         other[2] += 1.94*sizes[b]
-        focus += (math.dist(pos,other)-focus)*ease((frame-s["hit"]+5)/10)
+        focus += (math.dist(pos,other)-focus)*rack_progress(s,frame)
     return dict(at=pos, aim=aim, roll=roll, lens=lens, focus=focus, fstop=s.get("fstop", 2 if move=="rack" else (6 if wide else 3.5)))
+
+
+def takes(plan):
+    """The continuous action timeline, independent of editorial camera cuts."""
+    return plan.get('takes',plan['shots'])
 
 
 def frames(story, plan):
     from motion_fx import camera_accent
+    actions=takes(plan)
     accents={}
     for event in plan.get('motion_fx',[]):
-        accents.setdefault(event['shot'],[]).append(event)
+        i=event.get('take',event['shot'])
+        while i<=len(actions) and actions[i-1]['f']<event['stop']:
+            accents.setdefault(i,[]).append(event)
+            i+=1
     index = 0
-    for shot in plan["shots"]:
+    for shot in actions:
         start, stop = shot["f"], shot["stop"]
         a = shot["who"]
         sizes = {k:story["cast"][k].get("size",1) for k in shot["positions"]}
@@ -591,9 +693,13 @@ def frames(story, plan):
                 for other,q in pts.items():
                     if name<other:
                         require(math.dist(pt,q) >= .56*(sizes[name]+sizes[other]), f"Frame {f}: {name} overlaps {other}")
-            cam = camera(shot,pts,sizes,f)
+            view=plan['shots'][w['shot']-1]
+            cam = camera(view,pts,sizes,f)
             live_fx=[e for e in effects if e['f']<=f<e['stop']]
             if live_fx:camera_accent(cam,live_fx,f)
-            yield dict(frame=f, shot=shot["id"], line=shot["line"], word=w["id"] if active else None,distance=d,parallel=parallel,
+            row=dict(frame=f, shot=view["id"],take=shot['id'], line=shot["line"], word=w["id"] if active else None,distance=d,parallel=parallel,
                        visual=w["id"], accent=f==w["f"], actor=a, place=shot["place"], points=pts, camera=cam,
                        motion_fx=[e['id'] for e in live_fx])
+            if 'takes' in plan and shot['listener']:
+                row['staging_camera']={'at':camera(shot,pts,sizes,f)['at']}
+            yield row

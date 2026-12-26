@@ -148,6 +148,17 @@ class DeepuRig(Rig):
             if old.dot(bone.rotation_quaternion)<0:bone.rotation_quaternion.negate()
             bone.keyframe_insert('rotation_quaternion',frame=f)
         if clap:self.keyed_digits=True
+        self.expression(q,f)
+
+    def key_gaze(self,q,f):
+        head=self.b['head']
+        old=head.rotation_quaternion.copy()
+        world_delta(head,rot(q['pitch'],q['tilt'],q['turn']))
+        if old.dot(head.rotation_quaternion)<0:head.rotation_quaternion.negate()
+        head.keyframe_insert('rotation_quaternion',frame=f)
+        self.expression(q,f)
+
+    def expression(self,q,f):
         weights=face_weights(q if self.speaking else dict(q,viseme='rest',voiced=False,phonetic=False,between_words=False))
         for role,shapes in self.shapes.items():
             for key in shapes:

@@ -16,7 +16,7 @@ ASSETS=BASE/'assets'
 HEADER="""<!doctype html>
 <html lang="hi-Latn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Deepu D · 6.3 | Phone gallery</title><style>
+<title>Deepu D · 6.4 | Phone gallery</title><style>
 *{box-sizing:border-box}html{background:#0a101b;color:#f4f7ff;font:16px/1.5 system-ui,sans-serif;scroll-padding-top:60px}
 body{max-width:1060px;margin:auto;padding:28px clamp(14px,4vw,40px) 52px}
 header small{font-weight:700;color:#77e7d8;letter-spacing:2px}
@@ -36,7 +36,7 @@ input:checked+label b{font-size:16px}input:checked+label b::after{content:"  · 
 body:has(input:checked){overflow:hidden}
 @media(max-width:780px){section{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){section{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}p{font-size:15px}}
-</style></head><body id="top"><header><small>AST BLENDER STUDIO &nbsp; / &nbsp; 6.3</small>
+</style></head><body id="top"><header><small>AST BLENDER STUDIO &nbsp; / &nbsp; 6.4</small>
 <h1>Deepu <em>D</em></h1><p>5 outfits · 10 NPCs · 65 parts<br>Ye model ki reference photos hain. Natural scene ki lighting Blender mein lagti hai. Photo badi karne ke liye tap karo.</p></header>
 <nav><a href="#hero">Deepu</a><a href="#actors">NPCs</a><a href="#faces">Faces</a><a href="#hair">Hair</a><a href="#eyes">Eyes</a><a href="#nose">Nose</a><a href="#mouth">Mouth</a><a href="#body">Body</a><a href="#hand">Hands</a></nav>"""
 
@@ -82,7 +82,7 @@ def main():
         page.append('</section>')
     assert len(seen)==92
     page.append('<p>Yeh phone gallery hai. Original PNGs, rigs, 3D files aur example scene poori skill ZIP ke <b style="display:inline;padding:0">assets/</b> folder mein hain.</p><a href="#top">↑ Deepu D</a></body></html>')
-    dest=ASSETS/'Deepu-6.3-Phone.html'
+    dest=ASSETS/'Deepu-6.4-Phone.html'
     dest.write_text('\n'.join(page)+'\n',encoding='utf8')
     print(len(seen),'previews in',dest.name,dest.stat().st_size,'bytes')
 

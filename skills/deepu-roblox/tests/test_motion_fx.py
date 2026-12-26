@@ -24,7 +24,7 @@ def study(name,**options):
 class MotionFX(unittest.TestCase):
     def test_demo_and_shot_boundaries(self):
         s,p=study('motion-fx')
-        self.assertEqual(set(KINDS),{e['kind'] for e in p['motion_fx']})
+        self.assertEqual(set(KINDS)-{'focus_pull','splash'},{e['kind'] for e in p['motion_fx']})
         self.assertEqual(p['needs_direction'],[])
         self.assertEqual(p['frames'],150)
         rows=list(frames(s,p))
@@ -165,7 +165,8 @@ class MotionFX(unittest.TestCase):
         self.assertEqual(a['motion_fx'],'auto')
         for k in ('cast','seed','places','beats'):self.assertEqual(a[k],b[k])
         plan=compile_plan(a,clock(a['beats'],[60,60,60]))
-        self.assertEqual([x['action'] for x in plan['shots']],['run','throw','catch'])
+        self.assertEqual([x['action'] for x in plan['takes']],['run','throw','catch'])
+        self.assertEqual(len(plan['shots']),len(plan['words']))
         self.assertTrue(events(plan,'trail'))
         b=deepcopy(brief)
         b['lines'][0].update(motion_strength=.5,motion_fx=['speed_lines','punch_zoom'])

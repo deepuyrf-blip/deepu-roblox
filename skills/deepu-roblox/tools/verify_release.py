@@ -14,14 +14,18 @@ def digest(path):
 
 def verify(root):
     manifest=json.loads((root/'release.json').read_text(encoding='utf8'))
-    if manifest['skill']!='deepu-roblox' or manifest['version']!='6.3.0-blender' or (root/'template/VERSION').read_text().strip()!=manifest['version']:
+    if manifest['skill']!='deepu-roblox' or manifest['version']!='7.1.0-blender' or (root/'template/VERSION').read_text().strip()!=manifest['version']:
         raise ValueError('Wrong release version')
     files=manifest['files']
     bad=[]
     for folder in ('template/faces','template/hair'):
         if (root/folder).exists():
             bad.append('Mixed installation: '+folder+'. Extract the full package into an empty folder.')
-    for pattern in ('Studio-*.blend','Motion-*.blend','Deepu-*-Phone.html'):
+    for required in ('SKILL.md','scene-prompts.md', 'template/scene_prompts.py', 'word-shots.md','template/word_cuts.py','template/pace.py','template/ball_contact.py',
+                     'template/sightlines.py','template/pitch.py','template/prop_detail.py','assets/Word-Shots-6.4.blend',
+                     'assets/Deepu-6.4-Phone.html','tests/word_lab.py'):
+        if required not in files:bad.append('Incomplete release: '+required)
+    for pattern in ('Studio-*.blend','Motion-*.blend','Word-Shots-*.blend','Deepu-*-Phone.html'):
         for p in (root/'assets').glob(pattern):
             if p.relative_to(root).as_posix() not in files:
                 bad.append('Move the unlisted example outside this installation: '+p.name)

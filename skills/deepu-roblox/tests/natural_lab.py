@@ -32,7 +32,9 @@ cast=dict(Ira=dict(at=[-.51,-.19],wardrobe='orchid',skin='ae6e45'),
 beats=[dict(line('Ira dekho','Ira','talk',2,'Glance','Meet eyes',listener='Avi',
                  camera=angle,move=move,az=8),place=name)
        for name,(angle,move) in zip(sites,[('close','push'),('two','rack'),('two','locked'),('medium','pull')])]
-story=dict(demo=True,cast=cast,places=sites,beats=beats)
+# This optics control compares the two ends of one uninterrupted rack per set.
+# Word edits and the material copies used for production are tested in word_lab.
+story=dict(demo=True,cut_mode='authored',cast=cast,places=sites,beats=beats)
 plan=compile_plan(story,clock(beats,[18,28,18,18]))
 configure(scene,story,SimpleNamespace(device='cpu'))
 cams=build(scene,story,plan,dest)

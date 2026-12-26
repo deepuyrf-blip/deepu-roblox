@@ -81,13 +81,13 @@ def select(brief,names,subjects,history,serial,inferred):
     return name,LOOKS[i]
 
 def validate(story):
-    """Apply to v6.3 projects. Hand-authored older scenes keep their established cast."""
+    """Validate the selected lead while preserving older hand-authored casts."""
     if 'lead' not in story:return
     lead=story['lead']
     heroes=[n for n,c in story['cast'].items() if 'avatar' in c]
     if lead is False and not heroes:return
     if heroes!=[lead] or not isinstance(lead,str) or story['cast'][lead]['avatar'] not in LOOKS:
-        raise ValueError('The v6.3 lead must be the single Deepu D avatar')
+        raise ValueError('The lead must be the single Deepu D avatar')
     if not any(lead in p.get('actors',story['cast']) for p in story['places'].values()):
         raise ValueError('Deepu is missing from every set')
 
@@ -98,4 +98,6 @@ def framed(name,shot):
     if 'keep' in shot:return name in shot['keep']
     if angle in ('wide','group','extreme-wide','top','bird','drone'):return name in shot['positions']
     if angle=='two':return name in (shot['who'],shot['listener'])
-    return name==shot['listener' if angle=='reverse-ots' else 'who']
+    a=shot.get('subject',shot['who'])
+    other=shot['listener'] if a!=shot['listener'] else shot['who']
+    return name==(other if angle=='reverse-ots' else a)

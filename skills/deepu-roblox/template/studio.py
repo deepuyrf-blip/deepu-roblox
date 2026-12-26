@@ -53,6 +53,8 @@ def inputs(story,plan):
 
 
 def prepare(story):
+    require(not (story.get('voice') and story.get('demo')),
+            'Use demo only for silent studies. Remove demo and align the original recording.')
     timing=load("voice/timing.json")
     plan=compile_plan(story,timing)
     manifest=inputs(story,plan)
@@ -62,10 +64,34 @@ def prepare(story):
     dest.mkdir(parents=True,exist_ok=True)
     plan["revision"]=rev
     speech.add_tracks(story,plan)
-    plan["master_ready"]=voice.locked(story,timing,plan) and not story.get('draft') and not plan['needs_direction'] and all(
+    locked=voice.locked(story,timing,plan)
+    if story.get('voice'):
+        plan['voice_sha256']=manifest[Path(story['voice']).as_posix()]
+    timeline=frames(story,plan)
+    if plan['cut_mode']=='word':
+        import pace,scene_prompts
+        timeline=list(timeline)
+        report=pace.planned(plan,timeline,story)
+        sheet,missing=scene_prompts.timed(story,plan)
+        (dest/'scene-prompts.md').write_text(sheet,encoding='utf8')
+        report['scene_prompts']={'takes':len(plan['takes']),'needs_writing':missing}
+        if missing and not story.get('demo'):
+            report['errors'].append('Write a distinct scene prompt for each action before staging: '+str(missing[:12]))
+        print('Scene prompts:',dest/'scene-prompts.md')
+        write(dest/'pace.json',report)
+        write(dest/'shot-list.json',pace.cut_list(plan))
+        plan['needs_direction'].extend(report['errors'])
+        plan['pace']=report['summary']
+        plan['preview_range']=report['preview_range']
+        print('Word shots:',plan['pace'])
+        print('Moving preview:',':'.join(map(str,report['preview_range'])))
+        if report['rapid']:print('Inspect short cuts (word IDs):',report['rapid'])
+    elif not story.get('demo'):
+        plan['needs_direction'].append('Use cut_mode:word for production. Authored legacy timing is for silent studies.')
+    plan["master_ready"]=locked and not story.get('draft') and not plan['needs_direction'] and all(
         beat.get("cues") and beat.get("shots") for beat in story["beats"])
     with (dest/"frames.jsonl").open("w",encoding="utf-8") as fp:
-        for row in frames(story,plan):
+        for row in timeline:
             fp.write(json.dumps(row,ensure_ascii=False,allow_nan=False,separators=(",",":"))+"\n")
     write(dest/"plan.json",plan)
     write(dest/"inputs.json",manifest)
@@ -114,8 +140,12 @@ def blender(args,plan,dest):
         if args.worker:cmd+=['--worker',args.worker]
         if args.span:cmd+=['--range',args.span]
     if args.mode=="preview":
-        numbers=sorted({int(n) for n in args.select.split(",")}) if args.select else sorted({
-            f for shot in plan["shots"] for f in (shot["f"],shot["hit"],shot["stop"]-1)})
+        if args.select:numbers=sorted({int(n) for n in args.select.split(",")})
+        elif plan.get('cut_mode')=='word':
+            a,b=plan['preview_range']
+            numbers=sorted({a,(a+b)//2,b})
+        else:
+            numbers=sorted({f for shot in plan["shots"] for f in (shot["f"],shot["hit"],shot["stop"]-1)})
         require(min(numbers)>0 and max(numbers)<=plan["frames"] and args.samples>0,"Bad preview request")
         cmd+=["--select",",".join(map(str,numbers)),"--width",str(args.width),"--samples",str(args.samples)]
     lock=Path("out/.blender.lock")
@@ -133,19 +163,23 @@ def blender(args,plan,dest):
         proof_sheet(dest,numbers)
     if args.mode=="bake":
         version=subprocess.check_output([executable,'--version'],text=True).splitlines()[0].split()[1]
-        write(dest/'bake.json',dict(revision=plan['revision'],sha256=voice.sha(dest/'scene.blend'),blender=version))
+        stamp=dict(revision=plan['revision'],sha256=voice.sha(dest/'scene.blend'),blender=version)
+        if plan.get('cut_mode')=='word':
+            stamp['word_proof_sha256']=voice.sha(dest/'word-proof.json')
+        write(dest/'bake.json',stamp)
 
 
 def main():
     os.chdir(ROOT)
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode",choices=("doctor","align","plan","check","bake","preview","frames","finish","verify","catalog",
+    parser.add_argument("mode",choices=("doctor","prompts","align","plan","check","bake","preview","frames","finish","verify","catalog",
                                         "bundle","motion","review-motion","lipcheck"))
     parser.add_argument("--select",help="preview: comma-separated 1-based frames")
     parser.add_argument("--width",type=int,choices=[270,360,540,720,864,1080],default=864)
     parser.add_argument("--range",dest="span",help="motion, bundle or frames: inclusive source range, e.g. 38:52")
     parser.add_argument("--worker",help="frames only: separate account folder, e.g. acct-2; requires --range")
-    parser.add_argument("--input",type=Path,help="review-motion: result ZIP returned by a matching GPU job")
+    parser.add_argument("--workers",type=int,default=1,help="bundle: one numbered notebook per live preview GPU")
+    parser.add_argument("--input",type=Path,help="review-motion: matching result ZIP or folder of numbered worker ZIPs")
     parser.add_argument("--samples",type=int,default=24,help="preview only")
     parser.add_argument("--device",choices=("cpu","gpu"))
     parser.add_argument("--transcript",help="align: optional ordered ASR word JSON array")
@@ -153,6 +187,7 @@ def main():
     args=parser.parse_args()
     if args.span is not None:require(args.mode in ('frames','bundle','motion') and args.span,'Use --range with frames, bundle or motion')
     if args.worker is not None:require(args.mode=='frames','Use --worker with frames')
+    if args.workers!=1:require(args.mode=='bundle' and 2<=args.workers<=150,'Use --workers with bundle and a valid GPU count')
     if args.select is not None:require(args.mode=='preview','Use --select with preview; use --range for master frames')
     if args.mode=="doctor":
         import importlib.util
@@ -177,10 +212,25 @@ def main():
             print(f'{label} ({len(items)}):',', '.join(sorted(items)))
         return
     story=load("story.json")
+    if args.mode=='prompts':
+        import scene_prompts
+        if Path('source-lines.json').is_file():
+            require(load('source-lines.json')==[b['line'] for b in story['beats']],
+                    'Script changed: reconcile the approved source lines before writing prompts')
+        path,missing=scene_prompts.write_draft(story,ROOT)
+        print('Scene prompts:',path,'· needs writing:',missing)
+        return
     if args.mode=="align":
         voice.align(story,args.transcript,args.model)
         return
     plan,dest=prepare(story)
+    if args.mode in ('check','bake') and not story.get('demo'):
+        require(plan['cut_mode']=='word','Use cut_mode:word and write the scene prompts before the Blender build')
+        require(not load(dest/'pace.json')['scene_prompts']['needs_writing'],
+                'Write missing scene prompts in story.json before the Blender build')
+    if args.mode in ('bundle','motion','preview') and not story.get('demo'):
+        require(plan['cut_mode']=='word' and plan['master_ready'],
+                'Lock the voice and resolve direction and word coverage before spending GPU time')
     if args.mode=="lipcheck":
         from lipcheck import audit
         report=audit(story,plan,dest)
@@ -196,29 +246,31 @@ def main():
         scene=dest/'scene.blend'
         stamp=dest/'bake.json'
         baked=load(stamp) if stamp.is_file() else {}
-        if (scene.is_file() and baked.get('revision')==plan['revision'] and baked.get('blender') in motion.VERSIONS
+        valid_evidence=plan.get('cut_mode')!='word' or ((dest/'word-proof.json').is_file() and
+                       baked.get('word_proof_sha256')==voice.sha(dest/'word-proof.json'))
+        if (valid_evidence and scene.is_file() and baked.get('revision')==plan['revision'] and baked.get('blender') in motion.VERSIONS
                 and baked.get('sha256')==voice.sha(scene)):
             print('Reusing verified packed scene:',scene)
         else:
             blender(argparse.Namespace(mode='bake',device='cpu'),plan,dest)
         req=motion.request(dest,plan,args.width,args.samples,args.span)
         package=motion.pack(dest,req)
-        preview_colab.notebook(dest/'Colab-Motion.ipynb',req['blender'])
-        print('Motion input:',package,'· notebook:',dest/'Colab-Motion.ipynb')
+        notebooks=preview_colab.notebooks(dest,req,args.workers)
+        print('Motion input:',package,'· Colab:',notebooks)
         if args.mode=='bundle':return
         args.input=motion.run(package,dest/'motion',os.environ.get('BLENDER','blender'))
         args.mode='review-motion'
     if args.mode=='review-motion':
         from screening import accept
-        require(args.input and args.input.is_file(),'Specify the preview result ZIP with --input')
-        accept(args.input,dest,plan)
+        require(args.input and (args.input.is_file() or args.input.is_dir()),'Specify the result ZIP or worker folder with --input')
+        accept(args.input,dest,plan,story)
         return
     if args.mode in ("frames","finish"):
         require(plan["master_ready"],"Master blocked: lock a real voice, resolve direction flags, author shot and word cues and clear demo/draft.")
         review=load(dest/"review.json") if (dest/"review.json").is_file() else {}
-        require(review.get("revision")==plan["revision"] and review.get("look_approved") is True and
-                all(isinstance(review.get(k),str) and review[k].strip() for k in ("pass1","pass2")) and review["pass1"].strip()!=review["pass2"].strip(),
-                "Record both distinct full reviews and the user's existing look approval in this revision's review.json.")
+        if args.mode=='frames':
+            from pace import signoff
+            signoff(plan,dest,review)
     if args.mode=="finish":
         master.finish(story,plan,dest)
     elif args.mode=="verify":

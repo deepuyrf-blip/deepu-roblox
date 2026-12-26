@@ -2,12 +2,13 @@
 import math
 from mathutils import Matrix,Vector
 from direct import ease,require
-from business import relative,contact_events,prop_bottom
+from business import relative,contact_events,support_centre
 from continuity import state
 from interaction import arc
 from stage import obj,box,oval,import_asset
 from worlds import text
 from graphics import add as effect
+import prop_detail
 
 def local(item,root):
     """Read the just-authored transforms; no global dependency update per limb."""
@@ -44,7 +45,10 @@ def held_grip(actor,q,shot,f):
     body=actor.base.matrix_basis@actor.body.matrix_basis
     for h,sgn in [(hand,side)]+([('right' if hand=='left' else 'left',-side)] if act in ('read','snap_photo','tap_screen') else []):
         pos=body@Vector((x*sgn,y,z))
-        q['targets'][h]={'target':list(pos),'weight':trigger}
+        previous=q['targets'].get(h,{})
+        remaining=previous.get('weight',0)*(1-trigger) if previous.get('clearance') else 0
+        if remaining:pos=pos.lerp(Vector(previous['target']),remaining/(trigger+remaining))
+        q['targets'][h]={'target':list(pos),'weight':trigger+remaining}
     q['grip_focus']=trigger
 
 def shape(root,key,ob):
@@ -68,21 +72,12 @@ def shape(root,key,ob):
         for x,z in ((.036,.307),(.05,.379)):part('Tooth',(x,-.17,z),(.115,.064,.043),color,.009,'metal')
         for x in (-.086,.086):part('Loop',(x,-.17,-.068),(.03,.063,.192),color,.01,'metal')
         for z in (-.154,.012):part('Loop',(0,-.17,z),(.2,.063,.034),color,.01,'metal')
-    elif kind in ('apple','ball'):
-        oval(g,'Apple' if kind=='apple' else 'Ball',(0,-.118,.113),(.334,.339,.323) if kind=='apple' else (.423,)*3,red if kind=='apple' else color)
-        if kind=='apple':
-            part('Stalk',(0,-.12,.278),(.029,.027,.119),'6c4329',.01,'wood')
-            oval(g,'Leaf',(.064,-.12,.317),(.132,.06,.061),'479e42')
-        else:
-            part('Ball seam',(0,-.118,.114),(.431,.431,.021),ink,.006,form='cyl')
-    elif kind=='cup':
-        part('Cup',(0,-.151,.109),(.32,.32,.375),color,.024,form='cyl')
-        part('Rim',(0,-.151,.296),(.346,.346,.036),'efead3',.01,form='cyl')
-        part('Tea',(0,-.151,.316),(.292,.292,.009),'814329',.003,form='cyl')
-    elif kind=='book':
-        part('Book cover',(0,-.17,.12),(.46,.14,.55),red,.023)
-        part('Pages',(0,-.185,.12),(.419,.118,.496),'f9ebc0')
-        part('Label',(0,-.268,.215),(.277,.021,.09),'fff2b7')
+    elif kind=='ball':prop_detail.ball(g,color)
+    elif kind in ('apple','cup'):
+        mount=obj(g,'Grip offset',ob['mount']) if 'mount' in ob else g
+        if kind=='apple':prop_detail.apple(mount,ob.get('color','cb3830'))
+        else:prop_detail.cup(mount,color,ob.get('handle_side'),ob.get('handle_yaw',0))
+    elif kind=='book':prop_detail.book(g,ob.get('color','963b36'))
     elif kind=='bag':
         part('Rucksack',(0,-.07,-.239),(.52,.32,.589),color,.081,'cloth')
         part('Pocket',(0,-.252,-.32),(.405,.119,.27),blue,.044,'cloth')
@@ -120,21 +115,29 @@ def shape(root,key,ob):
         else:
             for x in (-.142,.142):oval(g,'Stick',(x,-.246,.10),(.105,.093,.105),red)
     elif ob.get('lid'):
-        part('Box floor',(0,-.105,-.13),(.404,.39,.048),color)
+        part('Box floor',(0,-.105,-.13125),(.404,.39,.0505),color,.008,'paper')
         for side in (-1,1):
-            part('Box side',(side*.184,-.105,.017),(.036,.39,.31),color,.006)
-            part('Box side',(0,-.105+side*.178,.017),(.33,.034,.31),color,.006)
+            part('Box side',(side*.184,-.105,.017),(.036,.39,.31),color,.006,'paper')
+            part('Box side',(0,-.105+side*.178,.017),(.33,.034,.31),color,.006,'paper')
         lid=obj(g,'Lid joint',(0,.08,.194))
-        box(lid,'Lid',(0,-.183,0),(.421,.402,.047),color,.01)
-        box(lid,'Wrapping',(0,-.183,.024),(.078,.4,.012),red,.004)
+        box(lid,'Lid',(0,-.183,0),(.421,.402,.047),color,.01,'paper')
+        box(lid,'Wrapping',(0,-.183,.024),(.078,.4,.012),red,.004,'linen')
     else:
-        part('Parcel',(0,-.105,.034),(.404,.39,.376),color,.02)
-        part('Wrapping',(0,-.105,.034),(.081,.396,.381),red,.01)
-    for x,y,z in ([ob['at']] if ob.get('support') and 'at' in ob else [])+ob.get('supports',[]):
-        z-=prop_bottom(ob)
+        if ob.get('sling'):
+            prop_detail.sling(g,red)
+            g=obj(g,'Wrapped package',(0,.08,-.468))
+        part('Parcel',(0,-.105,.034),(.404,.39,.376),color,.02,'paper')
+        part('Wrapping',(0,-.105,.034),(.081,.396,.381),red,.01,'linen')
+        part('Cross ribbon',(0,-.105,.034),(.408,.063,.379),red,.009,'linen')
+        part('Knot',(0,-.105,.23),(.072,.061,.027),'b83130',.012,'linen')
+        for side in (-1,1):
+            oval(g,'Fold',(side*.057,-.105,.245),(.112,.05,.039),red,'linen',(0,-side*17,0))
+        if ob.get('sling'):g=g.parent
+    for site in ([ob['at']] if ob.get('support') and 'at' in ob else [])+ob.get('supports',[]):
+        x,y,z=support_centre(ob,site)
         require(z>0,'Raise the grip, or remove support for a ground prop')
-        box(root,'Display plinth',(x,y-.12,z/2),(.62,.57,z),'397381',.036,'wood')
-        box(root,'Display rim',(x,y-.12,z-.045),(.71,.65,.09),'f9cd68',.026,'wood')
+        box(root,'Display plinth',(x,y,z/2),(.62,.57,z),'397381',.036,'wood')
+        box(root,'Display rim',(x,y,z-.045),(.71,.65,.09),'f9cd68',.026,'wood')
     return g
 
 def driver(actor):
@@ -164,6 +167,8 @@ class Objects:
         self.plan=plan;self.place=place
         self.data=plan['props'][place]
         self.props={k:shape(root,k,p) for k,p in self.data.items()}
+        from ball_contact import BallContact
+        self.balls=BallContact(plan,place,cast)
         # Key both the departing and arriving replicas at the cut. The frame
         # builder visits only the active set, including on an A → B → A return.
         for key,g in self.props.items():
@@ -179,6 +184,7 @@ class Objects:
                         part.keyframe_insert(prop,frame=f)
         self.events=[e for e in plan['events'] if e['place']==place]
         self.lids={k:next(v for v in g.children if v.name.startswith('Lid joint')) for k,g in self.props.items() if self.data[k].get('lid')}
+        self.spin={k:v for k,g in self.props.items() for v in g.children if v.name.startswith('Ball spin')}
         self.cars={}
         self.text=[]
         from worlds import text
@@ -193,7 +199,8 @@ class Objects:
             for leg in chair.children:
                 if leg.name.startswith('Chair leg'):
                     h=(where[2]-surface)/size;leg.location.z=-h/2;leg.scale.z=h/.42
-        for shot in plan['shots']:
+        from direct import takes
+        for shot in takes(plan):
             if shot['place']!=place:continue
             name=shot['who']
             if shot['action']=='drive' and name not in self.cars:self.cars[name]=driver(cast[name])
@@ -238,6 +245,7 @@ class Objects:
             if not visible:continue
             pos=Vector(spec.get('at',(0,0,0)))
             opened=float(spec.get('initial_open',False))
+            spin=0.
             g.rotation_euler=tuple(map(math.radians,spec.get('rot',(0,0,0))))
             for event in self.events:
                 if event['key']!=key or event['frame']<arrival:continue
@@ -249,6 +257,8 @@ class Objects:
                     opened=step if action=='open' else 1-step
                 elif action in ('drop','throw','place'):
                     u=min(1,age/event.get('flight',14 if action=='throw' else 8))
+                    if action=='throw' and key in self.spin:
+                        spin+=min(age,event.get('flight',14))*.273
                     pos=(Vector(arc(event['target'],event['end'],u)) if action=='throw' else
                          Vector(event['target']).lerp(Vector(event['end']),u*u))
                 owner=event['owner']
@@ -281,6 +291,9 @@ class Objects:
                     g.rotation_euler.z+=k*((angle-g.rotation_euler.z+math.pi)%(2*math.pi)-math.pi)
                     if s['action']=='drink':g.rotation_euler.x=math.radians(-34*k)
                     if s['action']=='read':g.rotation_euler.x=math.radians(-12*k)
+                    if 'mount' in spec:
+                        # Preserve the calibrated lip contact at full reach.
+                        pos-=(g.rotation_euler.to_matrix()@Vector(spec['mount']))*k
                 # Interpolate the small contact offsets during the change of hands.
                 for ev in self.events:
                     if ev['key']==key and ev['action']=='give' and ev['frame']>=arrival and abs(f-ev['frame'])<ev['grip_ramp']:
@@ -288,9 +301,17 @@ class Objects:
                         pos-=Vector(ev['offset'])*side*ease(1-abs(f-ev['frame'])/ev['grip_ramp'])
                 if s.get('held')==key and s['action']=='dribble':
                     pos.z=.2+abs(math.cos((f-s['hit'])*math.pi/15))*(pos.z-.2)
+            if key in self.spin:
+                pivot=self.spin[key]
+                pivot.rotation_euler=(.21*spin,spin,.139*spin)
+                pivot.keyframe_insert('rotation_euler',frame=f)
             g.location=pos
             g.keyframe_insert('location',frame=f);g.keyframe_insert('rotation_euler',frame=f)
-            report[key]=dict(owner=owner,at=list(pos))
+            report[key]=dict(owner=owner,at=list(pos),rotation=list(g.rotation_euler))
+            if key in self.spin:
+                report[key]['spin']=round(spin,6)
+                self.balls.apply(g,self.spin[key],key,f,report[key])
+            if key in self.lids:report[key]['open']=opened
         for ev in contact_events(s):
             if ev['frame']!=f:continue
             for person,hand,side in ((ev['who'],ev['hand'],1),(ev['other'],ev['receive'],-1)):

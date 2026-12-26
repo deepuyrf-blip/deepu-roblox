@@ -4,7 +4,11 @@ Create original Roblox-style Shorts in Blender from a Hindi, Hinglish or English
 
 ![Deepu D in his teal, varsity, street, racer and royal outfits](docs/deepu-outfits.jpg)
 
-**AST Blender Studio 6.3 Natural** · [Download ZIP](https://github.com/deepuyrf-blip/deepu-roblox/archive/refs/heads/main.zip) · [Releases](https://github.com/deepuyrf-blip/deepu-roblox/releases) · [Blender guide](skills/deepu-roblox/README.md) · [Model guide](skills/deepu-roblox/assets/README.md)
+**AST Blender Studio 7.1 Natural** · [Download ZIP](https://github.com/deepuyrf-blip/deepu-roblox/archive/refs/heads/main.zip) · [Releases](https://github.com/deepuyrf-blip/deepu-roblox/releases) · [Blender guide](skills/deepu-roblox/README.md) · [Model guide](skills/deepu-roblox/assets/README.md)
+
+**7.1 public edition:** [Write a prompt for each action](skills/deepu-roblox/scene-prompts.md) before staging. One line can cross several locations. Try `school-route` for a three-location run or `wet-landing` for a splash timed to foot contact. This edition uses the public Deepu D rigs and NPC kit. The private Natural Cast library is separate.
+
+Every spoken occurrence gets its own keyed Blender camera. The action continues across cuts, including a reach, a handoff or the flight of a ball. The [five-second Blender study](skills/deepu-roblox/assets/Word-Shots-6.4.blend) has 13 cameras and five continuous actions. Start with the [frame guide](skills/deepu-roblox/word-shots.md) for fast Hindi connectors, moving drone shots, contact checks and preview approval.
 
 ## Install
 
@@ -45,10 +49,13 @@ The first command introduces the skill without starting a GPU or creating a proj
 | [Deepu D](skills/deepu-roblox/deepu.md) | Five rotating outfits with the same face, cyan forelock and gold D pendant. Blender rigs and mobile GLBs. |
 | [Supporting cast](skills/deepu-roblox/npc.md) | 10 rigged characters, 65 mix-and-match parts and 111 clothing presets. |
 | [Natural lighting](skills/deepu-roblox/look.md) | Weather, eye focus, soft shadows, textured surfaces and AgX colour management. |
-| [Motion](skills/deepu-roblox/motion-fx.md) | Speed lines, trails, landing dust, shockwaves, sparks, punch zooms and camera shake. |
+| [Word shots](skills/deepu-roblox/word-shots.md) | Moving aerials, low tracking angles, reactions and moving inserts. **7.1 public edition:** [Write a prompt for each action](skills/deepu-roblox/scene-prompts.md) before staging. One line can cross several locations. Try `school-route` for a three-location run or `wet-landing` for a splash timed to foot contact. This edition uses the public Deepu D rigs and NPC kit. The private Natural Cast library is separate.
+
+Every spoken occurrence has its own keyed Blender camera. |
+| [Motion](skills/deepu-roblox/motion-fx.md) | Speed lines, continuous trails, landing dust, focus pulls, punch zooms, camera shake, optional sparks and shockwaves. |
 | [Direction](skills/deepu-roblox/direction.md) | Story planning, word timing, lip-sync checks, contact cues and prop handoffs. |
 
-Open `skills/deepu-roblox/assets/Deepu-6.3-Phone.html` offline to browse 92 character and part references. For editable examples open `Studio-6.3.blend` or `Motion-6.3.blend` in the same folder. The photos above show the models; the lighting for each shot is set in Blender.
+Open `skills/deepu-roblox/assets/Deepu-6.4-Phone.html` offline to browse 92 character and part references. For the new word cameras open `Word-Shots-6.4.blend`. The earlier `Studio-6.3.blend` and `Motion-6.3.blend` examples remain available in the same folder. The photos above show the models; judge the lighting and timing in a moving GPU preview.
 
 ## Blender setup
 

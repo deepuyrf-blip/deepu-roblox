@@ -2,13 +2,84 @@
 import math
 from direct import ease,require
 
+BALL_MOUNT=(0,-.118,.113)
+
+def cradle(yaw,hand):
+    """Hold the ball forward and above the open palm, with room for the thumb."""
+    a=math.radians(yaw+(12 if hand=='left' else -12))
+    return (math.sin(a),-math.cos(a),1.34)
+
 def arc(a,b,u):
     """The same set-local arc drives the ball and the eyes following it."""
     u=max(0,min(1,u))
     x,y,z=[p+(q-p)*u for p,q in zip(a,b)]
     return [x,y,z+3.1*u*(1-u)]
 
-def follow_flight(q,shot,row,name,size):
+def pass_tangents(release,catch,actions,cast):
+    """Drive the hands through contact, using the flight direction in set space.
+
+    The precise palm surfaces are measured later in Blender. Estimate their
+    centres here so the wrist leads into the same arc even when the two actors
+    are facing each other. Preserve explicitly calibrated contact positions.
+    """
+    duration=release['flight']
+    if duration<4:return
+    def estimate(event):
+        take=actions[event['shot']-1]
+        name=event['who']
+        reach=cradle(take['headings'][name],event['hand'])
+        return [p+.20*d*cast[name].get('size',1) for p,d in zip(event['target'],reach)]
+    a,b=estimate(release),estimate(catch)
+    for event,u in ((release,0),(catch,1)):
+        if 'contact' in actions[event['shot']-1]:continue
+        start,stop=(0,1/duration) if u==0 else (1-1/duration,1)
+        delta=[y-x for x,y in zip(arc(a,b,start),arc(a,b,stop))]
+        limit=.135*cast[event['who']].get('size',1)
+        scale=min(1.,limit/max(1e-6,math.hypot(*delta)))
+        event['hand_velocity']=[v*scale for v in delta]
+        if u:
+            # Reach as the ball comes over the top of the arc. Keep all IK
+            # inside the receiving take and leave the exact catch unchanged.
+            take=actions[event['shot']-1]
+            event.update(lead=min(14,event['frame']-take['f']),
+                         tail=min(12,take['stop']-1-event['frame']))
+
+
+def pass_reach(event,t,weight):
+    """Accelerate the throw and cushion the catch without changing the hit frame."""
+    throwing=event['action']=='throw'
+    # Let the ball clear the palm; a catching palm yields farther after
+    # contact than it reaches out before it. Fade into the arm animation.
+    gain=(1.13 if t<0 else .61) if throwing else (.27 if t<0 else .82)
+    advance=gain*t/(1+(t/3.25)**2)
+    if not throwing and t>0:
+        # Absorb momentum below the contact with a soft stop. Reversing the
+        # wrist here made the ball bounce vertically before it could settle.
+        advance=1.95*(1-math.exp(-.49*t))
+    point=[p+advance*v for p,v in zip(event['target'],event['hand_velocity'])]
+    return point,1-(1-weight)**1.65
+
+def ready_catch(q,shot,name,f):
+    """Let an idle receiver raise the catching hand before the ball arrives."""
+    for flight in shot.get('flights',()):
+        hand=flight.get('catch_hand')
+        if not hand or name!=flight['catcher'] or q.get('action') not in ('hold','catch'):continue
+        if q.get('carrying') and f<flight['end']:continue
+        delta=f-flight['end']
+        elbow='elbowL' if hand=='left' else 'elbowR'
+        if delta<0:
+            ready=ease((f-flight['start']+6)/11)*(1-ease((delta+8)/8))
+            # Begin with a bent elbow and extend toward the incoming ball.
+            lift=ease((f-flight['start'])/max(1,flight['end']-flight['start']-7))
+            for key,goal in ((hand,33+22*lift),(elbow,25+9*lift)):
+                q[key]+=(goal-q[key])*ready
+        elif q['action']=='catch':
+            settle=ease(delta/6)
+            q[hand]+=(46-q[hand])*settle
+            q[elbow]+=(36-q[elbow])*settle
+        break
+
+def follow_flight(q,shot,row,name,size,centres=None):
     f=row['frame']
     if not shot.get('follow_flight',True):return
     for event in shot.get('flights',()):
@@ -17,11 +88,23 @@ def follow_flight(q,shot,row,name,size):
         strength=ease((f-start+6)/6)*ease((end+9-f)/8)
         if strength<=0:continue
         x,y,z=row['points'][name]
+        path=(centres or {}).get((shot.get('place'),event['key'],start))
+        if path:
+            # The fitted ball is a different distance from each wrist. Use the
+            # two measured centres even during anticipation and follow-through.
+            a,b=path
+            z+=q.get('lift',0)-q.get('bend',0)*size
+        else:
+            # Planning, uncalibrated rigs and legacy studies use the stock mount.
+            a,b=([p+d for p,d in zip(event[k],BALL_MOUNT)] for k in ('a','b'))
+        def target(frame):
+            return arc(a,b,(frame-start)/(end-start))
         def look(frame):
-            px,py,pz=arc(event['a'],event['b'],(frame-start)/(end-start))
-            dx,dy=px-x,py-y-.118
-            yaw=(math.degrees(math.atan2(dx,-dy))-q['yaw']+180)%360-180
-            pitch=math.degrees(math.atan2(z+1.90*size-pz-.113,max(.32,math.hypot(dx,dy))))
+            px,py,pz=target(frame)
+            dx,dy=px-x,py-y
+            heading=q['yaw']+(q.get('twist',0) if path else 0)
+            yaw=(math.degrees(math.atan2(dx,-dy))-heading+180)%360-180
+            pitch=math.degrees(math.atan2(z+1.90*size-pz,max(.32,math.hypot(dx,dy))))
             return yaw,pitch
         # Look slightly ahead of the catch; head and shoulders lag the eyes.
         eye,_=look(f+2)
@@ -31,6 +114,7 @@ def follow_flight(q,shot,row,name,size):
                              ('gaze',max(-1,min(1,(eye-turn)/31)))):
             q[channel]+=strength*(goal-q[channel])
         q['tracking']=event['key']
+        if path:q['tracking_target']=target(f+2)
         if name==event['catcher']:
             # Anticipate with the eyes; absorb the catch over the next several frames.
             q['lean']-=5*ease((f-end)/4)*ease((end+10-f)/6)
@@ -105,7 +189,9 @@ def lift_clear(q,plan,s,row,name,size):
     for key,spec in plan['props'][s['place']].items():
         if not spec.get('support') and not spec.get('supports'):continue
         owner,_=owner_at(plan,s['place'],key,f)
-        if not owner or owner[0]!=name or s.get('held')==key and s['action'] not in ('carry','lift_box'):continue
+        if not owner or owner[0]!=name:continue
+        using=s.get('held')==key and s['action'] not in ('carry','lift_box')
+        if using and plan.get('cut_mode')!='word':continue
         hand=owner[1]
         current=q['targets'].get(hand)
         if current and current['weight']>=.9999:continue
@@ -117,6 +203,11 @@ def lift_clear(q,plan,s,row,name,size):
         close=min(sites,key=lambda p:math.dist(p[:2],rest[:2]))
         distance=math.dist(close[:2],rest[:2])
         influence=ease((.88-distance)/.28)
+        if using:
+            # Preserve the wrist's lift across a pickup → sip/bite transition.
+            # Releasing the clearance target in a single frame drops the item
+            # back through its support before the articulated arm catches up.
+            influence*=1-ease((f-s['f'])/8)
         if influence<=0:continue
         rest[2]=max(rest[2],close[2]+.085*size)
         if current:
